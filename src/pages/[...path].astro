@@ -44,7 +44,7 @@ const next = at >= 0 ? sequence[at + 1] : list[0];
 ---
 
 <Base title={title} description={description} type={isSectionIndex ? 'website' : 'article'}>
-  <div class:list={['house-shell', 'page', { 'page--with-sidebar': !isSectionIndex }]}>
+  <div class:list={['house-shell', 'page', { 'page--with-sidebar': list.length > 0 }]}>
     <article data-pagefind-body data-pagefind-meta={`section:${section.title}`}>
       <nav class="breadcrumbs" aria-label="Breadcrumb" data-pagefind-ignore>
         <ol>
@@ -135,10 +135,15 @@ const next = at >= 0 ? sequence[at + 1] : list[0];
       )}
     </article>
 
-    {!isSectionIndex && (
-      <nav class="sidebar" aria-label={`Pages in ${section.title}`}>
+    {list.length > 0 && (
+      <nav
+        class:list={['sidebar', { 'sidebar--index': isSectionIndex }]}
+        aria-label={`Pages in ${section.title}`}
+      >
         <p class="sidebar__title">
-          <a href={section.url}>{section.title}</a>
+          <a href={section.url} aria-current={isSectionIndex ? 'page' : undefined}>
+            {section.title}
+          </a>
         </p>
         <ul>
           {list.map((p) => {

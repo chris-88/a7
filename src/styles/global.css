@@ -217,6 +217,13 @@ main {
   color: var(--house-ink-3);
 }
 
+/* On a section index the body already lists the pages; the sidebar is for wide screens only. */
+@media (max-width: 1023px) {
+  .sidebar--index {
+    display: none;
+  }
+}
+
 /* Sidebar -------------------------------------------------------------------------------------- */
 .sidebar {
   margin-top: var(--house-space-16);
@@ -334,71 +341,71 @@ main {
 }
 
 /* Prose: the long technical page --------------------------------------------------------------- */
-.prose {
+.house .prose {
   margin-top: var(--house-space-8);
 }
-.prose > * {
+.house .prose > * {
   max-width: var(--house-measure);
 }
-.prose > * + * {
+.house .prose > * + * {
   margin-top: var(--house-space-4);
 }
-.prose h2 {
+.house .prose h2 {
   font-size: var(--house-text-xl);
   letter-spacing: var(--house-tracking-heading);
   margin-top: var(--house-space-12);
   scroll-margin-top: var(--house-space-6);
 }
-.prose h3 {
+.house .prose h3 {
   font-size: var(--house-text-lg);
   margin-top: var(--house-space-8);
   scroll-margin-top: var(--house-space-6);
 }
-.prose h4 {
+.house .prose h4 {
   font-family: var(--house-font-text);
   font-size: var(--house-text-md);
   font-weight: var(--house-weight-heading);
   margin-top: var(--house-space-6);
   margin-bottom: 0;
 }
-.prose h2 + *,
-.prose h3 + *,
-.prose h4 + * {
+.house .prose h2 + *,
+.house .prose h3 + *,
+.house .prose h4 + * {
   margin-top: var(--house-space-3);
 }
-.prose ul,
-.prose ol {
+.house .prose ul,
+.house .prose ol {
   padding-left: var(--house-space-6);
 }
-.prose li + li {
+.house .prose li + li {
   margin-top: var(--house-space-2);
 }
-.prose li > ul,
-.prose li > ol {
+.house .prose li > ul,
+.house .prose li > ol {
   margin-top: var(--house-space-2);
 }
-.prose li::marker {
+.house .prose li::marker {
   color: var(--house-ink-3);
 }
-.prose strong {
+.house .prose strong {
   font-weight: var(--house-weight-heading);
 }
 
 /* Numbered steps: hanging numerals in the display face, room to find your place again. */
-.prose > ol {
+.house .prose > ol {
   list-style: none;
   counter-reset: step;
   padding-left: 0;
 }
-.prose > ol > li {
+.house .prose > ol > li {
   counter-increment: step;
   position: relative;
   padding-left: var(--house-space-12);
 }
-.prose > ol > li + li {
+.house .prose > ol > li + li {
   margin-top: var(--house-space-3);
 }
-.prose > ol > li::before {
+.house .prose > ol > li::before {
   content: counter(step);
   position: absolute;
   left: 0;
@@ -411,34 +418,34 @@ main {
   color: var(--house-ink-3);
 }
 
-.prose blockquote {
+.house .prose blockquote {
   margin-inline: 0;
   padding: var(--house-space-4) var(--house-space-6);
   background: var(--house-surface-2);
   border-radius: var(--house-radius-card);
   color: var(--house-ink);
 }
-.prose blockquote > * + * {
+.house .prose blockquote > * + * {
   margin-top: var(--house-space-3);
 }
-.prose hr {
+.house .prose hr {
   border: 0;
   border-top: var(--house-border);
   margin-block: var(--house-space-12);
 }
-.prose :not(pre) > code {
+.house .prose :not(pre) > code {
   padding: 1px var(--house-space-1);
   background: var(--house-surface-2);
   border-radius: 4px;
 }
-.prose pre {
+.house .prose pre {
   padding: var(--house-space-4);
   background: var(--house-surface-2);
   border-radius: var(--house-radius-card);
   overflow-x: auto;
   max-width: 100%;
 }
-.prose img {
+.house .prose img {
   display: block;
 }
 .house .prose a.link-missing {
@@ -447,7 +454,7 @@ main {
 }
 
 /* Tables: scroll sideways on a phone, never push the page wider. */
-.prose > .table-scroll {
+.house .prose > .table-scroll {
   max-width: 100%;
   overflow-x: auto;
   margin-top: var(--house-space-6);
@@ -457,7 +464,7 @@ main {
 .table-scroll:focus-visible {
   outline-offset: 2px;
 }
-.prose table {
+.house .prose table {
   border-collapse: collapse;
   min-width: 100%;
   font-size: var(--house-text-base);
@@ -465,31 +472,31 @@ main {
   line-height: 1.45;
 }
 @media (min-width: 640px) {
-  .prose table {
+  .house .prose table {
     font-size: var(--house-text-sm);
   }
 }
-.prose th,
-.prose td {
+.house .prose th,
+.house .prose td {
   text-align: left;
   vertical-align: top;
   padding: var(--house-space-2) var(--house-space-4) var(--house-space-2) 0;
   border-bottom: var(--house-border);
 }
-.prose th:last-child,
-.prose td:last-child {
+.house .prose th:last-child,
+.house .prose td:last-child {
   padding-right: 0;
 }
-.prose th {
+.house .prose th {
   font-weight: var(--house-weight-heading);
   color: var(--house-ink);
   border-bottom: var(--house-border-strong);
   white-space: nowrap;
 }
-.prose td {
+.house .prose td {
   min-width: 7rem;
 }
-.prose td.num {
+.house .prose td.num {
   font-family: var(--house-font-mono);
   font-size: 0.9em;
   white-space: nowrap;
@@ -879,7 +886,7 @@ main {
     max-width: none;
     padding: 0;
   }
-  .prose > *,
+  .house .prose > *,
   .page-head,
   .sources,
   .page-foot {
@@ -889,29 +896,29 @@ main {
     color: inherit;
     text-decoration: none;
   }
-  .prose h2,
-  .prose h3 {
+  .house .prose h2,
+  .house .prose h3 {
     break-after: avoid;
   }
-  .prose h2 {
+  .house .prose h2 {
     margin-top: 18pt;
   }
-  .prose li,
-  .prose tr,
-  .prose blockquote {
+  .house .prose li,
+  .house .prose tr,
+  .house .prose blockquote {
     break-inside: avoid;
   }
-  .prose > ol > li::before {
+  .house .prose > ol > li::before {
     color: inherit;
   }
-  .prose > .table-scroll {
+  .house .prose > .table-scroll {
     overflow: visible;
   }
-  .prose table {
+  .house .prose table {
     font-size: 9.5pt;
   }
-  .prose td,
-  .prose th {
+  .house .prose td,
+  .house .prose th {
     white-space: normal;
   }
   .sources {
