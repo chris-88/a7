@@ -1,0 +1,95 @@
+---
+import '../styles/global.css';
+import { SITE_NAME } from '../lib/wiki';
+
+interface Props {
+  title: string;
+  description?: string;
+  type?: 'website' | 'article';
+  noindex?: boolean;
+  /** Set on the home page, where the site name is the title. */
+  bareTitle?: boolean;
+}
+
+const { title, description, type = 'website', noindex = false, bareTitle = false } = Astro.props;
+const fullTitle = bareTitle ? title : `${title}: ${SITE_NAME}`;
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const desc =
+  description ??
+  'An independent reference for the Austin Seven, 1922 to 1939: history, models, maintenance and rebuilds.';
+const path = Astro.url.pathname;
+const navCurrent = (href: string) => (path.startsWith(href) ? 'page' : undefined);
+---
+
+<!doctype html>
+<html lang="en-IE" class="house">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={desc} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:site_name" content={SITE_NAME} />
+    <meta property="og:type" content={type} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={desc} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content="en_IE" />
+    <meta property="og:image" content={new URL('/og.png', Astro.site).href} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">
+      Skip to the content
+    </a>
+    <header class="site-header">
+      <div class="house-shell site-header__inner">
+        <a class="wordmark" href="/">
+          {SITE_NAME}
+        </a>
+        <nav class="site-nav" aria-label="Site">
+          <a href="/contents/" aria-current={navCurrent('/contents/')}>
+            All pages
+          </a>
+          <a href="/about/" aria-current={navCurrent('/about/')}>
+            About
+          </a>
+        </nav>
+        <form class="header-search" role="search" action="/search/" method="get">
+          <label class="visually-hidden" for="site-search">
+            Search the wiki
+          </label>
+          <input
+            class="field"
+            id="site-search"
+            type="search"
+            name="q"
+            placeholder="Search the wiki"
+            autocomplete="off"
+          />
+        </form>
+      </div>
+    </header>
+    <main id="main">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="house-shell">
+        <p>
+          An independent reference for the Austin Seven, not affiliated with any club or with the
+          owners of the Austin name. Written from cited sources with AI assistance and edited by
+          Chris Quinn. Check figures against the factory handbook before you rely on them.
+        </p>
+        <p>
+          <a href="/about/">About this wiki</a>. Corrections are welcome as
+          <a href="https://github.com/chris-88/a7/issues">issues on GitHub</a>.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

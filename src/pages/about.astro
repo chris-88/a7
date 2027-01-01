@@ -1,0 +1,73 @@
+---
+import Base from '../layouts/Base.astro';
+import { REPO } from '../lib/wiki';
+---
+
+<Base
+  title="About this wiki"
+  description="Who writes the Austin Seven wiki, how it is written, and how to correct it."
+>
+  <div class="house-shell page">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li>
+          <a href="/">Home</a>
+        </li>
+        <li aria-current="page">About</li>
+      </ol>
+    </nav>
+    <article data-pagefind-body>
+      <header class="page-head">
+        <h1>About this wiki</h1>
+        <p class="description">
+          An independent reference for the Austin Seven, built to sit open on the bench while you
+          work.
+        </p>
+      </header>
+      <div class="prose">
+        <h2 id="independent">Independent</h2>
+        <p>
+          This wiki is not affiliated with any Austin Seven club, with the Austin Seven Clubs'
+          Association, or with the owners of the Austin name. It is a personal project. The clubs
+          and their archives are where the real expertise lives, and the
+          <a href="/resources/">resources section</a> points to them.
+        </p>
+
+        <h2 id="how-it-is-written">How it is written</h2>
+        <p>
+          Every page is written from cited sources, with AI assistance, and edited by Chris Quinn.
+          The sources are listed at the foot of each page with what each one was used for. Where two
+          sources disagree, the page says so and gives both. Where a figure could not be verified,
+          the page says that too and tells you where to look.
+        </p>
+        <p>
+          That process catches a lot, but not everything. Treat this wiki as a well-referenced
+          starting point, not the last word.
+        </p>
+
+        <h2 id="check-the-figures">Check the figures</h2>
+        <p>
+          Before you rely on any figure here, check it against the factory handbook or the parts
+          list for your car, especially for brakes and steering. A Seven changed a great deal
+          between 1922 and 1939, and a clearance or setting that is right for one year can be wrong
+          for another. If a job is beyond your tools or experience, the page says when it belongs
+          with a specialist; take that seriously.
+        </p>
+
+        <h2 id="corrections">Corrections</h2>
+        <p>
+          Corrections are welcome. Open an issue on
+          <a href={`${REPO}/issues`}>the wiki's GitHub repository</a> saying what is wrong and the
+          source that says otherwise, or use the "Edit or correct this page" link at the foot of any
+          page to propose a change to its text directly.
+        </p>
+
+        <h2 id="images">Pictures</h2>
+        <p>
+          This first edition is text only. Photographs and drawings will be added where they help,
+          with their sources and permissions recorded.
+        </p>
+      </div>
+    </article>
+  </div>
+</Base>

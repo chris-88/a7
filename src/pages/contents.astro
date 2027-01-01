@@ -1,0 +1,54 @@
+---
+import Base from '../layouts/Base.astro';
+import { articles, wiki } from '../lib/wiki';
+
+const { groups, pages, sections } = await wiki();
+const written = sections.filter((s) => s.pages.length > 0).length;
+---
+
+<Base title="All pages" description="Every page of the Austin Seven wiki, by section.">
+  <div class="house-shell page">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li>
+          <a href="/">Home</a>
+        </li>
+        <li aria-current="page">All pages</li>
+      </ol>
+    </nav>
+    <header class="page-head">
+      <h1>All pages</h1>
+      <p class="description">
+        {pages.length} pages in {written} of {sections.length} sections, in the order each section
+        reads.
+      </p>
+    </header>
+
+    {groups.map((g) => (
+      <section class="contents-group" aria-labelledby={`c-${g.id}`}>
+        <h2 id={`c-${g.id}`}>{g.title}</h2>
+        {g.sections.map((s) => {
+          const list = articles(s);
+          return (
+            <div class="contents-section">
+              <h3>
+                <a href={s.url}>{s.title}</a>
+              </h3>
+              {list.length > 0 ? (
+                <ul>
+                  {list.map((p) => (
+                    <li>
+                      <a href={p.url}>{p.title}</a>
+                    </li>
+                  ))}
+                </ul>
+              ) : (
+                <p class="meta">Being written.</p>
+              )}
+            </div>
+          );
+        })}
+      </section>
+    ))}
+  </div>
+</Base>

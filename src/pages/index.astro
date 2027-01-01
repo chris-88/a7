@@ -1,0 +1,77 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE_NAME, articles, wiki } from '../lib/wiki';
+
+const { groups, pages } = await wiki();
+const total = pages.length;
+const count = (n: number) => (n === 1 ? 'One page' : `${n} pages`);
+---
+
+<Base
+  title={`${SITE_NAME}: history, models and workshop reference`}
+  bareTitle
+  description="An independent workshop reference for the Austin Seven, 1922 to 1939: history, every model, how each part works and how to strip, check and rebuild it, from cited sources."
+>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="house-shell">
+      <h1 id="hero-title" class="house-display house-enter">
+        The Austin Seven, 1922 to 1939
+      </h1>
+      <p class="house-lede house-enter" style="--i: 1">
+        A workshop reference for the small car Herbert Austin launched in 1922: its history, every
+        model, how each assembly works and how to strip, check and rebuild it. Written from cited
+        sources for owners, restorers and anyone thinking of buying one.
+      </p>
+      <div class="hero__links house-enter" style="--i: 2">
+        <a href="/history/">Read how the Seven came about</a>
+        <a href="/models/">Identify a car</a>
+        <a href="/contents/">See every page</a>
+      </div>
+      <div
+        class="dimension house-enter"
+        style="--i: 3"
+        role="img"
+        aria-label="A dimension line, as on a works drawing: wheelbase 6 ft 3 in, the long chassis 6 ft 9 in"
+      >
+        <span class="dimension__tick"></span>
+        <span class="dimension__line dimension__line--start"></span>
+        <span class="dimension__label">
+          Wheelbase 6 ft 3 in<span class="dimension__sub">, long chassis 6 ft 9 in</span>
+        </span>
+        <span class="dimension__line dimension__line--end"></span>
+        <span class="dimension__tick"></span>
+      </div>
+    </div>
+  </section>
+
+  <div class="house-shell">
+    <div class="groups">
+      {groups.map((g) => (
+        <section class="group" aria-labelledby={`group-${g.id}`}>
+          <h2 id={`group-${g.id}`}>{g.title}</h2>
+          <ul class="group__sections">
+            {g.sections.map((s) => {
+              const n = articles(s).length;
+              return (
+                <li>
+                  <h3>
+                    <a href={s.url}>{s.title}</a>
+                  </h3>
+                  <p>{s.summary}</p>
+                  <p class="meta">{n > 0 ? count(n) : 'Being written'}</p>
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      ))}
+    </div>
+
+    <p class="home-note">
+      {total > 0 ? `${count(total)} so far. ` : ''}Every page lists the sources it was written from.
+      The wiki is independent and written with AI assistance, so check figures against the factory
+      handbook before you rely on them, above all for brakes and steering.
+      <a href="/about/">How the wiki is written</a>.
+    </p>
+  </div>
+</Base>
