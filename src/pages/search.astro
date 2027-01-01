@@ -1,0 +1,127 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base title="Search" description="Search every page of the Austin Seven wiki." noindex>
+  <div class="house-shell page">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li>
+          <a href="/">Home</a>
+        </li>
+        <li aria-current="page">Search</li>
+      </ol>
+    </nav>
+    <header class="page-head">
+      <h1>Search</h1>
+    </header>
+    <form class="search-form" role="search" action="/search/" method="get" id="search-form">
+      <label class="visually-hidden" for="q">
+        Search the wiki
+      </label>
+      <input
+        class="field field--lg"
+        id="q"
+        type="search"
+        name="q"
+        placeholder="A part, a job or a model, such as big end or Ruby"
+        autocomplete="off"
+      />
+    </form>
+    <p class="search-status" id="search-status" role="status" aria-live="polite"></p>
+    <ol class="search-results" id="search-results"></ol>
+  </div>
+</Base>
+
+<script>
+  interface PagefindResultData {
+    url: string;
+    excerpt: string;
+    meta: Record<string, string | undefined>;
+  }
+  interface PagefindResult {
+    data: () => Promise<PagefindResultData>;
+  }
+  interface Pagefind {
+    options: (o: Record<string, unknown>) => Promise<void>;
+    debouncedSearch: (q: string) => Promise<{ results: PagefindResult[] } | null>;
+  }
+
+  const input = document.getElementById('q') as HTMLInputElement | null;
+  const form = document.getElementById('search-form') as HTMLFormElement | null;
+  const status = document.getElementById('search-status');
+  const list = document.getElementById('search-results');
+  const headerInput = document.getElementById('site-search') as HTMLInputElement | null;
+
+  let pagefind: Pagefind | undefined;
+  async function load(): Promise<Pagefind | undefined> {
+    if (pagefind) return pagefind;
+    try {
+      const url = '/pagefind/pagefind.js';
+      pagefind = (await import(/* @vite-ignore */ url)) as Pagefind;
+      await pagefind.options({ excerptLength: 28 });
+      return pagefind;
+    } catch {
+      if (status)
+        status.textContent = 'Search is not available here. It works on the published site.';
+      return undefined;
+    }
+  }
+
+  function escapeText(s: string) {
+    const span = document.createElement('span');
+    span.textContent = s;
+    return span.innerHTML;
+  }
+
+  async function run(q: string) {
+    if (!status || !list) return;
+    const query = q.trim();
+    const params = new URLSearchParams(window.location.search);
+    if (query) params.set('q', query);
+    else params.delete('q');
+    const qs = params.toString();
+    history.replaceState(null, '', qs ? `?${qs}` : window.location.pathname);
+    if (headerInput) headerInput.value = query;
+
+    if (!query) {
+      status.textContent = '';
+      list.innerHTML = '';
+      return;
+    }
+    const pf = await load();
+    if (!pf) return;
+    const search = await pf.debouncedSearch(query);
+    if (search === null) return; // a newer search replaced this one
+    const top = await Promise.all(search.results.slice(0, 25).map((r) => r.data()));
+    const n = search.results.length;
+    status.textContent =
+      n === 0
+        ? `Nothing found for "${query}". Try a shorter or different word.`
+        : n === 1
+          ? 'One page found.'
+          : n > 25
+            ? `${n} pages found. The best 25 are shown.`
+            : `${n} pages found.`;
+    list.innerHTML = top
+      .map((r) => {
+        const title = escapeText(r.meta.title ?? r.url);
+        const section = r.meta.section ? `<p class="meta">${escapeText(r.meta.section)}</p>` : '';
+        // Pagefind excerpts are escaped text with <mark> around the matches.
+        return `<li><a href="${encodeURI(r.url)}">${title}</a>${section}<p class="excerpt">${r.excerpt}</p></li>`;
+      })
+      .join('');
+  }
+
+  if (input && form) {
+    const initial = new URLSearchParams(window.location.search).get('q') ?? '';
+    input.value = initial;
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      void run(input.value);
+    });
+    input.addEventListener('input', () => void run(input.value));
+    if (initial) void run(initial);
+    else input.focus();
+  }
+</script>
