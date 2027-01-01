@@ -56,7 +56,7 @@ Baldock describes the Nippy as having pressed steel panels, a boot lid with a cu
 
 From the two-bearing handbook of about 1935 to 1936 (publication 1400): the sports model had 3.50-19 tyres when the saloons had 17 in wheels, and a ground clearance of 4 1/2 in against three figures between about 6 in and 7 1/2 in for the other models, according to tyres. Those figures describe how low the car sits.
 
-<!-- figure: AEB Nippy in side view showing the low build, cut-down doors, rounded tail with curved boot lid and 19 in wire wheels -->
+![A green Austin Seven Nippy two-seater with wire wheels and a low windscreen, seen from the front three-quarter.](/images/models/nippy-1935.webp "A 1935 Nippy at the Prins Bertil Memorial in Sweden, 2008.")
 
 ## Prices at works
 

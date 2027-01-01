@@ -42,11 +42,14 @@ sources:
   - title: Handbook of the Austin Seven, publication 715F, June 1932 (Austin Motor Co.)
     url: https://a.storyblok.com/f/332646/x/067a9597f6/hb_1932_715f.pdf
     used_for: Sports engines' oil chamber and leather washer on the starting handle shaft
+  - title: "Austin Seven mechanical starter, 1923 (Bruce White pages), Austin Seven Friends"
+    url: https://austinsevenfriends.co.uk/Bruce/Mechanical_Starter.htm
+    used_for: "Electric starter standard from December 1924"
 ---
 
 ## The starter ring
 
-Sevens had an electric starter from November 1923 according to Wikipedia; Grace's Guide gives 1924. The starter pinion engages teeth on the flywheel assembly. A forum member states that on original flywheels the teeth were machined from the metal, and that fitted rings are replacements. David Cochrane describes the repair as machining the old teeth off the clutch cover plate and shrinking on a new ring, so on many cars the teeth are on the clutch cover plate bolted to the flywheel. Check yours.
+Electric starting was an option from late 1923 (November 1923 according to Wikipedia; Grace's Guide gives 1924) and standard from December 1924 (Bruce White, Austin Seven Friends); see [starter motor](/electrical/starter-motor/). The starter pinion engages teeth on the flywheel assembly. A forum member states that on original flywheels the teeth were machined from the metal, and that fitted rings are replacements. David Cochrane describes the repair as machining the old teeth off the clutch cover plate and shrinking on a new ring, so on many cars the teeth are on the clutch cover plate bolted to the flywheel. Check yours.
 
 Starters changed over the years, which matters for the teeth because the pinion enters from different sides:
 

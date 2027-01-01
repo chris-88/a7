@@ -37,6 +37,9 @@ sources:
   - title: GOV.UK, Historic (classic) vehicles, MOT exemption criteria (updated 19 May 2026, read 1 January 2027)
     url: https://www.gov.uk/government/publications/historic-classic-vehicles-mot-exemption-criteria/historic-classic-vehicles-mot-exemption-criteria--2
     used_for: Engine changes and substantial change
+  - title: "History and development of the Austin 7, 1922 to 1939 (The Seven Workshop)"
+    url: https://theaustinsevenworkshop.com
+    used_for: "1 5/16 in crankpins from chassis 97,489, October 1929"
 ---
 
 ## What the job is
@@ -76,7 +79,7 @@ New crankshafts have transformed Seven tuning. A7 Components organised a batch o
 | Type | Journal | Lubrication | Original application |
 |---|---|---|---|
 | BB1 | 1 1/8 in | Jet-fed | Standard cars 1923 to 1928 |
-| BB45 | 1 5/16 in | Jet-fed | Standard cars 1928 to 1936; sports and specials |
+| BB45 | 1 5/16 in | Jet-fed | Standard cars late 1929 to 1936 (the Seven Workshop timeline gives chassis 97,489, October 1929); sports and specials |
 | BB45p | 1 5/16 in | Pressure-fed | Ulster (special order) |
 | C1-224 | 1 1/2 in | Jet-fed | Type 65 and Nippy |
 | C1-224p | 1 1/2 in | Pressure-fed | Type 75 (Speedy); for highly tuned sports and racing |

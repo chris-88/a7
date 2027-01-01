@@ -28,6 +28,9 @@ sources:
   - title: GOV.UK, Historic (classic) vehicles, MOT exemption criteria (updated 19 May 2026, read 1 January 2027)
     url: https://www.gov.uk/government/publications/historic-classic-vehicles-mot-exemption-criteria/historic-classic-vehicles-mot-exemption-criteria--2
     used_for: Changes to axles and running gear to improve safety are not a substantial change
+  - title: "Austin frame record cards, BR series: side member, extension, cross-member, frame assemblies 1936/7 and front spring packing cards (A7CA Archive scan IC_A7_BR-FRAME)"
+    url: https://archive.a7ca.org/wp-content/uploads/IC_A7_BR-FRAME.pdf
+    used_for: "semi-Girling from chassis 249,701 (July 1936); frame for full Girling rear brakes from 286,571 (July 1938)"
 ---
 
 ## Start with what you have
@@ -42,7 +45,7 @@ Most complaints about Seven brakes come from wear and poor adjustment rather tha
 |---|---|
 | To 1930 | Footbrake on the rear wheels, handbrake on the front (1927 handbook) |
 | From 1930 | Coupled: pedal and lever both act on all four wheels (Wikipedia; 1934 handbook) |
-| Mid 1930s | Revised layouts; dates and details not verified on this page, see [semi-Girling](/brakes/semi-girling-1936-1939/) |
+| July 1936 | Semi-Girling brakes from chassis 249,701 (frame record cards); see [semi-Girling](/brakes/semi-girling-1936-1939/) |
 | Late 1938 | "Full Girling rod brakes" handbook, September 1938 (A7CA archive) |
 
 A common upgrade is simply to fit the later Austin system to an earlier car. Because this is a change of a type made while the Seven was in production, and made to improve safety, it is not a substantial change under the UK MOT exemption guidance.

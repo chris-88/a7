@@ -47,7 +47,7 @@ Fill to within 2 in of the top of the filler (1920s and 1932 handbooks) or about
 
 Dates for the radiator changes are from the Seven Workshop chronology; see [radiator cowls and shells](/cooling/radiator-cowls-and-shells/) and [what changed when](/models/what-changed-when/).
 
-<!-- figure: section through engine and radiator showing thermosyphon circulation: hot water up the top hose, cool water down the core and back through the bottom hose -->
+![Thermosyphon circulation: hot water up the top hose to the header tank, down through the core and back through the bottom hose to the block.](/images/diagrams/thermosyphon-cooling.svg "Thermosyphon circulation: no pump, just hot water rising and cool water sinking.")
 
 ## Pages in this section
 

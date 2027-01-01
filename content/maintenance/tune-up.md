@@ -29,6 +29,12 @@ sources:
   - title: David Armstrong, Austin Seven Spark Plug Guide (austinsevenfriends.co.uk)
     url: https://austinsevenfriends.co.uk/Bruce/Spark%20Plug%20Guide.htm
     used_for: Original and substitute plug types by head
+  - title: "Austin Motor Co., Handbook of the Austin Seven, publication 352 (early 1920s), A7CA Online Archive"
+    url: https://archive.a7ca.org/wp-content/uploads/HB_A7_352.pdf
+    used_for: "Tappet clearance 0.003 in; plug and magneto contact gaps 0.014 to 0.016 in; sump about three pints; gearbox about 2 to 3 pints; cooling 9 pints"
+  - title: "Austin Light Cars Running and Maintenance Instructions, publication 2230H, March 1950 (Austin Motor Co.), A7CA Online Archive"
+    url: https://archive.a7ca.org/wp-content/uploads/HB_2230H.pdf
+    used_for: "Tappet clearance 0.004 in; coil contact gap 0.012 in; plug gap 0.018 to 0.020 in (as read for the ignition and engine pages)"
 ---
 
 ## What the job is and when it is needed
@@ -52,11 +58,11 @@ Contact breaker points and condenser (coil cars), sparking plugs, tappet cover g
 | Setting | Factory figure | Notes |
 |---|---|---|
 | Firing order | 1-3-4-2 | Cylinder 1 at the front (radiator end) |
-| Tappet clearance, standard engine | 1932 and 1934: the thin blade of the tool-kit gauge, engine warm; 1937: 0.004 in with the engine hot | The thin blade's thickness is not printed in the handbooks checked. Owners commonly set 0.005 to 0.006 in inlet and 0.007 in exhaust (see below). |
+| Tappet clearance, standard engine | Early 1920s (352): 0.003 in; 1932 and 1934: the thin blade of the tool-kit gauge, engine warm; 1937: 0.004 in with the engine hot | The 1937 book gives 0.004 in as the thickness of the thin blade; the earlier books print no thickness. Owners commonly set 0.005 to 0.006 in inlet and 0.007 in exhaust (see below). |
 | Tappet clearance, 1932 sports engine (non-adjustable, hardened thimble) | Inlet 0.004 to 0.006 in, exhaust 0.006 to 0.008 in | Set by grinding or changing the thimble |
-| Sparking plug gap | 0.018 in (1932, 1934); 0.015 to 0.018 in (1937) | Too wide misfires at speed and under load; too small idles poorly |
-| Contact breaker gap, coil | Not printed in the handbooks checked | The Lucas ignition tool in later tool kits carries a 12 thou (0.012 in) feeler. See [points, condenser and coil](/ignition/points-condenser-and-coil/). |
-| Magneto points | Not printed in the handbooks checked | The magneto spanner in the tool kit carries a 14 thou (0.014 in) feeler. See [magneto service](/ignition/magneto-service-and-timing/). |
+| Sparking plug gap | 0.014 to 0.016 in (352, early 1920s); 0.018 in (1932, 1934); 0.015 to 0.018 in (1937); 0.018 to 0.020 in (2230H, 1950) | Too wide misfires at speed and under load; too small idles poorly |
+| Contact breaker gap, coil | 0.012 in at maximum opening (1400D, 1937; 2230H, 1950); the 1932 and 1934 books give no figure | The Lucas ignition tool in later tool kits carries a 12 thou (0.012 in) feeler. See [points, condenser and coil](/ignition/points-condenser-and-coil/). |
+| Magneto points | 0.014 to 0.016 in fully open (352, early 1920s) | The magneto spanner in the tool kit carries a 14 thou (0.014 in) feeler. See [magneto service](/ignition/magneto-service-and-timing/). |
 | Ignition timing (coil, 1934) | Fully advanced, spark at 1 1/2 to 2 in before top centre measured on the flywheel rim | The handbook says it cannot give an exact figure because engines differ; finish by road test |
 | Zenith, magneto-era car (1927) | Choke 15 mm, main jet 70, compensator 75 | |
 | Zenith 22FZ (1932) | Choke 15, main 70, compensating 75 | The slow-running figure in the 1932 scan is not legible |
@@ -64,7 +70,7 @@ Contact breaker points and condenser (coil cars), sparking plugs, tappet cover g
 
 ### Tappet clearance: why the figures disagree
 
-The standard handbooks never print a number for the ordinary engine until 1937, when the figure is 0.004 in hot. Earlier books tell the owner to use the thin blade of the supplied gauge. Club members have since used a range: one long-time Australian member sets 0.006 in inlet and 0.007 in exhaust, another 0.005 in inlet and 0.007 in exhaust, describing the "good book" figure as 0.006 in. Erring large costs a little noise and a little lift; erring small is the dangerous direction, because too small a gap can hold a valve off its seat when hot and burn it. If in doubt, set 0.006 in inlet and 0.007 in exhaust cold and check again warm.
+The earliest handbook (352) prints 0.003 in. The 1932 and 1934 books print no number and tell the owner to use the thin blade of the supplied gauge; the 1937 book gives 0.004 in hot and says that is the thin blade. Club members have since used a range: one long-time Australian member sets 0.006 in inlet and 0.007 in exhaust, another 0.005 in inlet and 0.007 in exhaust, describing the "good book" figure as 0.006 in. Erring large costs a little noise and a little lift; erring small is the dangerous direction, because too small a gap can hold a valve off its seat when hot and burn it. If in doubt, set 0.006 in inlet and 0.007 in exhaust cold and check again warm.
 
 ## Step by step
 

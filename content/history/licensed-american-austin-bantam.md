@@ -29,7 +29,7 @@ sources:
 
 The American Austin was the Seven's most ambitious overseas venture and its biggest commercial failure. Launched with enormous publicity in 1930, it sold a fraction of what its promoters claimed, collapsed in 1932, limped on to 1934, and was reborn as the American Bantam in 1937. Bantam's last important product was not a car at all: in 1940 it built the first prototype of the vehicle that became the wartime jeep.
 
-<!-- figure: 1930 American Austin roadster with Sakhnoffsky styling -->
+![A black American Austin coupé in side view with white-painted wheels.](/images/history/american-austin-1930.webp "A 1930 American Austin coupé. Commons has no roadster of that year.")
 
 ## How it started
 

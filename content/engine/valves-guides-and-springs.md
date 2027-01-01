@@ -36,6 +36,12 @@ sources:
   - title: Big end noise thread, Austin Seven Friends forum, August 2022
     url: https://austinsevenfriends.co.uk/forum/printthread.php?tid=7818
     used_for: Exhaust valve seat inserts fitted in a rebuild
+  - title: "Austin Motor Co., Handbook of the Austin Seven, publication 1182 (28th edition, 1934)"
+    url: https://a.storyblok.com/f/332646/x/82c070de4d/hb_1934_1182.pdf
+    used_for: "Split cotter described (1934)"
+  - title: "Austin Motor Co., Handbook of the Austin Seven, publication 1400D (April 1937), A7CA Online Archive"
+    url: https://archive.a7ca.org/wp-content/uploads/HB_A7_1400D.pdf
+    used_for: "Pin-type cotter illustrated (April 1937)"
 ---
 
 ## How the valve gear is arranged
@@ -55,7 +61,7 @@ Each valve stands upright in a guide pressed into the block, seats directly on t
 | Springs | Double | Sports and special engines | Cochrane; Birkett |
 | Sports valves | Tulip shaped, square recess for grinding instead of a screwdriver slot | Sports engines | Handbook 715F |
 
-The two suppliers disagree on exactly when pin fixing was used. Check your valves: a pin-type valve has a cross hole near the end of the stem and will not take collets.
+The two suppliers disagree on exactly when pin fixing was used. The handbooks narrow it a little: the 1934 handbook (1182) describes the split cotter, and the April 1937 handbook (1400D) illustrates a pin-type cotter. Check your valves: a pin-type valve has a cross hole near the end of the stem and will not take collets.
 
 **Valve sizes.** Neither the handbooks nor the parts lists read for this page give valve head or stem diameters. Cochrane sells a 9/32 in (7.1 mm) reamer for the valve guides, which gives the stem size class, and one supplier has described his new valves as 26 mm. Cochrane lists an oversize 29 mm inlet valve for sports use. Check against Woodrow's manual or the supplier's drawing before ordering.
 

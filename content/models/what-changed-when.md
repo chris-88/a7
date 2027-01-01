@@ -31,6 +31,21 @@ sources:
   - title: "Austin: Seven, Grace's Guide to British Industrial History"
     url: https://www.gracesguide.co.uk/Austin:_Seven
     used_for: Alternative dates for the starter and four-speed gearbox
+  - title: "Austin Seven mechanical starter, 1923 (Bruce White pages), Austin Seven Friends"
+    url: https://austinsevenfriends.co.uk/Bruce/Mechanical_Starter.htm
+    used_for: "Electric starter optional at the 1923 Motor Show, standard from December 1924"
+  - title: "History and development of the Austin 7, 1922 to 1939 (The Seven Workshop)"
+    url: https://theaustinsevenworkshop.com
+    used_for: "Dated changes with chassis numbers (starter, coupled brakes, low frame, three-bearing crank, Girling brakes)"
+  - title: "Austin frame record cards, BR series: side member, extension, cross-member, frame assemblies 1936/7 and front spring packing cards (A7CA Archive scan IC_A7_BR-FRAME)"
+    url: https://archive.a7ca.org/wp-content/uploads/IC_A7_BR-FRAME.pdf
+    used_for: "Low frame from chassis 198,596; Girling-brake frame from 249,701 (July 1936); full Girling rear frame from 286,571 (July 1938)"
+  - title: "Holland Birkett, \"The Austin Seven from the Special-Builder's Angle\", Motor Sport, May 1950"
+    url: https://www.motorsportmagazine.com/archive/article/may-1950/9/the-austin-seven-from-the-special-builders-angle/
+    used_for: "Hour-glass steering worm dated 1937"
+  - title: "Gearbox dating (Austin Seven Friends forum thread, citing Wyatt)"
+    url: https://austinsevenfriends.co.uk/forum/printthread.php?tid=4553
+    used_for: "Synchromesh on third and top from chassis 179368 (22 August 1933); second gear on high-frame cars from 30 July 1934"
 ---
 
 ## How to use this list
@@ -50,7 +65,7 @@ The year-by-year history of the company and the car is on [timeline](/history/ti
 | March 1923 | Bore increased from 54 to 56 mm, 696 cc to 747 cc (Wikipedia's date) | | Wikipedia |
 | 1923 | Castings numbered with prefix XL | | Baldock |
 | November 1923 | Cooling fan from car A1-2146 | est. 2,000 | Baldock |
-| November 1923 / January 1924 | Electric starter (Wikipedia November 1923; Baldock January 1924; Grace's Guide 1924) | | Wikipedia; Baldock; Grace's |
+| Late 1923 to December 1924 | Electric starter: a £9 option beside a mechanical starter at the 1923 Motor Show, standard from December 1924 (Bruce White). First fitting dated November 1923 (Wikipedia), December 1923 (Seven Workshop), January 1924 (Baldock) or 1924 (Grace's). See [starter motor](/electrical/starter-motor/) | | Bruce White; Wikipedia; Seven Workshop; Baldock; Grace's |
 | January 1924 | Detachable starting handle dropped | | Baldock |
 | 1924 | Factory sports model introduced | | Motor Sport 1983 |
 | Up to 1924 | Cylinder head casting XL 845 | | Baldock |
@@ -86,12 +101,13 @@ The year-by-year history of the company and the car is on [timeline](/history/ti
 | 1929 | Boat-tail two-seater (P) | | Baldock |
 | 1929 | Chromium-plated exterior fittings and Triplex glass throughout listed in the catalogue | | Catalogue 700 |
 | September 1929 | Last AD (car A9-9264); AE tourer, 2 1/2 in wider, heavier crankshaft, ball-change lever | 96597 | Baldock |
+| October 1929 | Crankpins 1 5/16 in from chassis 97,489; ball-change lever general from 99,900 (Seven Workshop) | 97489 | Seven Workshop |
 | October 1929 | Safety glass windscreen standard on the AE; car number series B | 97332 ends A9 | Baldock; A7CA |
 | February 1930 | EA sports ("Ulster") announced | | Baldock; A7CA |
 | March 1930 | Car number series B1 begins | 107228 | A7CA |
 | 27 May 1930 | RL steel saloon, first car B1 4793; coupled brakes; RG fabric saloon from B1 4791 | 111920; 111918 | Baldock |
 | September 1930 | AF steel tourer with coupled brakes (A7CA: mid 1930); milk delivery car; VD van | | Baldock |
-| 1930 | Front and rear brakes coupled (Wikipedia) | | Wikipedia |
+| July 1930 | Coupled brakes general from chassis 113,068 (Seven Workshop); Wikipedia gives 1930 | 113068 | Seven Workshop; Wikipedia |
 
 ## 1931 to 1934
 
@@ -108,17 +124,17 @@ The year-by-year history of the company and the car is on [timeline](/history/ti
 | Mid 1932 | AH tourer on the long chassis | est. 159,000 | Baldock |
 | September 1932 | Rear tank on the AH; AVH van | | Baldock |
 | October 1932 | RP saloon and PD two-seater: four-speed gearbox, 5-gallon rear tank with pump, Hardy Spicer joints, 1 1/4 by 7 in brake drums | est. 164,000 | Baldock; handbook 972 (November 1932) |
-| 1932 / 1933 | Four-speed gearbox (Wikipedia 1932; Grace's Guide text 1933) | | Wikipedia; Grace's |
-| 1933 | Synchromesh on third and top (Wikipedia); listed in catalogue 1060 | | Wikipedia; catalogue 1060 |
+| 1932 / 1933 | Four-speed gearbox (Wikipedia 1932; Grace's Guide text 1933; the Seven Workshop gives chassis 159,534, September 1932, as the 1933 model year) | 159534 | Wikipedia; Grace's; Seven Workshop |
 | January 1933 | Car number series B7 | | A7CA |
 | June 1933 | EB Sports 65 | est. 177,000 | Baldock |
 | August 1933 | Parts list 1029 applies from chassis 176,700 | 176700 | Parts list 1029 |
+| August 1933 | Synchromesh on third and top from chassis 179368, 22 August 1933 (Wyatt, quoted on the forum; Wikipedia: 1933); listed in catalogue 1060 | 179368 | Wyatt; Wikipedia; catalogue 1060 |
 | January 1934 | EK type 75 (Baldock; Austin Seven Friends says April 1934) | | Baldock |
 | 1934 | Direction indicators on the RP | | Baldock |
 | June or July 1934 | AEB Nippy (steel 65); APD Opal replaces PD; car number series C | est. 197,000 | Baldock |
-| July 1934 | Synchromesh extended to second gear; needle-roller front universal joint | | Baldock |
+| July 1934 | Synchromesh extended to second gear (in the 1934 handbook 1182; Wyatt: 30 July 1934 on high-frame cars; Birkett: 1935); needle-roller front universal joint | | Baldock; handbook 1182; Wyatt |
 | Summer 1934 | Three-letter factory codes beginning with A introduced for new models | | Baldock |
-| August 1934 | ARQ Ruby on the low frame, cowled radiator, 17 in wheels; AC Pearl; AAK Open Road tourer | est. 200,000 | Baldock; handbook 1182 |
+| August 1934 | ARQ Ruby on the low frame, cowled radiator, 17 in wheels; AC Pearl; AAK Open Road tourer. First low-frame chassis 198,596: July 1934 in the Seven Workshop list, August 1934 on Austin's rear-spring card (see [frame types](/chassis/frame-types/)) | 198596 | Baldock; handbook 1182; frame cards; Seven Workshop |
 
 ## 1935 to 1939
 
@@ -129,11 +145,11 @@ The year-by-year history of the company and the car is on [timeline](/history/ti
 | July or August 1935 | APE two-seater on the low frame; AAL tourer (Baldock's table; others say August 1936) | est. 230,000 | Baldock; A7CA |
 | 1935 | AVJ van with Girling brakes (Austin Seven Friends: November 1935) | | Baldock |
 | December 1935 | War Office contract V.2816, 253 APD two-seaters | 237001 to 240037 | Parts list 1395 |
-| 16 June 1936 | First three-bearing engine, M249052 (forum report) | | Forum |
+| June 1936 | Three-bearing engine: parts list 1406a applies from chassis 247,800; the Seven Workshop gives 247,765; first engine M249052 on 16 June 1936 (forum report) | 247765 | Parts list 1406a; Seven Workshop; forum |
 | July 1936 | Separate car numbers dropped; chassis number the only reference | About 249700 | A7CA; Baldock |
 | August 1936 | ARR New Ruby: three-bearing engine, strengthened frame and pillars, Girling brakes, raked screen | est. 250,000 | Baldock |
 | About September 1936 / January 1937 | ACA New Pearl (Baldock / A7CA) | | Baldock; A7CA |
-| December 1936 | Hourglass steering on the ARR | | Baldock |
+| December 1936 | Hourglass steering on the ARR (Birkett says 1937; see [steering box](/front-axle-steering/steering-box/)) | | Baldock; Birkett |
 | January 1937 | Last AC Pearls, on the ARR chassis | | Baldock |
 | February 1937 | Last Nippy (AEB) | | Baldock |
 | 1937 | Three-bearing jet-lubricated crankshafts in the Nippy | | Baldock |

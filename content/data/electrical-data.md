@@ -19,6 +19,12 @@ sources:
   - title: Tony Press, The Austin Seven Tools (Austin 7 Club Inc., Victoria)
     url: https://www.austin7club.org/Austin%20Seven%20Tools%20version%207.pdf
     used_for: Lucas ignition gauge with 12 thou feeler, magneto spanner with 14 thou feeler
+  - title: "Austin Motor Co., Handbook of the Austin Seven, publication 352 (early 1920s), A7CA Online Archive"
+    url: https://archive.a7ca.org/wp-content/uploads/HB_A7_352.pdf
+    used_for: "Tappet clearance 0.003 in; plug and magneto contact gaps 0.014 to 0.016 in; sump about three pints; gearbox about 2 to 3 pints; cooling 9 pints"
+  - title: "Austin Light Cars Running and Maintenance Instructions, publication 2230H, March 1950 (Austin Motor Co.), A7CA Online Archive"
+    url: https://archive.a7ca.org/wp-content/uploads/HB_2230H.pdf
+    used_for: "Tappet clearance 0.004 in; coil contact gap 0.012 in; plug gap 0.018 to 0.020 in (as read for the ignition and engine pages)"
 ---
 
 ## System
@@ -81,7 +87,7 @@ The handbook's method for finding dynamo output: switch on all lights, note the 
 |---|---|---|
 | Coil test | Strong regular spark across about 1/4 in from the coil lead to earth while the engine is turned | 1182 |
 | Points test | Ammeter needle rises and falls as the points close and open with the ignition on and the engine turned | 1182 |
-| Contact breaker gap | Not printed in the handbooks checked; the Lucas ignition gauge in later tool kits has a 0.012 in feeler; the magneto spanner has a 0.014 in feeler | Press |
+| Contact breaker gap | Coil: 0.012 in maximum opening (1400D, 1937; also 2230H, 1950); magneto: 0.014 to 0.016 in fully open (352, early 1920s); the 1932 and 1934 books give no figure; the Lucas ignition gauge in later tool kits has a 0.012 in feeler; the magneto spanner has a 0.014 in feeler | Press |
 | HT leads | 7 mm rubber-covered cable | 1182 |
 
 For wiring diagrams and conversions see [wiring and diagrams](/electrical/wiring-and-diagrams/) and [twelve-volt and alternator conversions](/electrical/twelve-volt-and-alternator-conversions/).

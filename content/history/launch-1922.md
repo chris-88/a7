@@ -35,6 +35,9 @@ sources:
   - title: "Austin Seven power to the people, 100 years on (Hagerty UK)"
     url: https://hagerty.co.uk/articles/austin-seven-power-to-the-people-100-years-on
     used_for: "£165 as the commonly quoted launch price; average wage of about £5 a week"
+  - title: "Identifying Austin Sevens from their Factory Initials, Graham Baldock (A7CA, second edition 2018)"
+    url: http://archive.a7ca.org/wp-content/uploads/IdentifyingAustin7Booklet.pdf
+    used_for: "Type A cars 1 to 100 in November 1922; 747 cc Type B from mid November 1922"
 ---
 
 ## Spring 1922: the prototypes
@@ -43,7 +46,7 @@ On the Tuesday after Easter 1922, by [Stanley Edge](/history/stanley-edge/)'s ac
 
 Edge recalled that two cars were finished by Whitsun and that the third was shown to the works on Whit Monday at "the Flying Ground", the open ground at Longbridge later occupied by the office building known as the Kremlin. Whit Monday in 1922 fell on 5 June.
 
-<!-- figure: Herbert Austin in prototype XL1, 1922 -->
+![Black-and-white photograph of Herbert Austin, in a hat, driving an early open Austin Seven tourer.](/images/history/herbert-austin-driving-seven.webp "Herbert Austin at the wheel of an early Seven tourer. The photograph is in the Birmingham Museums Trust collection, which does not date it.")
 
 ## Which prototype survives
 
@@ -89,7 +92,7 @@ The car was mocked at first. Boddy records jokes and cartoons about the "Baby Au
 
 ## Into production
 
-Production began at Longbridge in January 1923 with the AB tourer, the first "Chummy". The first 100 chassis had the original 696 cc engine. From chassis 101, and from March 1923, the bore went up from 2 1/8 in to 2.2 in, giving 747 cc; that engine size then lasted, in its fundamentals, until 1939.
+Production began at Longbridge in January 1923 with the AB tourer, the first "Chummy". The first 100 chassis had the original 696 cc engine (Baldock dates these Type A cars to November 1922). From chassis 101 the bore went up from 2 1/8 in to 2.2 in, giving 747 cc; Wikipedia dates the change to March 1923 and Baldock to the Type B of mid November 1922 (see [what changed when](/models/what-changed-when/)). That engine size then lasted, in its fundamentals, until 1939.
 
 Output in the first year was modest: figures range from 1,936 (R. J. Wyatt) to nearly 2,500 (Wikipedia). See [production figures](/history/production-figures/). The slow start did not last. Arthur Waite's racing success at Brooklands and Monza in the spring of 1923 (see [Brooklands and records](/history/brooklands-and-records/)) gave the little car credibility that advertising could not, and by 1926 the Seven was more than half of everything Longbridge made.
 

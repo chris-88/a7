@@ -30,6 +30,9 @@ sources:
   - title: Steering box overhaul, Austin Seven Friends forum (2020)
     url: https://www.austinsevenfriends.co.uk/forum/printthread.php?tid=4222
     used_for: Felt seal sizes and soaking in glycerine (read as a search summary; the forum was unavailable when checked)
+  - title: "Identifying Austin Sevens from their Factory Initials, Graham Baldock (A7CA, second edition 2018)"
+    url: http://archive.a7ca.org/wp-content/uploads/IdentifyingAustin7Booklet.pdf
+    used_for: "Hourglass steering on the ARR from December 1936"
 ---
 
 ## Safety
@@ -46,7 +49,7 @@ The steering box, drop arm and the bracket that holds the box to the chassis car
 | Wear pattern | Wears at the straight-ahead teeth | Designed to mesh closely at straight-ahead, with more clearance towards the locks |
 | Adjustment | Cover drawn towards the worm by an adjusting screw; wheel can be turned to a fresh set of teeth | Limited; shims and end adjustment |
 
-Sources differ on the date. Birkett (1950) says the worm was made hour-glass shaped in 1937 to reduce wear. A forum owner describes a 1936 Opal dated 31 December 1936 with the worm and sector, and another calls it the "later (1936 on)" box. Identify the box on your car rather than relying on the date.
+Sources differ on the date. Baldock gives hourglass steering on the ARR from December 1936. Birkett (1950) says the worm was made hour-glass shaped in 1937 to reduce wear. A forum owner describes a 1936 Opal dated 31 December 1936 with the worm and sector, and another calls it the "later (1936 on)" box. Identify the box on your car rather than relying on the date.
 
 Late boxes have a cast iron casing with the column soft-soldered into it; the Bristol and Austin Seven Friends pages note this makes them popular on specials. Earlier boxes have an aluminium side cover.
 

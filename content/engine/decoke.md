@@ -98,7 +98,7 @@ If the valves need attention, do it now; see [valve grinding and tappet adjustme
 3. Lower the head squarely over the studs.
 4. Fit the washers and nuts finger tight.
 5. Tighten in stages, in a spiral from the centre outwards, a little at a time on each nut. No factory sequence was found; the handbooks say only to tighten the nuts evenly. Work up to the final figure in three or four passes.
-6. Final figure: 20 lbf ft (27 Nm) is the figure given by John Hopwood for the Pre-War Austin Seven Club and used by many owners. Forum members report 18 to 25 lbf ft in use, and one found the iron round the top of the stud thread beginning to rise at 26 lbf ft on a 1937 block. Do not go above about 20 to 22 lbf ft on original studs. Stop if a nut keeps turning.
+6. Final figure: 20 lbf ft (27 Nm) is the figure given by John Hopwood for the Pre-War Austin Seven Club and used by many owners. Forum members report 18 to 25 lbf ft in use, and one found the iron round the top of the stud thread beginning to rise at 26 lbf ft on a 1937 block. The only factory figure found, 360 lb in (30 lbf ft) for 5/16 in studs from an Austin Service Journal of January 1939 as reprinted in the *Austin Seven Companion*, is quoted second hand on the same forum and regarded there as too high for old studs (see [engine specifications](/engine/specifications-and-clearances/)). Do not go above about 20 to 22 lbf ft on original studs. Stop if a nut keeps turning.
 7. Refit the water outlet with a new gasket, the plugs and leads, and refill the cooling system.
 
 ## Setting and adjustment

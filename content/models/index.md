@@ -46,7 +46,7 @@ Tourers and open cars:
 - [Chummy tourers, 1922 to 1926](/models/chummy-tourers-1922-1926/): types A, B and C, the prototypes and the first production cars.
 - [AD tourers, 1926 to 1929](/models/tourers-ad-1926-1929/).
 - [Tourers, 1929 to 1934](/models/tourers-1930-1934/): AE, AF, AG and AH.
-- [Open Road tourers](/models/open-road-tourer-aapq/): AAK and AAL, 1934 to 1939.
+- [Open Road tourers](/models/open-road-tourer-aak-and-aal/): AAK and AAL, 1934 to 1939.
 - [Two-seaters](/models/two-seaters/): the boat-tails P to PC, the PD, the Opal APD and the APE.
 - [Coupés B and BA](/models/coupes-b-and-ba/).
 
@@ -79,6 +79,8 @@ Coachbuilt cars:
 - [Overseas-bodied Sevens](/models/overseas-bodied-sevens/): Australian and other locally bodied cars.
 
 The licensed foreign versions (Dixi and BMW, Rosengart, American Austin and Bantam) are covered in the history section: see [licensed BMW and Dixi](/history/licensed-bmw-dixi/), [Rosengart](/history/licensed-rosengart/) and [American Austin and Bantam](/history/licensed-american-austin-bantam/).
+
+![Timeline chart of the Austin Seven models from 1922 to 1939, grouped as tourers, saloons, two-seaters and coupés, sports, vans and coachbuilt cars.](/images/diagrams/model-timeline.svg "The models in time, from the dates given on each model page. Spans are approximate.")
 
 ## A word on dates
 

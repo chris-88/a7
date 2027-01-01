@@ -32,6 +32,12 @@ sources:
   - title: Surviving Austin 7 Chassis Register, Austin Seven Clubs' Association (spreadsheet downloaded 1 January 2027)
     url: https://a7ca.org/chassis-register/
     used_for: Chassis numbers of surviving cars registered 1923 to 1926
+  - title: "Austin Seven mechanical starter, 1923 (Bruce White pages), Austin Seven Friends"
+    url: https://austinsevenfriends.co.uk/Bruce/Mechanical_Starter.htm
+    used_for: "Mechanical or electric starting at the 1923 Motor Show; electric starter standard from December 1924"
+  - title: "History and development of the Austin 7, 1922 to 1939 (The Seven Workshop)"
+    url: https://theaustinsevenworkshop.com
+    used_for: "Electric starter December 1923"
 ---
 
 ## The cars in brief
@@ -61,13 +67,13 @@ Baldock dates the B from mid November 1922 to June 1924; the A7CA list says "ear
 - Four-gallon fuel tank in a "scooped" scuttle. The 1923 handbook also gives 4 gallons.
 - No cooling fan until car A1-2146, in November 1923.
 - A 4 1/2 in detachable starting handle until January 1924.
-- Electric starter: Baldock lists it among the C's changes "from January 1924"; Wikipedia dates the starter to November 1923; Grace's Guide says 1924. Motor Sport's 1983 price history gives the 1924 tourer at £165, or £174 with an electric starter, so for a while the starter was an option.
+- Electric starter: Baldock lists it among the C's changes "from January 1924"; Wikipedia dates the starter to November 1923; the Seven Workshop to December 1923; Grace's Guide says 1924. Bruce White (Austin Seven Friends) says buyers had the choice of mechanical or electric starting at the 1923 Motor Show and that the electric starter became standard in December 1924 (see [starter motor](/electrical/starter-motor/)). Motor Sport's 1983 price history gives the 1924 tourer at £165, or £174 with an electric starter, so for a while the starter was an option.
 - Three-speed gearbox, swing door locks, running boards.
 - Early cars had no speedometer.
 
 Baldock says about 2,500 cars were made in 1923; Wikipedia says nearly 2,500 in the first year; Grace's Guide says about 2,000 in the first year.
 
-<!-- figure: type B Chummy in side view showing the scooped scuttle, pram hood and no door on the driver's side -->
+![A maroon Austin Seven tourer with its hood up, seen from the front three-quarter, showing the scuttle, hood and wire-spoked wheels.](/images/models/chummy-tourer-1925.webp "A 1925 tourer with the hood up, described on Commons as a 1925 Austin 7 Tourer.")
 
 ## Type C, June 1924 to early 1926
 

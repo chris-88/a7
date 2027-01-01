@@ -34,6 +34,18 @@ sources:
   - title: "Is the Austin 7 the most important car ever made (Goodwood, 2022)"
     url: https://www.goodwood.com/grr/road/news/is-the-austin-7-the-most-important-car-ever-made--axons-automotive-anorak/
     used_for: "Reliant engine described as a later adaptation of the Seven engine"
+  - title: "Austin frame record cards, BR series: side member, extension, cross-member, frame assemblies 1936/7 and front spring packing cards (A7CA Archive scan IC_A7_BR-FRAME)"
+    url: https://archive.a7ca.org/wp-content/uploads/IC_A7_BR-FRAME.pdf
+    used_for: "Frame for full Girling rear brake from chassis 286,571 (July 1938)"
+  - title: "Identifying Austin Sevens from their Factory Initials, Graham Baldock (A7CA, second edition 2018)"
+    url: http://archive.a7ca.org/wp-content/uploads/IdentifyingAustin7Booklet.pdf
+    used_for: "Big Seven CRW Forlite from March 1938"
+  - title: "Handbooks and parts lists collection (dated list of Austin Seven handbooks and parts lists with the chassis numbers each covers), A7CA Online Archive"
+    url: https://archive.a7ca.org/collections/handbooks-and-parts-lists/
+    used_for: "Big Seven handbook 1523 dated July 1937"
+  - title: "Austin catalogues (show brochures collection), A7CA Online Archive"
+    url: https://archive.a7ca.org/collections/show-brochures/
+    used_for: "Big Seven prices in catalogues 1574 (1937) and 1720 (1938)"
 ---
 
 ## Why the Seven had to go
@@ -47,12 +59,12 @@ The Big Seven went into production in July 1937. It was not a new car so much as
 | Item | Big Seven |
 |---|---|
 | First model | CRV Sixlite (six-light, four-door saloon), July 1937 |
-| Second model | CRW Forlite (two-door), January 1938 |
+| Second model | CRW Forlite (two-door), January 1938 (Baldock gives March 1938) |
 | Engine | New 900 cc four-cylinder side-valve, 25 bhp at 4,000 rpm |
 | Wheelbase | About 7 ft 3 in (the exact fraction is garbled in the source) |
-| Price | Just under £150 at launch |
+| Price | £160, or £155 with a fixed head, in the 1937 catalogue (No. 1574); the club history's "just under £150" matches the 1938 Sixlite at £149 10s (catalogue 1720) |
 
-Hagerty adds that the body was 6 1/2 in longer than the Ruby's and that about 20,000 were built up to 1939. Other published production figures vary; treat 20,000 as approximate. Dr D. C. M. Burns, writing to *Motor Sport* in 1977, gave July 1938 as the date the Big Seven was introduced, contradicting Staton Abbey's book; the 1937 production start date given by the club history is the one followed here, and the difference may be between first production and the 1939 model-year announcement.
+Hagerty adds that the body was 6 1/2 in longer than the Ruby's and that about 20,000 were built up to 1939. Other published production figures vary; treat 20,000 as approximate. Dr D. C. M. Burns, writing to *Motor Sport* in 1977, gave July 1938 as the date the Big Seven was introduced, contradicting Staton Abbey's book; Austin's own records settle it for 1937: the A7CA archive dates the first Big Seven handbook (publication 1523) to July 1937, and the 1937 catalogue (No. 1574) prices the car. Burns's July 1938 may be the 1939 model-year announcement.
 
 Wikipedia's Austin 8 article sums up the problem: the 900 cc Big Seven did little to revive sales, because its suspension and handling still dated from the early 1920s. It ran alongside the Seven rather than replacing it.
 
@@ -60,7 +72,7 @@ Wikipedia's Austin 8 article sums up the problem: the 900 cc Big Seven did littl
 
 Production wound down through the 1938 to 1939 season:
 
-- **July 1938**: the brakes changed from semi-Girling to full Girling on the rear only (*Austin Cars 1936 to 1939*, quoted by Burns).
+- **July 1938**: the brakes changed from semi-Girling to full Girling on the rear only (*Austin Cars 1936 to 1939*, quoted by Burns). Austin's frame record cards give the frame for the full Girling rear brake from chassis 286,571, July 1938.
 - **January 1939**: *The Motor*'s 1939 review listed five Seven models, including the Open Road Tourer at £115, the two-seater at £108 and the Pearl cabriolet at £129.
 - **January 1939**: the last saloon built, chassis 290570 (The Seven Workshop). Ken Cooke recorded a saloon on the 750 Club register, chassis 289460, first registered on 1 January 1939.
 - **February 1939**: the *Austin Service Journal* listed the AAL tourer, AC cabriolet, APE two-seater and ARR Ruby saloon as ceased.

@@ -26,7 +26,7 @@ sources:
 
 The first car to carry the BMW badge was an Austin Seven built under licence in Eisenach. The licence was taken out in 1927 by Fahrzeugfabrik Eisenach, which sold its cars as Dixis. BMW bought the company in 1928, kept building the car as the BMW 3/15, gradually changed it, and gave up the licence in 1932 when it had designs of its own ready. Around 28,000 of these German Sevens were built in all.
 
-<!-- figure: Dixi 3/15 DA-1 tourer, about 1928 -->
+![An orange and blue BMW Dixi open tourer at a car show.](/images/history/bmw-dixi-da2-1930.webp "A 1930 BMW 3/15 DA 2, described on Commons as a BMW Dixi.")
 
 ## The licence
 

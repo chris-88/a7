@@ -34,6 +34,12 @@ sources:
   - title: Austin 7, Wikipedia
     url: https://en.wikipedia.org/wiki/Austin_7
     used_for: Total production of about 290,000
+  - title: "Austin frame record cards, BR series: side member, extension, cross-member, frame assemblies 1936/7 and front spring packing cards (A7CA Archive scan IC_A7_BR-FRAME)"
+    url: https://archive.a7ca.org/wp-content/uploads/IC_A7_BR-FRAME.pdf
+    used_for: "Girling-brake frame from chassis 249,701 (July 1936)"
+  - title: "History and development of the Austin 7, 1922 to 1939 (The Seven Workshop)"
+    url: https://theaustinsevenworkshop.com
+    used_for: "1937 models from chassis 249,701, July 1936"
 ---
 
 ## The chassis number is the one that matters
@@ -86,7 +92,7 @@ Until July 1936 each car also had a car number, a works ledger number recorded o
 
 From mid 1934 car numbers took the new three-letter model prefix (the War Office parts list of December 1935 shows two-seaters numbered APD 2980 onwards). From July 1936, with the New Ruby, separate car numbers were dropped and the chassis number became the only reference.
 
-Both Baldock and Baildon place the figure 249701 beside the start of the "Jewel series" (Ruby and its relations) in July 1934. That figure does not fit the chassis numbers of surviving 1934 Rubies, which start at about 200,000 (see the table below), and it does fit mid 1936, when the three-bearing engine arrived at engine M249052 (forum report) and the car and chassis numbers were merged. The most likely reading is that 249701 marks the July 1936 change, but the sources do not say so plainly; ask the registrar if a car near that number is in question.
+Both Baldock and Baildon place the figure 249701 beside the start of the "Jewel series" (Ruby and its relations) in July 1934. That figure does not fit the chassis numbers of surviving 1934 Rubies, which start at about 200,000 (see the table below), and it does fit mid 1936, when the three-bearing engine arrived at engine M249052 (forum report) and the car and chassis numbers were merged. Austin's own records settle it: the frame record cards list the Girling-brake low frame from chassis 249,701, the A7CA archive's list starts parts list 1406b and the New Ruby body parts list 1521 at 249701, and the Seven Workshop dates the 1937 models to July 1936 at that number. Read 249701 as the start of the 1937 models and of chassis-only numbering in July 1936, not of the Ruby in 1934.
 
 ### Model car numbers in 1935
 

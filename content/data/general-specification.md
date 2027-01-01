@@ -28,6 +28,21 @@ sources:
   - title: National Motor Museum, Beaulieu, collection record for the 1928 Austin Seven Tourer
     url: https://nationalmotormuseum.org.uk/vehicle-collection/austin-seven-tourer-3/
     used_for: Production figure of 290,944 Sevens built 1923 to 1939
+  - title: "Austin Seven mechanical starter, 1923 (Bruce White pages), Austin Seven Friends"
+    url: https://austinsevenfriends.co.uk/Bruce/Mechanical_Starter.htm
+    used_for: "Electric starter optional at the 1923 Motor Show, standard from December 1924"
+  - title: "Identifying Austin Sevens from their Factory Initials, Graham Baldock (A7CA, second edition 2018)"
+    url: http://archive.a7ca.org/wp-content/uploads/IdentifyingAustin7Booklet.pdf
+    used_for: "747 cc Type B from mid November 1922"
+  - title: "Austin frame record cards, BR series: side member, extension, cross-member, frame assemblies 1936/7 and front spring packing cards (A7CA Archive scan IC_A7_BR-FRAME)"
+    url: https://archive.a7ca.org/wp-content/uploads/IC_A7_BR-FRAME.pdf
+    used_for: "Long chassis from October 1931; Girling-brake frame from chassis 249,701 (July 1936); frame for full Girling rear brakes from 286,571 (July 1938)"
+  - title: "Gearbox dating (Austin Seven Friends forum thread, citing Wyatt)"
+    url: https://austinsevenfriends.co.uk/forum/printthread.php?tid=4553
+    used_for: "Synchromesh on third and top from chassis 179368 (22 August 1933)"
+  - title: "History and development of the Austin 7, 1922 to 1939 (The Seven Workshop)"
+    url: https://theaustinsevenworkshop.com
+    used_for: "1933 models with four-speed gearbox and rear tank from chassis 159,534, September 1932"
 ---
 
 ## Specification as the handbooks printed it
@@ -71,19 +86,19 @@ Dates below come from Wikipedia's summary and from the dates of the handbooks an
 | Change | Date | Source basis |
 |---|---|---|
 | Launch with 696 cc engine (54 mm bore) | 1922 | Wikipedia |
-| Bore increased to 56 mm, 747 cc | March 1923 | Wikipedia |
-| Electric starter | November 1923 | Wikipedia |
+| Bore increased to 56 mm, 747 cc, from the 101st car | March 1923 (Wikipedia); mid November 1922 with the Type B (Baldock) | Wikipedia; Baldock |
+| Electric starter | Optional from late 1923 (Wikipedia: November 1923; other sources to January 1924), standard from December 1924 (Bruce White). See [starter motor](/electrical/starter-motor/) | Wikipedia; Bruce White |
 | Magneto replaced by coil ignition | 1928; first coil-engine handbook 619B is dated September or October 1928, first coil-engine parts list January 1929 from car A7-1600 | Wikipedia; A7CA archive; booklets list |
 | Coupled brakes (foot and hand both on all four wheels) | 1930 | Wikipedia |
-| Longer 6 ft 9 in wheelbase for the de luxe saloon | By 1932 (in the 1932 handbook) | Handbook 715F |
-| Four-speed gearbox, rear tank and new dashboard (RP saloon) | November 1932 handbook 972 | Booklets list; Wikipedia gives 1932 |
-| Synchromesh on third and top | 1933 | Wikipedia |
+| Longer 6 ft 9 in wheelbase for the de luxe saloon | October 1931, with the RN (frame record cards; Baldock); in the June 1932 handbook. See [frame types](/chassis/frame-types/) | Frame cards; Baldock; handbook 715F |
+| Four-speed gearbox, rear tank and new dashboard (RP saloon) | September 1932 from chassis 159,534 (Seven Workshop); October 1932 with the RP (Baldock); in the November 1932 handbook 972 | Booklets list; Wikipedia gives 1932 |
+| Synchromesh on third and top | 1933; from chassis 179368, 22 August 1933 (Wyatt, quoted on the forum) | Wikipedia; Wyatt |
 | Synchromesh extended to second | 1934 (in the August 1934 handbook) | Wikipedia; handbook 1182 |
 | Three-bearing crankshaft | From July 1936, parts list 1406a, chassis 247800 on | A7CA archive; Wikipedia gives 1936 |
-| Girling brakes | The archive lists a "full Girling rod brakes" handbook, 1725, dated September 1938, and parts list 1586 "full girling brakes" from chassis 277000, dated October 1937 in one list and October 1938 in the other | A7CA archive; booklets list |
+| Girling brakes | Semi-Girling from chassis 249,701 (July 1936) and a frame for full Girling rear brakes from 286,571 (July 1938), on the frame record cards. The archive lists a "full Girling rod brakes" handbook, 1725, dated September 1938, and parts list 1586 "full girling brakes" from chassis 277000, dated October 1937 in one list and October 1938 in the other | A7CA archive; booklets list |
 | End of production | 1939 | Wikipedia |
 
-The brief history of "semi-Girling" brakes from 1936 is not verified on this page; see the [brakes](/brakes/) section.
+The parts list date for chassis 277000 does not fit the frame card's 286,571 and is unresolved. See [semi-Girling brakes](/brakes/semi-girling-1936-1939/) for the brake changes.
 
 ## Production
 

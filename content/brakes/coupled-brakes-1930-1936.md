@@ -3,7 +3,7 @@ title: Coupled brakes, 1930 to 1936
 description: The coupled system in which both the pedal and the hand lever work all four brakes through the cross shaft, its adjusters, its known weaknesses and the changes made between 1930 and 1936.
 order: 30
 kind: reference
-applies_to: "Cars from 1930 until the semi-Girling brakes of 1936 to 1937"
+applies_to: "Cars from 1930 until the semi-Girling brakes of July 1936 (chassis 249,701)"
 sources:
   - title: Handbook of the Austin Seven, 28th edition, book no. 1182 (Austin Motor Co., 1934)
     url: https://a.storyblok.com/f/332646/x/82c070de4d/hb_1934_1182.pdf
@@ -26,6 +26,15 @@ sources:
   - title: Maintenance – checking over nuts, especially the big nuts (Nick Beck), Bristol Austin Seven Club
     url: https://ba7c.org/technical/maintenance-checking-over-nuts-especially-the-big-nuts/
     used_for: Original Austin brakes on the Mk 1 Ruby; loose radius arm nut
+  - title: "Identifying Austin Sevens from their Factory Initials, Graham Baldock (A7CA, second edition 2018)"
+    url: http://archive.a7ca.org/wp-content/uploads/IdentifyingAustin7Booklet.pdf
+    used_for: "Coupled brakes with the RL saloon, 27 May 1930; RP with 1 1/4 by 7 in drums, October 1932"
+  - title: "History and development of the Austin 7, 1922 to 1939 (The Seven Workshop)"
+    url: https://theaustinsevenworkshop.com
+    used_for: "Coupled brakes from chassis 113,068 (July 1930); wider brakes from 159,534 (September 1932)"
+  - title: "Austin frame record cards, BR series: side member, extension, cross-member, frame assemblies 1936/7 and front spring packing cards (A7CA Archive scan IC_A7_BR-FRAME)"
+    url: https://archive.a7ca.org/wp-content/uploads/IC_A7_BR-FRAME.pdf
+    used_for: "Wide brake drum cross-members from chassis 159,534 (September 1932); Girling-brake frame from 249,701 (July 1936); full Girling rear frame from 286,571 (July 1938)"
 ---
 
 ## Safety
@@ -46,7 +55,7 @@ The handbooks describe three adjustments:
 
 A forum contributor adds that the threaded section carrying the aluminium swivel balance piece is the front brake adjustment. This is how the split of effort between front and rear is set.
 
-<!-- figure: the coupled system from below: pedal, hand lever and ratchet, cross shaft with its centre bearing and offside concentric tube, compensating tube lever, four cables, the three adjusters -->
+![Coupled brakes from above: the pedal and the hand lever both act on the cross shaft, which has a centre bearing and concentric tubes on the offside; levers near each end pull the front cables and a compensating tube lever pulls the two rear cables. The foot brake wing nut, hand brake wing nut and rear cable fork-ends are marked.](/images/diagrams/coupled-brakes.svg "The coupled system and its three handbook adjusters. Both pedal and hand lever work all four brakes.")
 
 ## The offside concentric tubes
 
@@ -58,10 +67,10 @@ Birkett dates this arrangement to 1934, fitted to many 1933 cars as well, to sto
 
 | When | Change | Source |
 |---|---|---|
-| 1930 | Coupled brakes introduced | Wikipedia |
+| 1930 | Coupled brakes introduced (Baldock: RL saloon, 27 May 1930; Seven Workshop: general from chassis 113,068, July 1930) | Wikipedia; Baldock; Seven Workshop |
 | 1931 | Centre bearing for the cross shaft, so it pulls the brakes instead of bending its outer brackets | Birkett |
 | 1933 to 1934 | Concentric tube over the offside half of the cross shaft | Birkett |
-| 1934 | Shoes and drums widened from 1 in to 1 1/4 in | Birkett |
+| September 1932 | Shoes and drums widened from 1 in to 1 1/4 in, from chassis 159,534 (frame record cards; Seven Workshop; Baldock gives the RP of October 1932). Birkett says 1934 | Frame cards; Seven Workshop; Baldock; Birkett |
 | To mid-1935 | "Offset pivot" Austin brakes, with fork-end rear levers (part 1A7196, 2 1/4 in long) | Forum (Cornforth) |
 | 1936 | Shoe fulcrum pins moved outward and operating levers lengthened; Birkett says the long levers fit earlier cars | Birkett |
 

@@ -61,7 +61,7 @@ The headlamp story is confused in the sources. Hagerty's buying guide simply say
 
 The parts list of January 1929 (publication 670) applies from car number A7-1600, which is one marker of the coil-ignition AD.
 
-<!-- figure: AD tourer of 1928 showing wing-mounted headlamps, nickel radiator and closed-centre wheels -->
+![A red Austin Seven tourer with a black hood and side screens up and black wings.](/images/models/tourer-1928.webp "A 1928 tourer, described on Commons as a Chummy. Factory tourers of that year were type AD.")
 
 ## Specification
 

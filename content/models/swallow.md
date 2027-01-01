@@ -63,7 +63,7 @@ The Jaguar Heritage Trust describes the saloon's styling:
 
 Under the body it is an ordinary Seven of its year: the National Motor Museum's 1932 saloon has the 747 cc engine of 10.5 hp at 2,400 rpm and a top speed of 50 mph. The Goodwood article notes that its tourer, like other Sevens of its date, has no synchromesh and uncoupled brakes.
 
-<!-- figure: Swallow saloon in side view showing the pen-nib two-tone paint, peaked V windscreen and egg-shaped tail -->
+![A blue and white Austin Seven Swallow saloon from the rear quarter, showing the two-tone paint and the rounded tail with its spare wheel.](/images/models/swallow-saloon-1932.webp "A 1932 Swallow saloon, showing the two-tone paint and the rounded tail.")
 
 ## Prices
 

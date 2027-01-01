@@ -80,7 +80,7 @@ Baldock's notes:
 
 The 1938 catalogue adds that the Sixlite had pneumatic seat cushions, adjustable front seats and foot rests for the rear passengers, and could be had with a fixed head or a Pytchley sliding roof, and that even the cheaper Forlite had bumpers front and rear, with a Pytchley sliding head on the de luxe.
 
-<!-- figure: Big Seven Sixlite and Forlite side by side, showing four doors and six windows against two doors and four windows -->
+![A blue four-door Austin Big Seven saloon in side view, painted with RAF markings, at a military vehicle show.](/images/models/big-seven-1938.webp "A 1938 four-door Big Seven in side view, painted in RAF markings by a later owner.")
 
 ## Prices at works
 

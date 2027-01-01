@@ -37,6 +37,9 @@ sources:
   - title: "Austin 7 National Motor Museum tourer entry"
     url: https://nationalmotormuseum.org.uk/collections/vehicles/austin-seven-tourer-1
     used_for: "The Twenty-only policy from 1919 nearly ruining the company; the Seven as an alternative to the motorcycle combination"
+  - title: "Identifying Austin Sevens from their Factory Initials, Graham Baldock (A7CA, second edition 2018)"
+    url: http://archive.a7ca.org/wp-content/uploads/IdentifyingAustin7Booklet.pdf
+    used_for: "747 cc Type B from mid November 1922"
 ---
 
 ## The problem Austin was trying to solve
@@ -66,7 +69,7 @@ The car that emerged in 1922 set the pattern for the whole production run. Its m
 
 | Feature | 1922 specification | Notes |
 |---|---|---|
-| Engine | Four-cylinder side-valve, 696 cc, aluminium crankcase, cast-iron block and head | Enlarged to 747 cc from March 1923 |
+| Engine | Four-cylinder side-valve, 696 cc, aluminium crankcase, cast-iron block and head | Enlarged to 747 cc from the 101st car (March 1923 in Wikipedia; mid November 1922 in Baldock) |
 | Cooling | Thermosiphon, no water pump | Unchanged throughout production |
 | Crankshaft | Two main bearings | Three bearings from 1936 |
 | Ignition | Magneto | Coil from 1928 |
@@ -84,7 +87,7 @@ Four-wheel brakes were unusual on any car at this price in 1922, and Austin made
 
 The A-frame is the key to understanding the car mechanically. With the quarter-elliptic rear springs and the single transverse front spring it kept weight and part count down, which is what allowed the price. Later changes (the longer chassis in 1931, the low frame of the Ruby in 1934) were attempts to carry bigger, heavier bodies on what was still fundamentally the 1922 layout. See [frame types](/chassis/frame-types/).
 
-<!-- figure: plan view of the 1922 chassis showing the A-frame, transverse front spring and quarter-elliptic rear springs -->
+![Plan view of the A-shaped frame with the transverse front spring at the nose and quarter-elliptic springs at the rear ends of the rails.](/images/diagrams/chassis-plan.svg "The A-frame layout, with the transverse front spring and quarter-elliptic rear springs. The centre member shown was added in 1931.")
 
 ## Prototypes
 

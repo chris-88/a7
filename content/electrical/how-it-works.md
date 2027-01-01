@@ -48,7 +48,7 @@ On the 1931 to 1933 dynamos the half-charge resistance and a cartridge field fus
 
 The **cut-out** is a relay. When the dynamo's voltage rises above the battery's, it closes and connects them; when the dynamo slows and its voltage falls, it opens so the battery cannot discharge back through the dynamo. See [cut-out and charging control](/electrical/cut-out-and-charging-control/).
 
-<!-- figure: simplified third-brush charging circuit: armature, main and third brushes, field winding, half-charge resistance and switch, field fuse, cut-out, battery, ammeter -->
+![Charging circuit: the dynamo main brush feeds the cut-out, then the loads and the ammeter to the battery; the third brush feeds the field winding through the field fuse and the half-charge resistance, which the charge switch shorts out for full charge; everything returns through earth.](/images/diagrams/charging-circuit.svg "The six volt third-brush charging circuit, simplified.")
 
 ## Reading the ammeter
 

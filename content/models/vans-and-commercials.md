@@ -72,7 +72,7 @@ An upgrade of the VD and VE on the RN saloon's long chassis; Baldock notes it is
 
 The same specification as the RP saloon, and sometimes called the RP van. High frame, four-speed gearbox, a fully adjustable driver's seat, an optional passenger seat, a compartment under the rear floor for the spare wheel, jack and tools, and louvres above the rear doors. As on earlier vans, the van body was aluminium on an ash frame. Surviving AVHs in the register mostly carry chassis numbers from about 199,000 to 268,000 (26 vans).
 
-<!-- figure: AVH van of 1933 showing the RP front, high frame, louvres above the rear doors and the underfloor spare wheel compartment -->
+![A red Austin Seven van on an airfield, seen from the front three-quarter.](/images/models/van-1934.webp "A 1934 van at the Wings and Wheels show, Henstridge airfield.")
 
 ## AVJ, 1935 to 1937
 

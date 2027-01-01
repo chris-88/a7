@@ -19,6 +19,9 @@ sources:
   - title: Old Car Services, spares and services directory
     url: https://oldcarservices.co.uk/
     used_for: Existence of a published A7 bearings reference (Lucas and Remax part numbers, Payen gasket numbers and A7 bearings)
+  - title: "History and development of the Austin 7, 1922 to 1939 (The Seven Workshop)"
+    url: https://theaustinsevenworkshop.com
+    used_for: "1 5/16 in crankpins from chassis 97,489, October 1929"
 ---
 
 ## What is known
@@ -42,7 +45,7 @@ The Seven uses rolling bearings nearly everywhere and very few lip seals. Oil is
 | Bearing | Designation | Source | Notes |
 |---|---|---|---|
 | Rear main roller bearing, standard engine | SKF CRM 10 or RHP MRJ 1 1/4 | Forum (Tony Press, 2023) | He notes the originals may have had a special reduced internal clearance, no longer available |
-| Crankshaft journals | 1 1/8 in (early), 1 5/16 in (1928 to 1936), 1 1/2 in (Type 65, Nippy, Speedy) | A7 Components | Journal size, not bearing designation |
+| Crankshaft journals | 1 1/8 in (early), 1 5/16 in (1928 to 1936 in the A7 Components list; the Seven Workshop timeline dates the change to October 1929, chassis 97,489), 1 1/2 in (Type 65, Nippy, Speedy) | A7 Components | Journal size, not bearing designation |
 
 ## Not verified
 

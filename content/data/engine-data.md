@@ -28,6 +28,18 @@ sources:
   - title: Tony Press, The Austin Seven Tools (Austin 7 Club Inc., Victoria)
     url: https://www.austin7club.org/Austin%20Seven%20Tools%20version%207.pdf
     used_for: Feeler gauges on the magneto spanner (14 thou) and Lucas ignition tool (12 thou); 18 mm and 14 mm plug spanners
+  - title: "Identifying Austin Sevens from their Factory Initials, Graham Baldock (A7CA, second edition 2018)"
+    url: http://archive.a7ca.org/wp-content/uploads/IdentifyingAustin7Booklet.pdf
+    used_for: "747 cc Type B from mid November 1922"
+  - title: "History and development of the Austin 7, 1922 to 1939 (The Seven Workshop)"
+    url: https://theaustinsevenworkshop.com
+    used_for: "1 5/16 in crankpins from chassis 97,489, October 1929"
+  - title: "Austin Motor Co., Handbook of the Austin Seven, publication 352 (early 1920s), A7CA Online Archive"
+    url: https://archive.a7ca.org/wp-content/uploads/HB_A7_352.pdf
+    used_for: "Tappet clearance 0.003 in; plug and magneto contact gaps 0.014 to 0.016 in; sump about three pints; gearbox about 2 to 3 pints; cooling 9 pints"
+  - title: "Austin Light Cars Running and Maintenance Instructions, publication 2230H, March 1950 (Austin Motor Co.), A7CA Online Archive"
+    url: https://archive.a7ca.org/wp-content/uploads/HB_2230H.pdf
+    used_for: "Tappet clearance 0.004 in; coil contact gap 0.012 in; plug gap 0.018 to 0.020 in (as read for the ignition and engine pages)"
 ---
 
 ## Basic dimensions
@@ -37,7 +49,7 @@ sources:
 | Layout | Four cylinders in line, side valves, water-cooled, detachable head, aluminium crankcase | Handbooks |
 | Bore, 1922 to early 1923 | 54 mm (2.125 in) | Wikipedia |
 | Capacity, 1922 to early 1923 | 696 cc; RAC rating 7.2 hp | Wikipedia |
-| Bore, from March 1923 | 56 mm (2.2 in) | Handbooks; Wikipedia |
+| Bore, from the 101st car (March 1923 in Wikipedia; mid November 1922 in Baldock) | 56 mm (2.2 in) | Handbooks; Wikipedia; Baldock |
 | Stroke | 76 mm (3 in) | Handbooks |
 | Capacity | 747.5 cc | Handbooks |
 | RAC rating | 7.8 hp | Handbooks |
@@ -61,7 +73,7 @@ Sports and racing engines are on [engine tuning](/specials-tuning/engine-tuning/
 | Type | Journal size | Lubrication | Fitted to | Source |
 |---|---|---|---|---|
 | Early two-bearing | 1 1/8 in | Jet-fed big ends | Standard cars 1923 to 1928, mostly magneto engines | A7 Components (Phoenix equivalents) |
-| Later two-bearing | 1 5/16 in | Jet-fed | Standard cars 1928 to 1936; also sports and specials | A7 Components |
+| Later two-bearing | 1 5/16 in | Jet-fed | Standard cars from October 1929, chassis 97,489 (Seven Workshop; A7 Components says 1928) to 1936; also sports and specials | A7 Components; Seven Workshop |
 | Ulster | 1 5/16 in | Pressure-fed | Ulster | A7 Components |
 | Type 65 and Nippy | 1 1/2 in | Jet-fed | Type 65, Nippy | A7 Components |
 | Type 75 (Speedy) | 1 1/2 in | Pressure-fed | Speedy | A7 Components |
@@ -89,11 +101,11 @@ Wikipedia gives the journal diameter as 1.125 in, later increased to 1.3125 in, 
 
 | Item | Figure | Source |
 |---|---|---|
-| Tappet clearance, standard | Thin blade of the tool-kit gauge, engine warm (1932, 1934); 0.004 in hot (1937) | Handbooks |
+| Tappet clearance, standard | 0.003 in (352, early 1920s); thin blade of the tool-kit gauge, engine warm (1932, 1934); 0.004 in hot (1937, where the book calls it the thin blade; also 2230H, 1950) | Handbooks |
 | Tappet clearance, 1932 sports | Inlet 0.004 to 0.006 in, exhaust 0.006 to 0.008 in; non-adjustable thimbles (cup type supercharged, mushroom type unsupercharged) | 715F |
 | Owners' practice | 0.005 or 0.006 in inlet, 0.007 in exhaust | See [tune-up](/maintenance/tune-up/) |
 | Sports valves | Tulip shape with a square recess for grinding | 715F |
-| Cotters | Split cotter; "pin" type on some later models | 1182; 1400D |
+| Cotters | Split cotter (1934 handbook); pin-type cotter illustrated in the April 1937 handbook; suppliers differ on the years, see [valves, guides and springs](/engine/valves-guides-and-springs/) | 1182; 1400D |
 | Safe engine speed, 1932 sports engines | About 5,000 rpm | 715F |
 | Valve timing | Not verified | See [camshaft and followers](/engine/camshaft-and-followers/) |
 
@@ -104,8 +116,8 @@ Wikipedia gives the journal diameter as 1.125 in, later increased to 1.3125 in, 
 | Type | Magneto to 1928; coil (Lucas) from 1928; supercharged sports engine on magneto in 1932 | Handbooks; Wikipedia |
 | Advance | Hand lever on the steering wheel (magneto cars); automatic centrifugal advance by 1934 | 352R; 1182 |
 | Static timing, coil (1934) | Spark at full advance with the flywheel 1 1/2 to 2 in before top centre at the rim; no exact figure given | 1182 |
-| Contact breaker gap | Not printed in the handbooks checked; feelers in the kit: 0.014 in on the magneto spanner, 0.012 in on the Lucas ignition tool | Press, tools study |
-| Plug gap | 0.018 in (1932, 1934); 0.015 to 0.018 in (1937) | Handbooks |
+| Contact breaker gap | Coil: 0.012 in maximum opening (1400D, 1937; also 2230H, 1950); magneto: 0.014 to 0.016 in fully open (352, early 1920s); the 1932 and 1934 books give no figure; feelers in the kit: 0.014 in on the magneto spanner, 0.012 in on the Lucas ignition tool | Press, tools study |
+| Plug gap | 0.014 to 0.016 in (352, early 1920s); 0.018 in (1932, 1934); 0.015 to 0.018 in (1937); 0.018 to 0.020 in (2230H, 1950) | Handbooks |
 | Plug renewal | Every 10,000 miles | Handbooks |
 | HT cable | 7 mm rubber-covered | 1182 |
 

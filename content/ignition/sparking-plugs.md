@@ -66,7 +66,7 @@ The dates in Armstrong's table (change from 18 mm to 14 mm for 1937) and the L77
 | Handbook 352 (mid-1920s, magneto) | 0.014 to 0.016 in |
 | Handbooks 715F (1932) and 1182 (1934) | 0.018 in |
 | Handbook 1400D | 0.015 to 0.018 in |
-| Handbook 2230H (late 1930s) | 0.018 to 0.020 in |
+| Handbook 2230H (March 1950) | 0.018 to 0.020 in |
 | Meshing Point (Bristol club) | 0.025 in |
 
 The handbooks explain the trade-off: too wide a gap causes misfiring at high speed and under heavy pulling at low speed with the throttle open; too small a gap causes poor idling. The wider club figure suits a healthy modern coil; a magneto car should stay near its handbook figure, because a magneto's spark is weaker at low speed and when retarded. Set gaps by bending the side (earth) electrode only. Never lever the centre electrode.

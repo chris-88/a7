@@ -60,7 +60,7 @@ Boddy, in 1968, adds that Austin's own sports Seven was sold fully equipped for 
 
 Motor Sport notes that the sports model cost £15 more than the Chummy at first, then £10.
 
-<!-- figure: 1924 factory sports two-seater in side view showing the pointed tail, raked column and scuttle lamps -->
+![A polished aluminium Austin Seven sports two-seater with a pointed tail, on show indoors.](/images/models/e-super-sports-1928.webp "A 1928 E Super Sports.")
 
 ## The Gordon England Brooklands Super Sports
 

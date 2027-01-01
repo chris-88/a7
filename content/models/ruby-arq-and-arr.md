@@ -29,6 +29,12 @@ sources:
   - title: Surviving Austin 7 Chassis Register, Austin Seven Clubs' Association (spreadsheet downloaded 1 January 2027)
     url: https://a7ca.org/chassis-register/
     used_for: Counts and chassis spread of surviving ARQ and ARR
+  - title: "Austin frame record cards, BR series: side member, extension, cross-member, frame assemblies 1936/7 and front spring packing cards (A7CA Archive scan IC_A7_BR-FRAME)"
+    url: https://archive.a7ca.org/wp-content/uploads/IC_A7_BR-FRAME.pdf
+    used_for: "semi-Girling from chassis 249,701 (July 1936); frame for full Girling rear brakes from 286,571 (July 1938)"
+  - title: "Holland Birkett, \"The Austin Seven from the Special-Builder's Angle\", Motor Sport, May 1950"
+    url: https://www.motorsportmagazine.com/archive/article/may-1950/9/the-austin-seven-from-the-special-builders-angle/
+    used_for: "Hour-glass steering worm dated 1937"
 ---
 
 ## The last Sevens
@@ -62,7 +68,7 @@ The Austin Seven Friends site adds hinged side vents in the bonnet and a slightl
 
 In August 1934 the handbook listed five models: de luxe saloon, saloon with fixed head, tourer, two-seater and sports two-seater. It gives maximum length 10 ft 6 1/2 in (3,213 mm), width 4 ft 4 in (1,320 mm), height 5 ft 3 in (1,600 mm), track 3 ft 4 in front and 3 ft 7 in rear (1,016 and 1,092 mm), ground clearance on the low frame 171 mm, 12 bhp at 2,600 rpm, synchromesh on top, third and second, overall ratios of 5.25, 8.73, 13.85 and 22.94 to 1, and 4.00-17 tyres on the saloon and cabriolet.
 
-<!-- figure: ARQ Ruby de luxe in side view showing the cowled radiator, bonnet side vents, sliding roof and enclosed spare wheel -->
+![A blue Austin Seven saloon in side view in a car park, with a cowled radiator and louvred bonnet side.](/images/models/ruby-side.webp "A Ruby-style saloon in side view. Commons files it under the Ruby but does not give the year or type.")
 
 ## ARR New Ruby, 1936 to 1939
 
@@ -72,14 +78,14 @@ Baldock's list of changes for the ARR:
 - Low frame strengthened, and the front door pillars strengthened.
 - A windscreen with more slope.
 - Girling brakes; a Silentbloc torque tube anchor.
-- "Hourglass" steering from December 1936.
+- "Hourglass" steering from December 1936 (Baldock; Birkett says 1937).
 - The rear waistline widens, slopes down and stops beneath the rear windows.
 - Rear quarter windows that partly wind down.
 - A cheaper fixed-head version with no bumpers and a detachable starting handle.
 
 From the New Ruby onwards the chassis number was the only number; separate car numbers were dropped in July 1936 (see [chassis numbers and dating](/models/chassis-numbers-and-dating/)).
 
-The brakes changed in two stages. The A7CA archive groups handbook 1725 of September 1938 as the "full Girling rod brakes" edition, and Baldock gives full Girling brakes on the AVK van from October 1938, so a late ARR may have full Girling brakes where an earlier one has the first, part-Girling system. See [semi-Girling brakes, 1936 to 1939](/brakes/semi-girling-1936-1939/).
+The brakes changed in two stages. Austin's frame record cards give the Girling-brake frame from chassis 249,701 (July 1936) and the frame for the full Girling rear brake from 286,571 (July 1938). The A7CA archive groups handbook 1725 of September 1938 as the "full Girling rod brakes" edition, and Baldock gives full Girling brakes on the AVK van from October 1938, so a late ARR may have full Girling brakes where an earlier one has the first, part-Girling system. See [semi-Girling brakes, 1936 to 1939](/brakes/semi-girling-1936-1939/).
 
 The September 1938 handbook gives maximum length 10 ft 7 in (3,260 mm), width 4 ft 3 in (1,295 mm), height 5 ft 3 in, 17 bhp at 3,800 rpm, crankshaft bearings front ball, centre plain and rear roller, overall ratios of 5.125, 8.51, 13.53 and 22.4 to 1 (reverse 28.8), tyres 4.00-17 and 4.75-16 (extra low pressure), and the 5-gallon (22.75 litre) rear tank with AC pump.
 
@@ -113,7 +119,7 @@ The 1938 catalogue describes the Ruby as a four-seater with pneumatic upholstery
 | Rear quarter windows | Hinged | Partly wind down |
 | Windscreen | More upright | More raked |
 | Engine | Two-bearing | Three-bearing (rib on crankcase side reported as a quick check) |
-| Steering | Earlier box | Hourglass from December 1936 |
+| Steering | Earlier box | Hourglass from December 1936 (Birkett: 1937) |
 | Number | Separate car number on the plate | Chassis number only |
 
 Rubies were cheap second-hand cars for decades, and parts were swapped freely, so expect mixtures: an ARQ body with a three-bearing engine, or an ARR with an earlier front end.
@@ -122,4 +128,4 @@ Rubies were cheap second-hand cars for decades, and parts were swapped freely, s
 
 Hagerty's buying guide singles out the Ruby's wooden dashboard as worth checking, and notes that the synchromesh was weak even when new, so a box that jumps out of gear or crunches needs attention. Steel panels over an ash frame mean rot can hide behind sound paint; see [ash framing](/body/ash-framing/).
 
-The Ruby range also included the [Pearl cabriolet](/models/pearl-cabriolet/), the [AAL Open Road tourer](/models/open-road-tourer-aapq/) and the AVJ and AVK [vans](/models/vans-and-commercials/).
+The Ruby range also included the [Pearl cabriolet](/models/pearl-cabriolet/), the [AAL Open Road tourer](/models/open-road-tourer-aak-and-aal/) and the AVJ and AVK [vans](/models/vans-and-commercials/).

@@ -44,7 +44,7 @@ Baldock's description:
 
 The A7CA list gives the AC from August 1934. Surviving AC cars in the register mostly carry chassis numbers between about 208,000 and 249,000 (93 cars).
 
-<!-- figure: AC Pearl with the hood in the half-open position, showing the exposed hood irons on the rear quarters -->
+![A grey Austin Seven Pearl cabriolet with its hood up, on display indoors.](/images/models/pearl-cabriolet-1935.webp "A 1935 Pearl cabriolet in the Museum of Liverpool. Its Commons description notes later changes, including hydraulic brakes.")
 
 ## ACA New Pearl
 

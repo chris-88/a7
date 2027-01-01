@@ -48,7 +48,7 @@ The drive from a Seven's gearbox to its rear wheels passes through:
 
 Because the torque tube takes the driving and braking reaction of the axle, the ball mounting at its front is a load-bearing joint, not just a cover. A loose ball or a perished mounting bush lets the axle wind up and knock, and in the worst case lets the axle move under braking.
 
-<!-- figure: side view of the transmission line from gearbox to axle, labelling front joint, propshaft, rear joint, torque tube ball, pinion -->
+![Side view of the transmission line: gearbox, front joint, propshaft, torque tube ball with the rear joint inside, torque tube carrying the pinion shaft, and the rear axle on its quarter-elliptic spring.](/images/diagrams/torque-tube-side.svg "The transmission line from gearbox to axle.")
 
 ## How it changed
 

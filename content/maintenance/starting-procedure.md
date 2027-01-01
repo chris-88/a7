@@ -23,11 +23,14 @@ sources:
   - title: Austin Motor Co., Handbook of the Austin Seven, publication 1182, Zenith 30 VEI section
     url: https://a.storyblok.com/f/332646/x/82c070de4d/hb_1934_1182.pdf
     used_for: Automatic strangler on the 65 Sports and the buzzing diaphragm as a reminder
+  - title: "Austin Seven mechanical starter, 1923 (Bruce White pages), Austin Seven Friends"
+    url: https://austinsevenfriends.co.uk/Bruce/Mechanical_Starter.htm
+    used_for: "Electric starter optional from the 1923 Motor Show, standard from December 1924"
 ---
 
 ## What the job is
 
-Every Seven has a starting handle, and from late 1923 almost every one has an electric starter as well. The handbooks assume you will use both: the handle to free the engine and, on early cars, to start it cold; the starter for everyday use once the engine is free.
+Every Seven has a starting handle. Electric starting was an option from late 1923 and standard from December 1924 (see [starter motor](/electrical/starter-motor/)), so almost every one has an electric starter as well. The handbooks assume you will use both: the handle to free the engine and, on early cars, to start it cold; the starter for everyday use once the engine is free.
 
 **Safety: the starting handle.** If the engine fires early it can kick the handle backwards. Hold the handle with the thumb on the same side as the fingers, not wrapped round, and pull upwards against compression; never push down. The 1927 handbook tells the driver to pull the handle upwards. Keep the car in neutral with the handbrake on, and never crank a car that is in gear. Make sure the handle is fully engaged with the starting dog before turning, as the later handbooks insist.
 

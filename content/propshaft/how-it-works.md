@@ -36,7 +36,7 @@ The propshaft has one job: to turn the bevel pinion. The torque tube has two: it
 
 Because the torque tube is rigid and pivots at its front end, the axle moves in an arc about that point as the springs flex. A universal joint at the pivot is needed to let the propshaft follow that arc. That is why the Seven's rear universal joint sits at the front of the torque tube, inside the socket, where the axle's pivot is. A second joint at the gearbox end allows for the angle between gearbox and propshaft, and for small misalignments.
 
-<!-- figure: diagram showing the axle arc about the torque tube ball and the rear joint at the pivot -->
+![Side view of the transmission: gearbox, front universal joint, propshaft, the torque tube ball and socket with the rear joint inside it, the torque tube to the rear axle, and a dashed arc showing the axle swinging about the ball.](/images/diagrams/torque-tube-side.svg "The axle swings in an arc about the torque tube ball, which is why the rear universal joint sits inside the ball.")
 
 ## The front joint
 

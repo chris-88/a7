@@ -3,7 +3,7 @@ title: Semi-Girling brakes, 1936 to 1939
 description: The semi-Girling brakes of the late Sevens, with Girling-pattern expanders and a separate adjuster for each shoe, the full Girling rod-operated rears of 1938, and how to set them up.
 order: 40
 kind: reference
-applies_to: "Cars from mid-1936 (some sources say 1937) to 1939; full Girling rears on late cars from mid-1938"
+applies_to: "Cars from chassis 249,701 (July 1936) to 1939; full Girling rears from chassis 286,571 (July 1938)"
 sources:
   - title: Holland Birkett, "The Austin Seven from the Special-Builder's Angle", Motor Sport, May 1950
     url: https://www.motorsportmagazine.com/archive/article/may-1950/9/the-austin-seven-from-the-special-builders-angle/
@@ -32,6 +32,12 @@ sources:
   - title: Maintenance – checking over nuts, especially the big nuts (Nick Beck), Bristol Austin Seven Club
     url: https://ba7c.org/technical/maintenance-checking-over-nuts-especially-the-big-nuts/
     used_for: Semi-Girling on the Mk 2 Ruby
+  - title: "Austin frame record cards, BR series: side member, extension, cross-member, frame assemblies 1936/7 and front spring packing cards (A7CA Archive scan IC_A7_BR-FRAME)"
+    url: https://archive.a7ca.org/wp-content/uploads/IC_A7_BR-FRAME.pdf
+    used_for: "Girling-brake frame from chassis 249,701 (July 1936); frame for full Girling rear brake from 286,571 (July 1938)"
+  - title: "History and development of the Austin 7, 1922 to 1939 (The Seven Workshop)"
+    url: https://theaustinsevenworkshop.com
+    used_for: "1937 models with Girling-type brakes from chassis 249,701, July 1936"
 ---
 
 ## Safety
@@ -50,9 +56,11 @@ Backplates on the 1936 to 1939 axles are detachable, and the drums are cast iron
 
 | Change | Date given | Source |
 |---|---|---|
+| Frame for Girling brakes (low frame) | From chassis 249,701, July 1936 | Austin frame record cards (Frame Assemblies 1936/7); date from the Seven Workshop list |
 | Semi-Girling introduced | Mid-1936 | Forum (John Cornforth) |
-| | 1937 | Birkett (1950) |
+| | 1937, which is the model year of cars built from July 1936 | Birkett (1950) |
 | Full Girling with plungers and rods on the rear only; fronts stay semi-Girling | July 1938 | Burns (1977), citing Austin Cars 1936 to 1939 |
+| Frame for full Girling rear brake | From chassis 286,571, July 1938 (card dated September 1938) | Austin frame record cards |
 | | Mid-1938; Birkett says "a few cars" in 1938 | Forum; Birkett |
 
 The Mk 2 Ruby (ARR, from 1936) has semi-Girling; the Mk 1 Ruby kept Austin's own brakes.

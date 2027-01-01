@@ -39,7 +39,7 @@ The Meteor was an Australian design built by several firms. The site adds that m
 
 Baldock records that Australia also imported Big Seven chassis in 1937 to 1939 and bodied them locally as open four-seater tourers and two-seater roadsters.
 
-<!-- figure: Australian-bodied Meteor sports Seven beside a Holden-bodied tourer -->
+![A dark blue Austin Seven Meteor speedster at a car display.](/images/models/meteor-speedster-1929.webp "A 1929 Meteor speedster at Sydney Motorsport Park, 2013. Commons has no Holden-bodied tourer to show beside it.")
 
 ## In the register
 

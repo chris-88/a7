@@ -61,7 +61,7 @@ Wikipedia describes Gordon England's method as a solid plywood shell, developed 
 
 Boddy notes that R J Wyatt's higher count of 350 to 400 Brooklands cars may include later Cup two-seaters. The A7CA archive records that "Mr Jo-Jo", a specially tuned Cup model, was used by Boyd-Carpenter for long-distance record attempts.
 
-<!-- figure: Gordon England Cup two-seater and a Gordon England fabric saloon -->
+![A polished aluminium Gordon England Cup Austin Seven with a pointed tail, in a museum display.](/images/models/gordon-england-cup-1928.webp "A 1928 Gordon England Cup model. Commons has no Gordon England fabric saloon to show beside it.")
 
 ## Survivors and identification
 

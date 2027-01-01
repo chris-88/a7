@@ -34,6 +34,9 @@ sources:
   - title: "Military Austin Seven thread (Austin Seven Friends forum)"
     url: https://austinsevenfriends.co.uk/forum/showthread.php?tid=9732
     used_for: "Mulliner military scout car bodies"
+  - title: "1929 Austin Seven Swallow, Jaguar Daimler Heritage Trust"
+    url: https://jaguarheritage.com/car/1929_austin_seven_swallow
+    used_for: "About 2,500 Swallow Sevens, 1927 to 1932, about 1,700 of them saloons"
 ---
 
 ## Why outside bodies
@@ -44,7 +47,7 @@ Outside coachbuilders offered things Austin did not: saloons before Austin had o
 
 *Motor Sport*'s 1930 review of the Boyd-Carpenter car made a useful distinction that still holds: there were special bodies on standard chassis, and there were cars with special treatment throughout, engine and chassis included.
 
-<!-- figure: Swallow two-seater, about 1928 -->
+![A cream and maroon Austin Seven Swallow two-seater with its hood up and a polished radiator, in a museum.](/images/history/swallow-1928.webp "A 1928 Swallow two-seater in the Coventry Transport Museum.")
 
 ## The main names
 
@@ -61,7 +64,7 @@ The Swallow Sidecar Company was founded in Blackpool in 1922 by William Lyons an
 - The Swallow two-seater sold for £175, with a saloon following in 1928.
 - The London dealer Henlys placed an order for 500 cars, according to Silodrome's history, and Swallow bought Seven chassis in batches of 50 to keep up.
 - Swallow moved to Coventry in 1928 and built bodies for Morris, Swift and Standard chassis as well.
-- Wikipedia puts Swallow's Seven output at about 3,500 bodies up to 1932. The National Motor Museum's 1932 Swallow saloon cost £187 new.
+- Wikipedia puts Swallow's Seven output at about 3,500 bodies up to 1932; the Jaguar Daimler Heritage Trust gives about 2,500, of which about 1,700 were saloons. The sources read do not explain the difference (see [Swallow](/models/swallow/)). The National Motor Museum's 1932 Swallow saloon cost £187 new.
 - From 1931 Lyons built complete cars under the SS name, and the company became Jaguar Cars Ltd in 1945.
 
 The earliest surviving Swallow Seven, DS 6866, one of only three Blackpool-built examples known, is owned by the Jaguar Daimler Heritage Trust and is often called "the first Jaguar".

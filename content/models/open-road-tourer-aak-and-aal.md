@@ -28,10 +28,6 @@ sources:
     used_for: Chassis number spread and counts of surviving AAK and AAL
 ---
 
-## A note on the page name
-
-This page's address uses "aapq", a placeholder from the site's page plan. The factory codes for the Open Road tourers are AAK and AAL; there was no AAPQ.
-
 ## The two Open Road tourers
 
 When the Ruby saloon arrived in August 1934, the four-seater open car became the Open Road tourer. There were two quite different designs under the one name.

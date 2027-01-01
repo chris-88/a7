@@ -56,6 +56,18 @@ sources:
   - title: How To article 10, oil systems (3), John Bowring, Austin 7 Club Inc.
     url: https://www.austin7club.org/How%20To%2010.htm
     used_for: Three lengths of oil jet by period and the change of jet angle
+  - title: "Identifying Austin Sevens from their Factory Initials, Graham Baldock (A7CA, second edition 2018)"
+    url: http://archive.a7ca.org/wp-content/uploads/IdentifyingAustin7Booklet.pdf
+    used_for: "747 cc Type B from mid November 1922"
+  - title: "History and development of the Austin 7, 1922 to 1939 (The Seven Workshop)"
+    url: https://theaustinsevenworkshop.com
+    used_for: "Timeline: 1 5/16 in crankpins from chassis 97,489, October 1929"
+  - title: "Handbooks and parts lists collection (dated list of Austin Seven handbooks and parts lists with the chassis numbers each covers), A7CA Online Archive"
+    url: https://archive.a7ca.org/collections/handbooks-and-parts-lists/
+    used_for: "Parts list 1406a (three-bearing engine) from chassis 247,800"
+  - title: "Engine numbers thread, Austin Seven Friends forum"
+    url: https://www.austinsevenfriends.co.uk/forum/printthread.php?tid=3591
+    used_for: "First three-bearing engine M249052, 16 June 1936 (forum report)"
 ---
 
 ## Why this matters
@@ -69,14 +81,14 @@ Dates below are model years or approximate calendar years as the sources give th
 | Date | Change | Sources |
 |---|---|---|
 | 1922 | Launch engine: 54 mm (2.125 in) bore, 76 mm (3 in) stroke, 696 cc, magneto ignition, two roller-type main bearings | Wikipedia; parts list 353N lists pistons for 2.125 in cylinders |
-| March 1923 | Bore increased to 56 mm (2.2 in), giving 747.5 cc and an RAC rating of 7.8 hp | Wikipedia; handbook 352 |
+| March 1923 (Wikipedia); mid November 1922, from the 101st car (Baldock) | Bore increased to 56 mm (2.2 in), giving 747.5 cc and an RAC rating of 7.8 hp | Wikipedia; Baldock; handbook 352 |
 | 1923 to 1924 | Early pattern cam followers and tappet screws, replaced from about 1924 | Cochrane spares list |
 | 1928 | Coil ignition replaces the magneto: new crankcase front, timing cover and dynamo housing; the distributor is driven from the dynamo | Wikipedia; handbooks 619 and 619B |
-| 1929 to 1930 | Crankpins increased from 1 1/8 in (28.6 mm) to 1 5/16 in (33.3 mm), with a larger rear main bearing, new rods and new flywheel nut | Birkett (1929); Cochrane rods 1929 to 1936; Seven Workshop flywheel nut 1930 to 1939; Williams calls it "the 1930 type engine" |
+| 1929 to 1930 | Crankpins increased from 1 1/8 in (28.6 mm) to 1 5/16 in (33.3 mm), with a larger rear main bearing, new rods and new flywheel nut | Birkett (1929); Seven Workshop timeline: chassis 97,489, October 1929; Cochrane rods 1929 to 1936; Seven Workshop flywheel nut 1930 to 1939; Williams calls it "the 1930 type engine" |
 | About 1930 to 1932 | Flanged valve guides and flat valve chest cover with sheet cork joint give way to plain guides and a cover sealed with cork strip | Cochrane; Bristol A7 Club |
 | About 1932 | 12 bhp at 2,600 rpm quoted | Motor Sport, November 1938 |
 | 1934 to 1935 | Front main becomes a pair of angular contact ball bearings | Cochrane (1934); Seven Workshop (1935) |
-| 1936 | Three-bearing crankshaft with a plain centre main; centre main and camshaft bearings pressure fed | Wikipedia; handbook 1400D; Birkett gives 1937 |
+| June 1936 | Three-bearing crankshaft with a plain centre main; centre main and camshaft bearings pressure fed | Parts list 1406a from chassis 247,800; Seven Workshop chassis 247,765; forum: engine M249052, 16 June 1936; Wikipedia; handbook 1400D; Birkett gives 1937, the model year |
 | 1936 to 1937 | High compression head with its own gasket, water outlet and longer front studs; early Rubies kept the old head until the three-bearing engine | Seven Workshop; Cochrane; Bruce White pages |
 | 1937 | Shell big-end bearings replace white-metalled rods | Cochrane and Seven Workshop year ranges |
 | 1937 | 17 bhp at 3,800 rpm, sump 4 pints (sports 8 pints) | Handbook 1400D |
@@ -113,7 +125,7 @@ A forum thread on crank swaps lists the flywheel, rods and rear main bearing and
 
 ## Two-bearing and three-bearing engines
 
-The three-bearing engine arrived for 1936 (Wikipedia and the A7CA archive's grouping of the 1936 handbooks; Birkett says 1937). It has:
+The three-bearing engine arrived in June 1936: the A7CA archive lists parts list 1406a, for the three-bearing engine, from chassis 247,800; the Seven Workshop gives chassis 247,765; and a forum report puts the first engine, M249052, on 16 June 1936. Birkett's 1937 is the model year. It has:
 
 - a front ball bearing (a "double purpose" bearing in the parts list, taking thrust), a plain centre main in a housing with a bolted cap, and a rear roller bearing;
 - a camshaft with a plain centre bearing in halves instead of the roller race used on two-bearing engines;

@@ -47,7 +47,7 @@ The Austin Seven Friends site adds that a small number of R saloons were built i
 
 The R shared the tourer's running gear of its year: magneto ignition, three-speed gearbox, 6 ft 3 in (1,905 mm) wheelbase and the scuttle fuel tank. It also shared the running changes on the AD tourer, such as the move from 6 in to 7 in brakes in September 1927 (see [AD tourers](/models/tourers-ad-1926-1929/)).
 
-<!-- figure: R "top hat" saloon side view showing the tall roof, rectangular doors, split screen and scuttle lamps -->
+![A maroon and black Austin Seven saloon with a tall, upright body, on show indoors.](/images/models/top-hat-saloon-1927.webp "A 1927 saloon, described on Commons as a Top Hat saloon, at the NEC Classic Motor Show in 2017.")
 
 ## RK saloon, September 1928 to mid 1930
 

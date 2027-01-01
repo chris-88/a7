@@ -62,7 +62,7 @@ To make room for the centre bearing within the same crankcase length, the two ce
 | Camshaft centre bearing | Plain, in halves (two-bearing engines use a roller race) | Parts list 1406A |
 | Oil jets | Shortest type, smallest hole, to keep pressure up for the centre main | Bowring |
 
-<!-- figure: three-bearing crank beside a two-bearing crank, showing the thin centre webs and offset crankpins -->
+![Period line drawing of the three-bearing crankshaft and its bearings, labelled ball bearings at the front end, roller bearing at the rear end and special oil lead.](/images/engine/three-bearing-crank-1935.webp "The centre-bearing crankshaft as drawn in the Autocar Handbook, 13th edition, 1935.")
 
 ## Weak points
 

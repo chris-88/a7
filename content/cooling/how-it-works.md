@@ -34,7 +34,7 @@ sources:
 
 Water expands as it warms, so hot water is lighter than cold and floats on it. In a Seven the water in the cylinder jackets and head is heated by the engine, rises through the head outlet and top hose into the radiator header tank, and displaces the cooler water there. That water sinks through the radiator core, giving up heat to the air passing through the fins, and returns through the bottom hose to the bottom of the block (Peter Booth). No pump is needed as long as there is a continuous, unobstructed loop and a difference in temperature to drive it. The hotter the engine, the faster the flow.
 
-<!-- figure: the thermosyphon loop with arrows: jackets, head outlet, top hose, header tank, core, bottom tank, bottom hose, side water branch -->
+![Thermosyphon loop: hot water rises from the block jackets through the head outlet and top hose into the header tank, sinks through the radiator core and returns by the bottom hose to the side water branch on the block.](/images/diagrams/thermosyphon-cooling.svg "The thermosyphon loop. The flow is driven only by the difference in temperature, so the loop must stay full and clear.")
 
 ## What the system needs
 

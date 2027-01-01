@@ -33,7 +33,7 @@ sources:
 
 Herbert Austin was the engineer and industrialist whose name the Seven carried, and the person most directly responsible for it existing at all. He founded the Austin Motor Company in 1905, nearly lost it in 1921, and pushed the Seven through against the wishes of his own board in 1922. By the time he died in 1941 he was Lord Austin of Longbridge, and the little car had been out of production for two years.
 
-<!-- figure: portrait of Herbert Austin, about 1920 -->
+![Black-and-white head and shoulders portrait of Herbert Austin in later life, wearing a wing collar.](/images/history/herbert-austin-portrait.webp "Herbert Austin, in an undated portrait from the Birmingham Museums Trust collection.")
 
 ## Early life and Australia
 

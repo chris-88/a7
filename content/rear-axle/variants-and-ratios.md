@@ -64,6 +64,9 @@ sources:
   - title: Half shaft failure (Austin Seven Friends forum thread)
     url: https://austinsevenfriends.co.uk/forum/printthread.php?tid=1032
     used_for: Short half shafts come in two diameters
+  - title: "Austin frame record cards, BR series: side member, extension, cross-member, frame assemblies 1936/7 and front spring packing cards (A7CA Archive scan IC_A7_BR-FRAME)"
+    url: https://archive.a7ca.org/wp-content/uploads/IC_A7_BR-FRAME.pdf
+    used_for: "Long chassis from October 1931"
 ---
 
 ## Why this matters
@@ -79,7 +82,7 @@ A 1943 Motor Sport writer counted "nearly a dozen different types and variations
 | 1929 | Strengthened differential | Differential cage strengthened, bolts increased to 3/8 in; new pinion bearing arrangement (MJT 7/8 front, LT 1 intermediate) and angular contact differential carrier bearings from 1929 | Motor Sport 1950; Tony Press; Austin Seven Workshop |
 | 1930 | Screw-in torque tube | Torque tube screwed into the centre; external screw adjustment for the crown wheel bearings, so all meshing adjustment can be done from outside | Motor Sport 1950 |
 | 1931 | Flanged torque tube, adjusters retained | Two "double purpose" angular contact thrust races ahead of the pinion bearing, held by a nut on the pinion shaft; torque tube back to a bolted flange; adjusting collars kept | Motor Sport 1950; Tony Press; 1931 parts list |
-| 1932 | Long-wheelbase axle | De luxe saloon has longer half shafts and casings, 8:42 gears (5.25); separate pinion thrust housing in 1932 to 1938 differentials | Motor Sport 1950; Tony Press |
+| 1932 model (long chassis from October 1931) | Long-wheelbase axle | De luxe saloon has longer half shafts and casings, 8:42 gears (5.25); separate pinion thrust housing in 1932 to 1938 differentials | Motor Sport 1950; Tony Press |
 | 1933 on | "D" type | Final drive casing D-shaped and in one piece with the offside half-shaft casing. The August 1933 parts list gives "axle case centre with offside tube and end" for the 6 ft 9 in wheelbase. | Motor Sport 1950; 1933 parts list |
 | 1935 on | Ruby and later | Pinion on a larger roller race with a larger shaft at that point; 1 1/8 in x 2 1/2 in x 5/8 in roller journal in the 1937 list | Motor Sport 1950; 1937 parts list |
 

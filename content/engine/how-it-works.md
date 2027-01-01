@@ -82,7 +82,7 @@ Owners sometimes call the Seven's oiling "spit and hope". It sits between plain 
 
 The reading on the gauge is mostly the back pressure of oil being forced through the small jets, so it says more about the jets and the oil's temperature than about the bearings. A 1938 Motor Sport article gives the normal pressure as 2 to 5 lb per sq in (0.14 to 0.34 bar). The 1932 handbook warns that a sudden rise in pressure while running means an obstruction, usually a choked jet. Read [oil pressure and the button gauge](/engine/oil-pressure-and-the-button-gauge/) and [oil jets and lubrication system](/engine/oil-jets-and-lubrication-system/).
 
-<!-- figure: oil circuit diagram: sump, gauze, pump, gallery, two jets over the crank web pockets, relief valve, gauge pipe -->
+![Oil circuit: the pump draws from the sump through the gauze and delivers up to a gallery along the top of the crankcase; two jets spray into pockets on the crank webs, from which drillings feed the four big ends; a relief valve spills back to the sump and a pipe runs to the oil button or gauge.](/images/diagrams/engine-oil-circuit.svg "The oil circuit of a two-bearing engine, simplified. The jets feed the big ends; mains, pistons and cams rely on splash and oil mist.")
 
 The sports engines of the late 1920s and early 1930s used a different system, feeding oil under pressure through the front of a hollow crankshaft. See [sports and Ulster engines](/engine/sports-and-ulster-engines/).
 

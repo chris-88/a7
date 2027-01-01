@@ -74,7 +74,7 @@ Engine details are on [sports and Ulster engines](/engine/sports-and-ulster-engi
 
 In competition, a stripped supercharged car driven by the Earl of March and Sammy Davis won the 1930 Brooklands 500-mile race at 83.41 mph, and a fully equipped car averaged 64.97 mph in the 1930 Double Twelve to win the Autocar trophy for the best performance relative to price (Motor Sport 1980). More on the works cars is on [works racers](/history/works-racers/).
 
-<!-- figure: EA sports two-seater in side view showing the doorless aluminium body, low frame, pointed tail, fold-flat screen and outside exhaust -->
+![A red Austin Seven Ulster two-seater with a pointed tail, seen from the front three-quarter.](/images/models/ulster-1930.webp "A 1930 Ulster two-seater sports, described on Commons as an Austin Seven Ulster.")
 
 ## Genuine car or reproduction?
 

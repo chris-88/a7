@@ -43,6 +43,9 @@ sources:
   - title: "The Gordon England \"Brooklands\" Super Sports Austin Seven, Motor Sport, October 1968"
     url: https://www.motorsportmagazine.com/archive/article/october-1968/43/the-gordon-england-brooklands-super-sports-austin/
     used_for: "Brooklands Super Sports at £265 and Austin sports at £175"
+  - title: "Austin catalogues (show brochures collection), A7CA Online Archive"
+    url: https://archive.a7ca.org/collections/show-brochures/
+    used_for: "Tourer at £149 from 1 January 1925 (catalogue 460) and £122 10s in 1931 (catalogue 776)"
 ---
 
 ## The headline
@@ -68,7 +71,7 @@ Bill Boddy's 1983 summary for *Motor Sport*, drawing on period lists and R. J. W
 | 1934 | Open Road Tourer | £108 | Boddy 1983 |
 | January 1939 | Open Road Tourer | £115 | *The Motor*, via Cooke |
 
-Boddy notes that the exact dates of some of the intermediate cuts are hard to pin down from the motoring press.
+Boddy notes that the exact dates of some of the intermediate cuts are hard to pin down from the motoring press. Austin's own catalogues differ from his dates in places: £149 for the tourer from 1 January 1925 (catalogue 460) where he has £155 for the 1925 season, and £122 10s in 1931 (catalogue 776) beside his £118. The catalogue prices are tabled on [specifications compared](/models/specifications-compared/) and the model pages.
 
 ## Other body styles
 

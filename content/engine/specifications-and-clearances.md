@@ -86,6 +86,15 @@ sources:
   - title: Compression Ratios, Bristol Austin 7 Club
     url: https://ba7c.org/technical/compression-ratios/
     used_for: Chamber volume, gasket thicknesses, head thickness, measured ratios
+  - title: "Identifying Austin Sevens from their Factory Initials, Graham Baldock (A7CA, second edition 2018)"
+    url: http://archive.a7ca.org/wp-content/uploads/IdentifyingAustin7Booklet.pdf
+    used_for: "747 cc Type B from mid November 1922"
+  - title: "History and development of the Austin 7, 1922 to 1939 (The Seven Workshop)"
+    url: https://theaustinsevenworkshop.com
+    used_for: "Timeline: 1 5/16 in crankpins from chassis 97,489, October 1929"
+  - title: "Austin Motor Co., Handbook of the Austin Seven, publication 1182 (28th edition, 1934)"
+    url: https://a.storyblok.com/f/332646/x/82c070de4d/hb_1934_1182.pdf
+    used_for: "Dial gauge reading to 10 lb; cooling 9 to 10 pints"
 ---
 
 ## Read this first
@@ -107,7 +116,7 @@ Metric conversions are rounded.
 | Item | Figure | Status | Source |
 |---|---|---|---|
 | Bore, 1922 to early 1923 | 2.125 in (54 mm) | Factory | Parts list 353N; Wikipedia |
-| Bore, from March 1923 | 2.2 in (56 mm) | Factory | Handbook 352 |
+| Bore, from the 101st car (March 1923 in Wikipedia; mid November 1922 in Baldock) | 2.2 in (56 mm) | Factory | Handbook 352 |
 | Stroke | 3 in (76 mm) | Factory | Handbook 352 |
 | Capacity | 696 cc, then 747.5 cc | Factory | Handbook 352; Wikipedia |
 | Output | 10.5 bhp at 2,400 rpm (early); 12 bhp at 2,600 rpm (about 1932); 17 bhp at 3,800 rpm (1937) | Factory / Period | Handbooks 352 and 1400D; Motor Sport Nov 1938 |
@@ -120,7 +129,7 @@ Metric conversions are rounded.
 | Item | Figure | Status | Source |
 |---|---|---|---|
 | Crankpin, 1922 to 1929 | 1 1/8 in (28.6 mm) | Period / trade | Birkett; Seven Workshop |
-| Crankpin, 1929 or 1930 onwards | 1 5/16 in (33.3 mm) | Period / trade | Birkett; Seven Workshop |
+| Crankpin, late 1929 (chassis 97,489, October 1929, in the Seven Workshop timeline; Birkett's years are model years) onwards | 1 5/16 in (33.3 mm) | Period / trade | Birkett; Seven Workshop |
 | Crankpin, blown Ulster and later sports | 1 1/2 in (38.1 mm) | Period | Birkett |
 | Front main journal | 1.12475 to 1.125 in (28.57 to 28.58 mm), all engines | Forum, read from a 1929 factory drawing | Chris KC, thread 3257 |
 | Rear main journal, 1 1/8 in crank | 1 1/8 in (bearing sold as 1 1/8 in bore) | Trade | Seven Workshop |
@@ -193,7 +202,7 @@ Metric conversions are rounded.
 
 | Item | Figure | Status | Source |
 |---|---|---|---|
-| Capacity | 9 pints (1922, 1928); 9 to 10 pints (1932); 10 pints (1937) | Factory | Handbooks |
+| Capacity | 9 pints (1922, 1928); 9 to 10 pints (1932, 1934); 10 pints in the 1937 specification, 9 to 10 pints in its text | Factory | Handbooks |
 
 ## Tightening figures
 
@@ -204,7 +213,7 @@ Metric conversions are rounded.
 | Cylinder head nuts (5/16 in BSF) | 20 lbf ft (27 Nm) | Club | Hopwood (PWA7C); also Chris KC |
 | Cylinder head nuts | 18 to 20 lbf ft "recommended"; owners use 19 to 25 | Forum | Thread 7900 |
 | Cylinder head nuts, test | At 26 lbf ft the block metal round the top of the thread began to rise; 24 lbf ft was safe | Forum (stuartu) | Thread 7900 |
-| Cylinder head nuts, Service Journal | 360 in lb (30 lbf ft) for 5/16 in studs, quoted from the *Austin Seven Companion* citing an Austin Service Journal of January 1939 | Forum, second hand | Thread 7900; stuartu calls it "distinctly dodgy" |
+| Cylinder head nuts, Service Journal | 360 lb in (30 lbf ft) for 5/16 in studs, quoted from the *Austin Seven Companion* citing an Austin Service Journal of January 1939 | Forum, second hand | Thread 7900; stuartu calls it "distinctly dodgy" |
 | Big-end nuts (Nyloc) | 20 lbf ft (27 Nm) | Club | Hopwood |
 | Phoenix rod bolts | 35 lbf ft (47 Nm) | Forum (supplier and rebuilder) | Thread 8476 |
 | Little-end clamp screws | 10 lbf ft (14 Nm), Hopwood uses high tensile socket cap screws | Club | Hopwood |

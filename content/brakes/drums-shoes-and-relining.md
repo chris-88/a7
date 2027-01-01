@@ -38,6 +38,9 @@ sources:
   - title: Brake cross shaft - help needed please, Austin Seven Friends forum (January 2019)
     url: https://austinsevenfriends.co.uk/forum/showthread.php?tid=2292
     used_for: Shoe bedding taking longer on a Seven
+  - title: "Austin frame record cards, BR series: side member, extension, cross-member, frame assemblies 1936/7 and front spring packing cards (A7CA Archive scan IC_A7_BR-FRAME)"
+    url: https://archive.a7ca.org/wp-content/uploads/IC_A7_BR-FRAME.pdf
+    used_for: "Wide brake drum cross-members from chassis 159,534 (September 1932)"
 ---
 
 ## Safety
@@ -53,7 +56,7 @@ sources:
 |---|---|---|
 | Drum diameter | 7 in (178 mm) | Birkett (1928 car); Bowden Engineering's 1950s drums for 1936 to 1939 cars |
 | Shoe width to 1934 | 1 in (25 mm) | Birkett |
-| Shoe width from 1934 | 1 1/4 in (32 mm) | Birkett |
+| Shoe width from chassis 159,534, September 1932 (Birkett: 1934) | 1 1/4 in (32 mm) | Frame cards; Birkett |
 | Lining thickness, length, rivet size and count | Not verified | Measure your old linings; buy to match |
 | Drum maximum oversize | Not verified | Ask the reliner; the club archives and Woodrow's manual are the place to check |
 

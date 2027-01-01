@@ -29,7 +29,7 @@ sources:
 
 Rosengart built the Seven under licence in Paris from 1928. The early cars were close copies with French electrical and fuel equipment; later ones drifted steadily away from Longbridge practice, and Austin's royalties stopped in 1936. Rosengart went on making small cars with the Seven's 747 cc engine layout long after the licence had lapsed.
 
-<!-- figure: Rosengart LR2 tourer, about 1929 -->
+![A yellow and black Rosengart LR2 open tourer with its hood down, in a museum.](/images/history/rosengart-lr2-1929.webp "A 1929 Rosengart LR2 tourer.")
 
 ## Lucien Rosengart
 

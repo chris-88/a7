@@ -48,7 +48,7 @@ Australian tariffs, in place since before the First World War to encourage a hom
 
 Arthur Waite, Herbert Austin's son-in-law, returned to Australia in 1927 and set up Austin Distributors in Melbourne (see [Arthur Waite](/history/arthur-waite/)). His win in the 1928 100 Miles Road Race at Phillip Island, later counted as the first Australian Grand Prix, did the Seven's reputation there no harm.
 
-<!-- figure: Australian-bodied Meteor sports Seven, about 1929 -->
+![A cream Austin Seven Meteor sports two-seater with a pointed tail and wire wheels.](/images/history/meteor-1929.webp "A 1929 Meteor, an Australian-designed sports body on the Seven chassis.")
 
 ### The body builders
 

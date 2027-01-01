@@ -22,7 +22,7 @@ sources:
 
 The Seven is built on a separate steel frame shaped like a letter A. Two side members start close together at the front, where they are riveted to a nose piece that carries the transverse front spring, and splay outwards to the rear, where the quarter-elliptic rear springs are held in the ends of the rails. The side members are pressed steel channel of "top-hat" section. The engine and gearbox sit between the rails at the narrow front end, and the body is bolted on top. Motor Sport's 1950 survey for special builders described the frame as very flexible in torsion, and that flexibility shapes almost everything about how the car rides, how the body lasts and how the frame fails.
 
-<!-- figure: plan view of a short-wheelbase frame with nose piece, front and rear cross members, centre member and rear extensions labelled -->
+![Plan view of the A-shaped frame: side members meeting at a nose piece carrying the transverse front spring, front and rear cross-members, a centre member, and quarter-elliptic springs at the rear ends of the rails. The wheelbase is 6 ft 3 in on the short frame and 6 ft 9 in on the long and low frames.](/images/diagrams/chassis-plan.svg "The frame in plan. The short frame and, dashed, the rear axle position on the long and low frames.")
 
 Because the body contributes little stiffness on most models, the frame does most of the work. A sound, straight frame is the foundation of every good Seven. A frame that is cracked, sagging or twisted will make doors drop, bonnets fit badly and steering wander, however good the rest of the car is.
 

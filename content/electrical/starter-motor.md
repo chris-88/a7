@@ -35,6 +35,9 @@ sources:
   - title: Grace's Guide, Austin Seven
     url: https://www.gracesguide.co.uk/Austin:_Seven
     used_for: 1932 photograph showing the starter on the offside of the crankcase
+  - title: "Identifying Austin Sevens from their Factory Initials, Graham Baldock (A7CA, second edition 2018)"
+    url: http://archive.a7ca.org/wp-content/uploads/IdentifyingAustin7Booklet.pdf
+    used_for: "Electric starter from January 1924 (Type C changes)"
 ---
 
 ## What can hurt you
@@ -47,7 +50,7 @@ A starter draws a very heavy current. Disconnect the battery before touching its
 |---|---|---|
 | Earliest 1923 cars | None. The clutch housing had a two-piece top cover and the flywheel was not chamfered for a ring gear (Sheehan). | |
 | 1923 | A mechanical starter: a wire rope on a spring-loaded pulley which, when pulled, meshed a gear with the flywheel ring. At the 1923 Motor Show a Chummy with electric starting cost £174, £9 more than with the mechanical starter (Bruce White). No running car with one is known today. | Pull handle on the dash |
-| Late 1923 to 1924 | Electric starter introduced. Wikipedia dates it to November 1923; the Seven Workshop chronology lists a mechanical starter in November and an electric one in December 1923; the Bruce White article says electric starting was standardised in December 1924. | CAV switch |
+| Late 1923 to 1924 | Electric starter introduced. Wikipedia dates it to November 1923; the Seven Workshop chronology lists a mechanical starter in November and an electric one in December 1923; Baldock gives January 1924 and Grace's Guide 1924; the Bruce White article says electric starting was standardised in December 1924. | CAV switch |
 | To 1929 | The "bacon slicer" motor, mounted in a casing on top of the flywheel housing inside the car, lifted off a locating dowel after removing a stud on each side | CAV, then Lucas S2 from late 1926; S2 improved for the 1929 season (Moorcraft) |
 | 1929 to 1932 | A new motor, still over the gearbox inside the car, with a Bendix drive | Separate push switch; see the parts list for your year |
 | From September 1932 (1933 models) | Starter moved to a forward-facing position on the offside of the crankcase, under the bonnet (Seven Workshop; Grace's Guide) | Switch on the starter body |

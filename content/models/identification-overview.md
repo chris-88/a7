@@ -28,6 +28,9 @@ sources:
   - title: Handbook of the Austin Seven, publication 1182, August 1934
     url: https://a.storyblok.com/f/332646/x/82c070de4d/hb_1934_1182.pdf
     used_for: High and low frame ground clearances, 17 in wheels on Ruby and Pearl
+  - title: "Austin frame record cards, BR series: side member, extension, cross-member, frame assemblies 1936/7 and front spring packing cards (A7CA Archive scan IC_A7_BR-FRAME)"
+    url: https://archive.a7ca.org/wp-content/uploads/IC_A7_BR-FRAME.pdf
+    used_for: "Low frame from chassis 198,596"
 ---
 
 ## Why identification is harder than it looks
@@ -88,7 +91,7 @@ These are the features that most often settle an argument at a glance. Each mode
 | 8 in scuttle and 25 1/2 in bonnet | RM, RH, AG, PC, PF and PL, 1931 to 1932 | Baldock |
 | Wheelbase 6 ft 9 in (2,057 mm) instead of 6 ft 3 in (1,905 mm) | Long chassis: RN saloon from October 1931 and later models | Handbooks 715F and 972; Baldock |
 | Rear fuel tank and pump, four-speed box | From the RP and the rear-tank AH, about September and October 1932 | Baldock; handbook 972 |
-| Cowled radiator, low frame, 17 in wheels | Ruby and Pearl from August 1934 | Baldock; handbook 1182 |
+| Cowled radiator, low frame, 17 in wheels | Ruby and Pearl from chassis 198,596 (July or August 1934; see [frame types](/chassis/frame-types/)) | Baldock; handbook 1182; frame cards |
 | Strengthening rib on the crankcase side | Three-bearing engine, from mid 1936 (forum report; see engine numbers) | Austin Seven Friends forum |
 
 ## Frame height

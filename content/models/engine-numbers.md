@@ -67,7 +67,7 @@ For an exact date, R J Wyatt's book and the club registrars are the sources to u
 
 ## Telling a three-bearing engine from the outside
 
-A forum contributor gives a quick check: a strengthening rib halfway down the side of the crankcase identifies a three-bearing engine, built after July 1936. Check against the engine section before you rely on it. The 1938 handbook (publication 1725) lists the three-bearing engine's crankshaft bearings as front ball, centre plain, rear roller.
+A forum contributor gives a quick check: a strengthening rib halfway down the side of the crankcase identifies a three-bearing engine, built from June 1936 (see [what changed when](/models/what-changed-when/)). Check against the engine section before you rely on it. The 1938 handbook (publication 1725) lists the three-bearing engine's crankshaft bearings as front ball, centre plain, rear roller.
 
 ## Numbers on other engine parts
 

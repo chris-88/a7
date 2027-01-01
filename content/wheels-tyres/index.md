@@ -39,11 +39,11 @@ sources:
 | 1932 to 1934 | 19 in wire wheels, W.M.3-19 rims | 3.50 x 19 | Austin handbooks 1932 and 1934 |
 | 1933 to 1935 | 19 in | 3.50-19 | Vintage Tyres |
 | 1933 to early 1937, Nippy and Speedy sports | 19 in | 3.50 x 19 | Birkett |
-| Ruby and later saloons, 1934 or 1935 on | 17 in wire wheels | 4.00 x 17 (Dunlop "90" on the Ruby) | Vintage Tyres; Longstone; Birkett |
+| Ruby saloon and Pearl cabriolet from 1934, later saloons | 17 in wire wheels | 4.00 x 17 (Dunlop "90" on the Ruby) | Handbook 1182 (1934); Vintage Tyres; Longstone; Birkett |
 | 1935 vans | 18 in | Some with a 3.25 motorcycle tyre at the front | Birkett |
 | 1936 to 1939, occasionally | 16 in | 4.75-16 | Vintage Tyres |
 
-When the 17 in wheels arrived is not settled in the sources read: Birkett's 1950 article ties them to the 1935 Ruby, and forum members to the first Ruby of 1934. Identify what is on your car by measuring the rim, not by the year.
+The 1934 handbook (publication 1182, 28th edition) settles when the 17 in wheels arrived: it lists 4.00-17 tyres on the Ruby saloon and Pearl cabriolet and 3.50-19 on the other models, so they came with the first Ruby of 1934. Birkett's 1950 article ties them to the 1935 Ruby, probably by model year. Identify what is on your car by measuring the rim, not by the year.
 
 <!-- figure: a 19 in and a 17 in Austin Seven wire wheel side by side, with the three-stud centre visible -->
 

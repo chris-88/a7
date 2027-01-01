@@ -22,6 +22,9 @@ sources:
   - title: Austin 7 hydraulic brake conversion (Bowden Engineering, 1950s), Old Classic Car
     url: https://www.oldclassiccar.co.uk/austin7brakes.htm
     used_for: 7 in cast iron drums on 1936 to 1939 cars
+  - title: "Austin frame record cards, BR series: side member, extension, cross-member, frame assemblies 1936/7 and front spring packing cards (A7CA Archive scan IC_A7_BR-FRAME)"
+    url: https://archive.a7ca.org/wp-content/uploads/IC_A7_BR-FRAME.pdf
+    used_for: "Wide brake drum cross-members from chassis 159,534 (September 1932); Girling-brake frame from 249,701 (July 1936); full Girling rear frame from 286,571 (July 1938)"
 ---
 
 ## At each wheel
@@ -44,7 +47,7 @@ Peter Booth's article for the Victorian club adds a further subtlety: a symmetri
 |---|---|---|---|
 | Drum diameter | 7 in (178 mm) | Birkett, for 1928; Bowden Engineering's 1950s kit offered 7 in cast iron drums for 1936 to 1939 | Measure yours |
 | Shoe and drum width to 1934 | 1 in (25 mm) | Birkett | |
-| Shoe and drum width from 1934 | 1 1/4 in (32 mm) | Birkett | Bristol club articles refer to both widths |
+| Shoe and drum width from chassis 159,534, September 1932 (Birkett: 1934) | 1 1/4 in (32 mm) | Frame cards; Birkett | Bristol club articles refer to both widths |
 
 Lining thickness and length were not verified for this page; measure the old linings and buy to suit your shoes. See [drums, shoes and relining](/brakes/drums-shoes-and-relining/).
 
@@ -73,9 +76,9 @@ Birkett noted that what matters is drum size relative to tyre diameter, so the l
 - 1930: coupled brakes.
 - 1931: a centre bearing for the cross shaft so it pulls the brakes instead of bending its brackets.
 - 1933 to 1934: a concentric tube over the offside half of the cross shaft, to stop it twisting.
-- 1934: shoes and drums 1 1/4 in wide.
+- September 1932: shoes and drums 1 1/4 in wide, from chassis 159,534 (frame record cards; Birkett says 1934).
 - 1935 to 1936: the "offset pivot" Austin brakes gave way to brakes with the shoe fulcrums moved outward and longer operating levers (Birkett says the long levers fit earlier cars).
-- 1936 to 1937: semi-Girling.
-- 1938: full Girling with rods at the rear only on late cars.
+- July 1936, from chassis 249,701 (frame record cards; Birkett says 1937): semi-Girling.
+- July 1938, from chassis 286,571 (frame record cards; Burns): full Girling with rods at the rear only.
 
 Each is described in its own page.

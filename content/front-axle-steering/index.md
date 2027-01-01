@@ -16,6 +16,9 @@ sources:
   - title: Austin 7 (Wikipedia)
     url: https://en.wikipedia.org/wiki/Austin_7
     used_for: Beam axle on transverse spring, worm and wheel steering
+  - title: "Identifying Austin Sevens from their Factory Initials, Graham Baldock (A7CA, second edition 2018)"
+    url: http://archive.a7ca.org/wp-content/uploads/IdentifyingAustin7Booklet.pdf
+    used_for: "Hourglass steering on the ARR from December 1936"
 ---
 
 ## Read this first
@@ -36,7 +39,7 @@ At each end of the beam a king pin (the handbook calls it a swivel pin) is cotte
 
 Steering is by worm and wheel (later worm and sector) in a box bolted to the chassis. The drop arm pulls a drag link, the "side tube" in the handbook, to a steering arm on the offside stub axle. A track rod, the "cross tube", links the two stub axles behind the beam.
 
-<!-- figure: plan view of the front end showing axle beam, transverse spring and shackles, radius arms meeting at the ball joint, steering box, drag link and track rod -->
+![Front end in plan: the axle beam with the transverse spring and its shackles, radius arms running back from the axle ends to a ball joint under the front of the gearbox, the steering box on the offside frame with the drag link running forward to the offside steering arm, and the track rod behind the axle.](/images/diagrams/front-axle-plan.svg "The front axle and steering in plan. The radius arms form the A that locates the axle fore and aft.")
 
 ## Pages in this section
 
@@ -63,7 +66,7 @@ The transverse spring and shackles are covered in [suspension](/suspension/front
 | 1922 on | Beam axle on transverse spring, radius arms to a central ball, worm and wheel box | Wikipedia; handbooks |
 | To 1936 | "Long" king pins with screw-in grease caps, used with Austin's own brakes | Austin Seven Friends forum; Austin Seven Workshop parts list |
 | 1936 to 1939 | "Short" king pins with core plugs, used with Girling-pattern brakes and detachable backplates | as above |
-| 1936 to 1937 | Hour-glass worm and sector box replaces the worm and wheel; sources put the change at late 1936 or 1937 | Birkett (1950); Austin Seven Friends forum |
+| 1936 to 1937 | Hour-glass worm and sector box replaces the worm and wheel; sources put the change at December 1936 (Baldock) or 1937 (Birkett) | Birkett (1950); Baldock; Austin Seven Friends forum |
 | 1937 | Radius arms made stronger and heavier, attached to the axle at two points | Birkett (1950) |
 
 Dates are as the sources give them. The Seven changed in small steps and a car can carry parts from another year, so identify what is fitted rather than what ought to be.

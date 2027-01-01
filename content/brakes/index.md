@@ -25,6 +25,15 @@ sources:
   - title: Brake shoes – A sticky problem resolved (Richard Rowe), Bristol Austin Seven Club
     url: https://ba7c.org/technical/brake-shoes-a-sticky-problem-resolved/
     used_for: Rear brake cam going over centre after adjusting for worn linings
+  - title: "Identifying Austin Sevens from their Factory Initials, Graham Baldock (A7CA, second edition 2018)"
+    url: http://archive.a7ca.org/wp-content/uploads/IdentifyingAustin7Booklet.pdf
+    used_for: "Coupled brakes with the RL saloon, 27 May 1930; RP with 1 1/4 by 7 in drums, October 1932"
+  - title: "History and development of the Austin 7, 1922 to 1939 (The Seven Workshop)"
+    url: https://theaustinsevenworkshop.com
+    used_for: "Coupled brakes from chassis 113,068 (July 1930); wider brakes from 159,534 (September 1932)"
+  - title: "Austin frame record cards, BR series: side member, extension, cross-member, frame assemblies 1936/7 and front spring packing cards (A7CA Archive scan IC_A7_BR-FRAME)"
+    url: https://archive.a7ca.org/wp-content/uploads/IC_A7_BR-FRAME.pdf
+    used_for: "Wide brake drum cross-members from chassis 159,534 (September 1932); Girling-brake frame from 249,701 (July 1936); full Girling rear frame from 286,571 (July 1938)"
 ---
 
 ## Read this first
@@ -73,10 +82,10 @@ Dates are those the sources give. Changes were made in production, not on 1 Janu
 |---|---|---|
 | 1922 | Four-wheel brakes; footbrake rear only, handbrake front | Wikipedia |
 | 1928 | Drums 7 in diameter, cable operated (as described for a 1928 Chummy) | Birkett (1950) |
-| 1930 | Front and rear brakes coupled | Wikipedia |
+| 1930 | Front and rear brakes coupled (Baldock: RL saloon, 27 May 1930; Seven Workshop: general from chassis 113,068, July 1930) | Wikipedia; Baldock; Seven Workshop |
 | 1931 | Centre bearing added to the brake cross shaft | Birkett |
 | 1933 to 1934 | Concentric tube over the offside half of the cross shaft, fitted on many 1933 cars and from 1934 | Birkett |
-| 1934 | Shoes and drums widened from 1 in to 1 1/4 in | Birkett |
+| September 1932 | Shoes and drums widened from 1 in to 1 1/4 in, from chassis 159,534 (frame record cards; Seven Workshop; Baldock gives the RP of October 1932). Birkett says 1934 | Frame cards; Seven Workshop; Baldock; Birkett |
 | Mid-1935 to 1936 | End of the "offset pivot" Austin brakes; fulcrum pins moved outward and levers lengthened | Forum (Cornforth); Birkett dates the fulcrum change 1936 |
-| Mid-1936 or 1937 | Semi-Girling brakes | Forum (Cornforth) says mid-1936; Birkett says 1937 |
-| July 1938 | Full Girling on the rear only, rod operated; fronts stay semi-Girling | Burns (1977) letter; forum (Cornforth) |
+| July 1936 | Semi-Girling brakes, from chassis 249,701 on the frame record cards; forum (Cornforth) says mid-1936; Birkett says 1937, the model year | Frame cards; forum; Birkett |
+| July 1938 | Full Girling on the rear only, rod operated; fronts stay semi-Girling; frame from chassis 286,571 | Burns (1977) letter; forum (Cornforth); frame cards |
