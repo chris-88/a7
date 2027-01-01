@@ -1,0 +1,9 @@
+content/
+dist/
+.astro/
+node_modules/
+package-lock.json
+docs/screenshots/
+src/styles/palette.css
+src/styles/house.css
+docs/content-brief.md
