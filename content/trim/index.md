@@ -1,6 +1,6 @@
 ---
 title: Trim
-description: The interior and weather equipment of the Austin Seven: seats and cushions, upholstery materials, door cards and headlinings, floor coverings, hoods and sidescreens, sunroofs and dashboards.
+description: 'The interior and weather equipment of the Austin Seven: seats and cushions, upholstery materials, door cards and headlinings, floor coverings, hoods and sidescreens, sunroofs and dashboards.'
 order: 0
 kind: reference
 sources:

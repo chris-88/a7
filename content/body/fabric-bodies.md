@@ -13,7 +13,7 @@ sources:
     used_for: Gordon England build on a wooden frame, aircraft principles, Rexine nailed on from the cowl back, about 1926 to 1930, price premium
   - title: "Weymann Fabric Bodies, Wikipedia"
     url: https://en.wikipedia.org/wiki/Weymann_Fabric_Bodies
-    used_for: Weymann system: metal joints so timber never touches timber, muslin over wire, cotton batting, synthetic leather top, aluminium mouldings over joints, dates, decline, rot
+    used_for: 'Weymann system: metal joints so timber never touches timber, muslin over wire, cotton batting, synthetic leather top, aluminium mouldings over joints, dates, decline, rot'
   - title: "Rexine, Wikipedia"
     url: https://en.wikipedia.org/wiki/Rexine
     used_for: What Rexine is, its maker, use in British car interiors from the 1920s, last roll in 2005

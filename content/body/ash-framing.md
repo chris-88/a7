@@ -10,7 +10,7 @@ sources:
     used_for: American white ash confirmed by a body builder, old woodwork used as patterns, band saw, trial fitting with the old panels, time taken
   - title: "AC 2 Litre saloon restoration, page 2: woodwork tips and adhesives (ac2litre.com)"
     url: https://ac2litre.com/restore2.html
-    used_for: General coachbuilding practice on another marque: ash choice, seasoning, avoid oak, birch WBP ply, adhesives, screw gauges and lengths, preservatives, painting the frame, panel pins
+    used_for: 'General coachbuilding practice on another marque: ash choice, seasoning, avoid oak, birch WBP ply, adhesives, screw gauges and lengths, preservatives, painting the frame, panel pins'
   - title: "Alvis Owner Club forum: Cross and Ellis ash body frame, glue or screws only"
     url: https://www.alvisoc.org/boards/topic/725/cross-and-ellis-ash-body-frame
     used_for: Argument for screws only so the frame can flex, originals assembled without glue

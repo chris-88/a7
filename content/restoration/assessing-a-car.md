@@ -1,6 +1,6 @@
 ---
 title: Assessing a car or a box of bits
-description: How to judge an Austin Seven restoration project before buying or starting: identity, completeness, chassis, body, running gear, and what a box of parts really contains.
+description: 'How to judge an Austin Seven restoration project before buying or starting: identity, completeness, chassis, body, running gear, and what a box of parts really contains.'
 order: 10
 kind: guide
 sources:

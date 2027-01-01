@@ -7,7 +7,7 @@ difficulty: specialist
 sources:
   - title: "Geoff Hall, A 1938 Austin 7 restoration, Austin 7 Club Inc."
     url: https://www.austin7club.org/1938%20Austin%207%20restoration.pdf
-    used_for: Sequence on a 1938 saloon: floor, sills and arches; scuttle; timber frame with trial fitting of old panels; rust repair; seats; filling and primer; paint; glazing; wings; interior and hood
+    used_for: 'Sequence on a 1938 saloon: floor, sills and arches; scuttle; timber frame with trial fitting of old panels; rust repair; seats; filling and primer; paint; glazing; wings; interior and hood'
   - title: "Austin Seven Friends forum: RP saloon sill and floor repairs (Chris KC, Peter Naulls, Goldnrust, Dave Mann)"
     url: https://austinsevenfriends.co.uk/forum/printthread.php?tid=9812
     used_for: Body-on versus body-off repair; bracing; A-posts, doors then sills; expect some spring-back

@@ -7,7 +7,7 @@ difficulty: intermediate
 sources:
   - title: "Austin Seven Friends forum: Nippy door drop and tail sag (NickB, Martin Prior, Chris KC, Tony Betts, Zetomagneto, JonE), 2018"
     url: https://austinsevenfriends.co.uk/forum/printthread.php?tid=2105
-    used_for: Causes of door drop: poor rear support, collapsed timbers, hinge screws pulling out of the B-post; wood kits; cost of original latches
+    used_for: 'Causes of door drop: poor rear support, collapsed timbers, hinge screws pulling out of the B-post; wood kits; cost of original latches'
   - title: "Austin Seven Friends forum: RP door hinge fastening (Reckless Rat, Smiley, Zetomagneto), March 2018"
     url: https://austinsevenfriends.co.uk/forum/printthread.php?tid=952
     used_for: RP door skin wrapped round the timber and held by tabs; hinges screwed into limited timber; dowel repair of stripped holes; insert nuts

@@ -12,7 +12,7 @@ sources:
     used_for: 1929 advertising leaflet "all exterior fittings chromium plated"; cars of May, July, October and December 1929 with nickel, mixed and chrome; German silver fittings
   - title: "Handbook of the Austin Seven, Book No. 715F, June 1932 (A7CA scan)"
     url: https://a.storyblok.com/f/332646/x/067a9597f6/hb_1932_715f.pdf
-    used_for: "All fittings are chromium plated" (1932)
+    used_for: '"All fittings are chromium plated" (1932)'
   - title: "Bill Sheehan, What colour is that Seven? (The Lightshaft, June 1974), Austin Seven Friends"
     url: https://austinsevenfriends.co.uk/Bruce/Austin_colours.htm
     used_for: Pre-1929 Chummy radiator surrounds black, then nickel, then chrome; Cup sports nickel radiator; Ruby grille; black Chummy headlamps

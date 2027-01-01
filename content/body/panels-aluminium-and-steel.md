@@ -10,7 +10,7 @@ sources:
     used_for: Standard bodies aluminium; steel panelling from 1931; Nippy steel from 1935
   - title: "AC 2 Litre saloon restoration, page 2: woodwork and panel tips (ac2litre.com)"
     url: https://ac2litre.com/restore2.html
-    used_for: General coachbuilding practice: panel pins, countersunk screws clear of panels, sealing panel edges, avoiding stainless against aluminium, avoiding oak
+    used_for: 'General coachbuilding practice: panel pins, countersunk screws clear of panels, sealing panel edges, avoiding stainless against aluminium, avoiding oak'
   - title: "1928 Austin Chummy restoration thread, Retro Rides forum, 2015"
     url: https://forum.retro-rides.org/thread/181946/1928-austin-chummy
     used_for: Chummy body with damaged aluminium sent away for welding; scuttle reshaped using a former and jack
