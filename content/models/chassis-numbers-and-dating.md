@@ -4,6 +4,9 @@ description: Where the chassis number is stamped on each period of Seven, how th
 order: 20
 kind: data
 sources:
+  - title: Austin service department index cards, 7 hp bodies (IC_A7_7HP_BODY), A7CA Online Archive
+    url: https://archive.a7ca.org/wp-content/uploads/IC_A7_7HP_BODY.pdf
+    used_for: ARQ and AC car numbers against chassis numbers in 1935
   - title: Identifying Austin Sevens from their Factory Initials, Graham Baldock (A7CA, second edition 2018)
     url: http://archive.a7ca.org/wp-content/uploads/IdentifyingAustin7Booklet.pdf
     used_for: Stamping positions, car number date sequence, Heritage ranges, first car and chassis numbers of RL, RG, RM and RH, last AD, CH A1 prefix
@@ -84,6 +87,10 @@ Until July 1936 each car also had a car number, a works ledger number recorded o
 From mid 1934 car numbers took the new three-letter model prefix (the War Office parts list of December 1935 shows two-seaters numbered APD 2980 onwards). From July 1936, with the New Ruby, separate car numbers were dropped and the chassis number became the only reference.
 
 Both Baldock and Baildon place the figure 249701 beside the start of the "Jewel series" (Ruby and its relations) in July 1934. That figure does not fit the chassis numbers of surviving 1934 Rubies, which start at about 200,000 (see the table below), and it does fit mid 1936, when the three-bearing engine arrived at engine M249052 (forum report) and the car and chassis numbers were merged. The most likely reading is that 249701 marks the July 1936 change, but the sources do not say so plainly; ask the registrar if a car near that number is in question.
+
+### Model car numbers in 1935
+
+A Longbridge service department card listing cars converted to the 1936 type of brakes shows how the new model car numbers ran against the chassis numbers. Ruby saloons from car ARQ 12436 (chassis 216940) to ARQ 22723 (chassis 227879), and Pearl cabriolets from car AC 567 (chassis 216174) to AC 863 (chassis 227232), appear on it. So by 1935 each model had its own car number series, running far below the chassis numbers, and the two cannot be converted into one another; record both.
 
 ## Fixed points from factory records
 

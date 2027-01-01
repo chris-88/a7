@@ -5,6 +5,9 @@ order: 100
 kind: reference
 applies_to: "Prototypes of 1922 and tourer types A, B and C, 1922 to early 1926"
 sources:
+  - title: Austin service department index cards, 7 hp bodies (IC_A7_7HP_BODY), A7CA Online Archive
+    url: https://archive.a7ca.org/wp-content/uploads/IC_A7_7HP_BODY.pdf
+    used_for: Factory card of body types A to D with car number ranges
   - title: Identifying Austin Sevens from their Factory Initials, Graham Baldock (A7CA, second edition 2018)
     url: http://archive.a7ca.org/wp-content/uploads/IdentifyingAustin7Booklet.pdf
     used_for: Type A, B and C dates, car number ranges, features and changes; survivor OK 6995
@@ -83,6 +86,18 @@ The C was the first big revision. Baldock's list of changes:
 - Flanges on the brake back plates to keep mud out.
 
 Car numbers for the C begin with a few scattered A1 numbers in the 4,400s and 4,500s and then run A1-4621 to A2-7073, with two cars in the range (A2-5516 and A2-6304) of unknown body type.
+
+## The factory's own record
+
+A handwritten Longbridge service department card, "Types of Bodies 7 HP", now in the A7CA archive, is the source behind the car number ranges above. It reads, in summary:
+
+| Car numbers | Body |
+|---|---|
+| A1-1 to 100 | Early type without running boards |
+| A1-101 to 4455 | Type B, with running boards and different front wings and stays; sloping screen and upright door |
+| A1-4456 to 4770 | Types B and C mixed (the reverse of the card lists them: B up to A1-4605 plus A1-4612, 4616, 4617, 4619, 4620 and 4770; C at A1-4456, 4512, 4531, 4571 and from A1-4606) |
+| A1-4771 to A2-7073, except A2-5516 and 6304 | Type C: body enlarged at the rear, altered front wings and stays and rear stays, upright screen |
+| From A2-7074, except 7092 and 7110 | Type D (West Works symbol 7AD): square-cornered hood, screen with arched lower edge and scuttle to suit, altered rear wings |
 
 ## Specifications from the handbooks
 

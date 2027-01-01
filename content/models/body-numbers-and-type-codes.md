@@ -4,6 +4,9 @@ description: The factory body type codes for every Austin Seven from the 1922 pr
 order: 40
 kind: data
 sources:
+  - title: Austin service department index cards, 7 hp bodies (IC_A7_7HP_BODY), A7CA Online Archive
+    url: https://archive.a7ca.org/wp-content/uploads/IC_A7_7HP_BODY.pdf
+    used_for: Factory short forms of body codes on a 1935 card
   - title: Identifying Austin Sevens from their Factory Initials, Graham Baldock (A7CA, second edition 2018)
     url: http://archive.a7ca.org/wp-content/uploads/IdentifyingAustin7Booklet.pdf
     used_for: Code list, descriptions and dates; the 1934 change to three-letter codes; body number position
@@ -46,6 +49,8 @@ Early tourers carried letters A, B and C for the successive body designs. As sal
 | V | Vans |
 
 A second letter then identified the design (RK, RL, RM and so on). Baldock counts at least fifty derivatives. In the summer of 1934 the system changed: all new cars and commercial vehicles were given three-letter codes beginning with A (ARQ, AAK, APD, AEB, AVH). The Big Seven of 1937 took a C prefix (CRV, CRW). From the Pearl ACA onwards Baldock notes that body numbers were the same as chassis numbers.
+
+The works did not always write the codes in full. A service department card of 7 January 1935 on door locks lists tourers "AD, AE, AF, AG, AH, AK, PD", two-seaters "P, PA", fabric saloons "RF" and "RG", saloons "RN, RP", and "Saloon RQ and Cabriolet C", dropping the leading A of the new three-letter codes (AAK, ARQ, AC). The same card groups the early saloon R with the tourers for its door locks.
 
 ## The code list
 

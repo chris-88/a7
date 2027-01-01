@@ -105,4 +105,4 @@ The Austin works ledgers survive for only four runs of cars, according to the A7
 
 ## Where to get help
 
-The A7CA registrar updates the online register monthly and accepts incomplete entries; you do not need to be a club member to be listed. Your own club's technical officer or registrar will usually know the model in question better than any book. See [archives and registers](/resources/archives-and-registers/) and [clubs](/resources/clubs/).
+The A7CA registrar updates the online register monthly and accepts incomplete entries; you do not need to be a club member to be listed. Your own club's technical officer or registrar will usually know the model in question better than any book. The A7CA register also assigns cars to specialist registers, each with its own keeper: at the time of writing these included the Pram Hood, RN Saloon, Fabric Saloon, Boat Tail Two-Seater, Coupé, Sports, Van, Military, Special and Big Seven registers, and registers for Swallow, Gordon England, Mulliner, Arrow, Hamblin and Tickford bodies. See [archives and registers](/resources/archives-and-registers/) and [clubs](/resources/clubs/).

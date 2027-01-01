@@ -15,6 +15,9 @@ sources:
   - title: Timing gears thread, Austin Seven Friends forum, April 2018
     url: https://austinsevenfriends.co.uk/forum/printthread.php?tid=1109
     used_for: Steel gears (Chris Gould's guide, quoted); sports gears with larger taper; 00 and 0 marks; keep a quiet matched pair; second-hand gears
+  - title: Observations on the Austin Seven "Nippy", Motor Sport, April 1945
+    url: https://www.motorsportmagazine.com/archive/article/april-1945/3/observations-on-the-austin-seven-nippy/
+    used_for: Nippy steel timing gears against cast iron wheels on the standard Seven
   - title: Timing gear sizes thread, Austin Seven Friends forum, January 2019
     url: https://austinsevenfriends.co.uk/forum/printthread.php?tid=2230
     used_for: Size markings on gears, crankcases and magneto timing casings
@@ -52,7 +55,7 @@ All the Seven's timing gears are at the front of the crankcase, behind the nose 
 
 The top of the crankcase is stamped with plus or minus figures, and the gears are marked with sizes too. Austin made the gears in a range of sizes to allow for variation in the centre distances of the crankcases. This is what makes matching gears a job that needs care.
 
-No evidence was found in the parts lists or other sources read that the Seven's standard timing gears were ever made of fabric or composite material. Chris Gould's guide to the "65" and Nippy, quoted on the forum, says the timing gears were steel rather than iron; a forum member has a cast iron cam gear from a Nippy. If you find a fabric or composite gear, treat it as a later replacement and check it carefully.
+No evidence was found in the parts lists or other sources read that the Seven's standard timing gears were ever made of fabric or composite material. Sources disagree on the metal. Chris Gould's guide to the "65" and Nippy, quoted on the forum, says the (sports) timing gears were steel rather than iron, and a Nippy owner writing in Motor Sport in 1945 says the Nippy's camshaft is driven by steel gears where the standard Seven uses cast iron wheels. A forum member, on the other hand, has a cast iron cam gear from a Nippy. If you find a fabric or composite gear, treat it as a later replacement and check it carefully.
 
 <!-- figure: front of a coil engine with nose cone removed, showing crank, cam and dynamo gears and the timing marks -->
 
