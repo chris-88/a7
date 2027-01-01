@@ -1,6 +1,6 @@
 ---
 title: Cracks and common failures
-description: The ways Austin Seven engines fail: broken crankshafts, cracked crankcases and blocks, stripped studs and threads, oil starvation and run big ends, with causes, warning signs and prevention.
+description: "The ways Austin Seven engines fail: broken crankshafts, cracked crankcases and blocks, stripped studs and threads, oil starvation and run big ends, with causes, warning signs and prevention."
 order: 300
 kind: guide
 applies_to: "All Austin Seven engines, 1922 to 1939"

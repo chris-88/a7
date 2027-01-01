@@ -1,6 +1,6 @@
 ---
 title: Sump and gauze
-description: The Austin Seven's oil reservoir (sump) and gauze tray: capacities, draining and cleaning intervals, removing and refitting, curing leaks, and the sports sumps.
+description: "The Austin Seven's oil reservoir (sump) and gauze tray: capacities, draining and cleaning intervals, removing and refitting, curing leaks, and the sports sumps."
 order: 230
 kind: procedure
 difficulty: basic

@@ -34,7 +34,7 @@ sources:
     used_for: Button as the only indicator for the early years; warm-up time; rule of thumb of about 1 psi per 10 mph; clearing a blockage
   - title: Oil pressure on first start thread, Austin Seven Friends forum, April 2021
     url: https://austinsevenfriends.co.uk/forum/printthread.php?tid=5904
-    used_for: Causes of no pressure: vane upside down, stuck vane, wrong rear camshaft bearing, plugged gallery, jammed relief valve
+    used_for: "Causes of no pressure: vane upside down, stuck vane, wrong rear camshaft bearing, plugged gallery, jammed relief valve"
 ---
 
 ## What the indicator is telling you

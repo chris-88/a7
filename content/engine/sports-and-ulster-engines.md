@@ -1,6 +1,6 @@
 ---
 title: Sports and Ulster engines
-description: The Austin Seven's sports engines, from the Gordon England Brooklands to the Ulster, Nippy and Speedy: pressure-fed crankshafts, special rods, cams and heads, and what to know when rebuilding one.
+description: "The Austin Seven's sports engines, from the Gordon England Brooklands to the Ulster, Nippy and Speedy: pressure-fed crankshafts, special rods, cams and heads, and what to know when rebuilding one."
 order: 310
 kind: reference
 applies_to: "Sports models and engines, 1924 to 1939"
@@ -19,13 +19,13 @@ sources:
     used_for: Nippy jet-fed crank and big-end failures; Speedy engine with pressure feed as a 1936 to 1937 option; head and compression; steel timing gears; sump
   - title: Entomological Dissection, Motor Sport, January 1947 (Harold Biggs)
     url: https://www.motorsportmagazine.com/archive/article/january-1947/11/entomological-dissection/
-    used_for: Grasshopper trials engine: three-bearing crank with 1 3/16 in big ends, twin oil feeds, pressure over 30 lb, aluminium head on 3/8 in studs
+    used_for: "Grasshopper trials engine: three-bearing crank with 1 3/16 in big ends, twin oil feeds, pressure over 30 lb, aluminium head on 3/8 in studs"
   - title: How To article 9, oil systems (2), John Bowring, Austin 7 Club Inc.
     url: https://www.austin7club.org/How%20To%209.htm
-    used_for: Pressure-fed 1 1/2 in crank: graded side clearances, crankpin clearance, pressure targets
+    used_for: "Pressure-fed 1 1/2 in crank: graded side clearances, crankpin clearance, pressure targets"
   - title: Austin Seven spare parts list, David Cochrane (a7c.co.uk)
     url: https://a7c.co.uk/spares.php
-    used_for: Sports parts: Phoenix 1 1/2 in crank, shells for Phoenix rods, floating pins, double springs, 29 mm inlet valves, flattened followers, eight-roller cam centre bearing
+    used_for: "Sports parts: Phoenix 1 1/2 in crank, shells for Phoenix rods, floating pins, double springs, 29 mm inlet valves, flattened followers, eight-roller cam centre bearing"
   - title: Timing gears thread, Austin Seven Friends forum, April 2018
     url: https://austinsevenfriends.co.uk/forum/printthread.php?tid=1109
     used_for: Sports cam gears with a larger taper and bore; larger front camshaft journal (Chris Gould's guide)

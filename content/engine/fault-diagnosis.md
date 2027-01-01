@@ -1,6 +1,6 @@
 ---
 title: Engine fault diagnosis
-description: Symptom-by-symptom diagnosis for the Austin Seven engine: noises, smoke, oil pressure, overheating, loss of power, starting and stopping.
+description: "Symptom-by-symptom diagnosis for the Austin Seven engine: noises, smoke, oil pressure, overheating, loss of power, starting and stopping."
 order: 40
 kind: guide
 applies_to: "All Austin Seven engines, 1922 to 1939"
@@ -16,7 +16,7 @@ sources:
     used_for: Worn tappets rattle; worn bearings cause rough running and sudden failure; valve bounce limit
   - title: When the engine stops, Bristol Austin 7 Club (from the Essex Austin Seven Club's The Chassis, May 2001)
     url: https://ba7c.org/technical/when-the-engine-stops/
-    used_for: Sudden stoppage causes: fuel dirt, fuel pump, condenser, coil, leads
+    used_for: "Sudden stoppage causes: fuel dirt, fuel pump, condenser, coil, leads"
   - title: Big end noise thread, Austin Seven Friends forum, August 2022
     url: https://austinsevenfriends.co.uk/forum/printthread.php?tid=7818
     used_for: Big-end knock shows on the overrun; a loose fan pulley mimicked a bottom-end rattle

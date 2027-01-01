@@ -15,7 +15,7 @@ sources:
     used_for: Register kept since 1970, 11,603 cars recorded, search by registration or chassis number, downloadable spreadsheet by marque, registrars since 1970, owner privacy policy
   - title: Austin Seven Clubs' Association, Identifying your Austin Seven
     url: https://a7ca.org/austin-seven/identifying-your-austin-seven/
-    used_for: "Quote this Number" and Graham Baldock's identification booklet; surviving works records for four car-number series; heritage certificates from the British Motor Museum
+    used_for: The Quote this Number guide and Graham Baldock's identification booklet; surviving works records for four car-number series; heritage certificates from the British Motor Museum
   - title: Austin Seven Clubs' Association, member clubs (read 1 January 2027)
     url: https://a7ca.org/member-clubs/
     used_for: Model and coachbuilder registers
@@ -24,7 +24,7 @@ sources:
     used_for: Tables of factory publications with downloadable scans
   - title: Austin Seven Clubs' Association archive, literature list
     url: https://archive.a7ca.org/?p=2202
-    used_for: Dave Martin, The Austin Seven: List of Production Changes 1922 to 1939 (2016)
+    used_for: Dave Martin, The Austin Seven, List of Production Changes 1922 to 1939 (2016)
 ---
 
 ## The A7CA archive
