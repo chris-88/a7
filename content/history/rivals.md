@@ -1,39 +1,39 @@
 ---
-title: Rivals
-description: The cars the Seven competed against, on the road and on the track, from the cyclecars of 1922 to the Morris Minor, Ford Model Y and MG Midget.
+title: "Rivals"
+description: "The cars the Seven competed against, on the road and on the track, from the cyclecars of 1922 to the Morris Minor, Ford Model Y and MG Midget."
 order: 90
 kind: history
 sources:
-  - title: Bill Boddy, "Bringing up baby", Motor Sport, January 2000
+  - title: "Bill Boddy, \"Bringing up baby\", Motor Sport, January 2000"
     url: https://www.motorsportmagazine.com/archive/article/january-2000/56/bringing-up-baby/
-    used_for: Small cars at Olympia in 1922 with engine sizes and prices; later rivals named
-  - title: Rivals of the famous baby, Motor Sport, June 1992
+    used_for: "Small cars at Olympia in 1922 with engine sizes and prices; later rivals named"
+  - title: "Rivals of the famous baby, Motor Sport, June 1992"
     url: https://www.motorsportmagazine.com/archive/page/june-1992/58
-    used_for: Racing rivals in the 750 cc class, including MG Midget, Triumph Super Seven, Salmson, Senechal and Simca
-  - title: Bill Boddy, "Austin 7 comparisons", Motor Sport, March 1983
+    used_for: "Racing rivals in the 750 cc class, including MG Midget, Triumph Super Seven, Salmson, Senechal and Simca"
+  - title: "Bill Boddy, \"Austin 7 comparisons\", Motor Sport, March 1983"
     url: https://www.motorsportmagazine.com/archive/article/march-1983/43/austin-7-comparisons
-    used_for: £100 Morris Minor and Ford Eight and Austin's price response
-  - title: Morris Minor (1928) (Wikipedia)
+    used_for: "£100 Morris Minor and Ford Eight and Austin's price response"
+  - title: "Morris Minor (1928) (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Morris_Minor_(1928)
-    used_for: Minor launch dates, engines, prices and production
-  - title: Ford Model Y (Wikipedia)
+    used_for: "Minor launch dates, engines, prices and production"
+  - title: "Ford Model Y (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Ford_Model_Y
-    used_for: Model Y production in Britain, engine, £100 Popular, share of the 8 hp market
-  - title: Stanley Edge (obituary), Motor Sport, November 1990
+    used_for: "Model Y production in Britain, engine, £100 Popular, share of the 8 hp market"
+  - title: "Stanley Edge (obituary), Motor Sport, November 1990"
     url: https://motorsportmagazine.com/archive/article/november-1990/38/stanley-edge
-    used_for: Edge's move to Triumph in 1927 and the Super Seven
-  - title: Austin Seven motor car, 1922 (Science Museum Group collection)
+    used_for: "Edge's move to Triumph in 1927 and the Super Seven"
+  - title: "Austin Seven motor car, 1922 (Science Museum Group collection)"
     url: https://collection.sciencemuseumgroup.org.uk/objects/co25386/austin-seven-motor-car-1922
-    used_for: The Seven's effect on cyclecars and motorcycle-and-sidecar sales
-  - title: 1930 American Austin Roadster (The Henry Ford)
+    used_for: "The Seven's effect on cyclecars and motorcycle-and-sidecar sales"
+  - title: "1930 American Austin Roadster (The Henry Ford)"
     url: https://www.thehenryford.org/collections-and-research/digital-collections/artifact/221323
-    used_for: American Austin price against the Ford roadster
-  - title: The 750 Club is formed, Motor Sport, April 1939
+    used_for: "American Austin price against the Ford roadster"
+  - title: "The 750 Club is formed, Motor Sport, April 1939"
     url: https://www.motorsportmagazine.com/archive/article/april-1939/28/the-750-club-is-formed/
-    used_for: Singer Junior named among 8 hp cars
-  - title: The Development of the Racing Austin Seven, part 2, Motor Sport, April 1947
+    used_for: "Singer Junior named among 8 hp cars"
+  - title: "The Development of the Racing Austin Seven, part 2, Motor Sport, April 1947"
     url: https://www.motorsportmagazine.com/archive/article/april-1947/9/the-development-of-the-racing-austin-seven-2/
-    used_for: MG's record-breaking in Class H from 1931
+    used_for: "MG's record-breaking in Class H from 1931"
 ---
 
 ## In the showroom, 1922

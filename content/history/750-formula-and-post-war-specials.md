@@ -1,39 +1,39 @@
 ---
-title: The 750 Formula and post-war specials
-description: How the 750 Motor Club turned worn-out Sevens into cheap racing cars after the war, and the engineers, from Colin Chapman to Bruce McLaren, who started there.
-order: 125
+title: "The 750 Formula and post-war specials"
+description: "How the 750 Motor Club turned worn-out Sevens into cheap racing cars after the war, and the engineers, from Colin Chapman to Bruce McLaren, who started there."
+order: 180
 kind: history
 sources:
-  - title: The 750 Club is formed, Motor Sport, April 1939
+  - title: "The 750 Club is formed, Motor Sport, April 1939"
     url: https://www.motorsportmagazine.com/archive/article/april-1939/28/the-750-club-is-formed/
-    used_for: Formation at Willesden on 29 March 1939, founders including W. Boddy, aims, membership rules, subscription
-  - title: 750 Motor Club (Wikipedia)
+    used_for: "Formation at Willesden on 29 March 1939, founders including W. Boddy, aims, membership rules, subscription"
+  - title: "750 Motor Club (Wikipedia)"
     url: https://en.wikipedia.org/wiki/750_Motor_Club
-    used_for: 1949 start of the 750 Formula, Birkett Relay from 1951, marques whose first cars came from club members
-  - title: 750 Formula (Wikipedia)
+    used_for: "1949 start of the 750 Formula, Birkett Relay from 1951, marques whose first cars came from club members"
+  - title: "750 Formula (Wikipedia)"
     url: https://en.wikipedia.org/wiki/750_Formula
-    used_for: Original Austin engine and chassis rule, later Reliant and Fiat engines, historic 750 Trophy
-  - title: The Seven-Fifty Club formulae, Motor Sport, May 1953
+    used_for: "Original Austin engine and chassis rule, later Reliant and Fiat engines, historic 750 Trophy"
+  - title: "The Seven-Fifty Club formulae, Motor Sport, May 1953"
     url: https://www.motorsportmagazine.com/archive/article/may-1953/35/the-seven-fifty-club-formulae/
-    used_for: 1949 announcement, first race in 1950, Austin Lotus domination in 1951, the formula's rules, the 1172 Formula and its reasons, Goodacre Trophy, early competitors
-  - title: Lotus Mark I (Wikipedia)
+    used_for: "1949 announcement, first race in 1950, Austin Lotus domination in 1951, the formula's rules, the 1172 Formula and its reasons, Goodacre Trophy, early competitors"
+  - title: "Lotus Mark I (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Lotus_Mark_I
-    used_for: Chapman's 1948 Austin-based trials car, OX 9292, its modifications and fate
-  - title: Auckland Hillclimb 1954 trophy (McLaren heritage)
+    used_for: "Chapman's 1948 Austin-based trials car, OX 9292, its modifications and fate"
+  - title: "Auckland Hillclimb 1954 trophy (McLaren heritage)"
     url: https://www.mclaren.com/racing/heritage/trophies/mclaren-trophies-auckland-hillclimb-1954/
-    used_for: McLaren's class win at Muriwai at 15 and three years in the Ulster
-  - title: Check out Bruce McLaren's first race car, the Austin Seven (CarsGuide)
+    used_for: "McLaren's class win at Muriwai at 15 and three years in the Ulster"
+  - title: "Check out Bruce McLaren's first race car, the Austin Seven (CarsGuide)"
     url: https://www.carsguide.com.au/oversteer/check-out-bruce-mclarens-first-race-car-the-austin-seven-57117
-    used_for: 1929 Ulster rebuilt by Les McLaren, first event while Les was ill, car at the McLaren Technical Centre; gives 1954 for the first event
-  - title: Eric Broadley (Wikipedia)
+    used_for: "1929 Ulster rebuilt by Les McLaren, first event while Les was ill, car at the McLaren Technical Centre; gives 1954 for the first event"
+  - title: "Eric Broadley (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Eric_Broadley
-    used_for: Broadley's 750 Motor Club racing and his 1956 1172 Formula special
-  - title: Austin Seven power to the people, 100 years on (Hagerty UK)
+    used_for: "Broadley's 750 Motor Club racing and his 1956 1172 Formula special"
+  - title: "Austin Seven power to the people, 100 years on (Hagerty UK)"
     url: https://hagerty.co.uk/articles/austin-seven-power-to-the-people-100-years-on
-    used_for: A reader buying a Seven for £15 in 1962, as an example of post-war values
-  - title: 100 years of the influential Austin Seven (Goodwood Road Racing Club)
+    used_for: "A reader buying a Seven for £15 in 1962, as an example of post-war values"
+  - title: "100 years of the influential Austin Seven (Goodwood Road Racing Club)"
     url: https://www.goodwood.com/grr/event-coverage/goodwood-revival/100-years-of-the-influential-austin-seven/
-    used_for: First cars of Chapman and McLaren built on Seven chassis
+    used_for: "First cars of Chapman and McLaren built on Seven chassis"
 ---
 
 ## Why the Seven became the special-builder's car

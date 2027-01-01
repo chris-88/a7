@@ -1,28 +1,28 @@
 ---
-title: Military Sevens
-description: Austin Sevens in British Army and India Office service from the late 1920s to the late 1930s, and what is and is not known about them.
-order: 220
+title: "Military Sevens"
+description: "Austin Sevens in British Army and India Office service from the late 1920s to the late 1930s, and what is and is not known about them."
+order: 130
 kind: history
 applies_to: "Military-pattern cars, about 1928 to 1938"
 sources:
-  - title: Technical drawings td0189-2 and related, 7HP PD Military Two Seater India Office (A7CA archive)
+  - title: "Technical drawings td0189-2 and related, 7HP PD Military Two Seater India Office (A7CA archive)"
     url: https://archive.a7ca.org/collections/technical-drawings/item/td0189-2
-    used_for: 1934, 1935 and 1937 assembly drawings for the PD military two-seater for the India Office, contract numbers, rifle mount, medical pannier tail, tyre size
-  - title: 7th Hussars, about 1928 (British Empire website)
+    used_for: "1934, 1935 and 1937 assembly drawings for the PD military two-seater for the India Office, contract numbers, rifle mount, medical pannier tail, tyre size"
+  - title: "7th Hussars, about 1928 (British Empire website)"
     url: https://www.britishempire.co.uk/forces/armyunits/britishcavalry/7thhussarsc1928.htm
-    used_for: Two Austin Sevens issued to the 7th Hussars for reconnaissance around 1928
-  - title: Military Austin Seven thread (Austin Seven Friends forum)
+    used_for: "Two Austin Sevens issued to the 7th Hussars for reconnaissance around 1928"
+  - title: "Military Austin Seven thread (Austin Seven Friends forum)"
     url: https://austinsevenfriends.co.uk/forum/showthread.php?tid=9732
-    used_for: War Office designation, Mulliner-bodied scout cars of about 1930, the 1928 Mulliner prototype photograph in the A7CA archive, the 1932 Cairo to Siwa trek, scarcity of production records
-  - title: Austin 8 (Wikipedia)
+    used_for: "War Office designation, Mulliner-bodied scout cars of about 1930, the 1928 Mulliner prototype photograph in the A7CA archive, the 1932 Cairo to Siwa trek, scarcity of production records"
+  - title: "Austin 8 (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Austin_8
-    used_for: 8AP military tourers of the Second World War as the Seven's successor in service
-  - title: American Bantam (Wikipedia)
+    used_for: "8AP military tourers of the Second World War as the Seven's successor in service"
+  - title: "American Bantam (Wikipedia)"
     url: https://en.wikipedia.org/wiki/American_Bantam
-    used_for: Bantam jeep production and supply to the British Army
-  - title: Films, including The Mighty Atom (A7CA archive)
+    used_for: "Bantam jeep production and supply to the British Army"
+  - title: "Films, including The Mighty Atom (A7CA archive)"
     url: https://archive.a7ca.org/collections/films/
-    used_for: Period Austin film on other uses of the Seven engine
+    used_for: "Period Austin film on other uses of the Seven engine"
 ---
 
 ## What this page covers

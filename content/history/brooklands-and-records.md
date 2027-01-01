@@ -1,30 +1,30 @@
 ---
-title: Brooklands and records
-description: The Seven's racing and record-breaking at Brooklands, Montlhéry and elsewhere from 1923 to 1939, season by season, with the speeds achieved.
-order: 110
+title: "Brooklands and records"
+description: "The Seven's racing and record-breaking at Brooklands, Montlhéry and elsewhere from 1923 to 1939, season by season, with the speeds achieved."
+order: 160
 kind: history
 sources:
-  - title: The Development of the Racing Austin Seven, part 1 (1923 to 1930), Motor Sport, March 1947
+  - title: "The Development of the Racing Austin Seven, part 1 (1923 to 1930), Motor Sport, March 1947"
     url: https://www.motorsportmagazine.com/archive/article/march-1947/5/the-development-of-the-racing-austin-seven/
-    used_for: Race results, records and speeds 1923 to 1930
-  - title: The Development of the Racing Austin Seven, part 2 (1931 to 1939), Motor Sport, April 1947
+    used_for: "Race results, records and speeds 1923 to 1930"
+  - title: "The Development of the Racing Austin Seven, part 2 (1931 to 1939), Motor Sport, April 1947"
     url: https://www.motorsportmagazine.com/archive/article/april-1947/9/the-development-of-the-racing-austin-seven-2/
-    used_for: Race results, records and speeds 1931 to 1939; the MG rivalry
-  - title: The Gordon England "Brooklands" Super Sports Austin Seven, Motor Sport, October 1968
+    used_for: "Race results, records and speeds 1931 to 1939; the MG rivalry"
+  - title: "The Gordon England \"Brooklands\" Super Sports Austin Seven, Motor Sport, October 1968"
     url: https://www.motorsportmagazine.com/archive/article/october-1968/43/the-gordon-england-brooklands-super-sports-austin/
-    used_for: Gordon England's JCC 200-Mile Race results 1923 to 1926
-  - title: Lord Austin's Racing Cars, Motor Sport, February 2000
+    used_for: "Gordon England's JCC 200-Mile Race results 1923 to 1926"
+  - title: "Lord Austin's Racing Cars, Motor Sport, February 2000"
     url: https://www.motorsportmagazine.com/archive/article/february-2000/46/lord-austins-racing-cars/
-    used_for: Gwenda Stewart's Montlhéry records, the 1931 Relay Race team, Driscoll's Southport run, twin-cam results 1936 to 1939
-  - title: The Seven wonders, Motor Sport, April 2003
+    used_for: "Gwenda Stewart's Montlhéry records, the 1931 Relay Race team, Driscoll's Southport run, twin-cam results 1936 to 1939"
+  - title: "The Seven wonders, Motor Sport, April 2003"
     url: https://www.motorsportmagazine.com/archive/article/april-2003/53/the-seven-wonders/
-    used_for: Nicknames of the side-valve single-seaters; Cushman's 102.28 mph
-  - title: Austin 7 (Wikipedia)
+    used_for: "Nicknames of the side-valve single-seaters; Cushman's 102.28 mph"
+  - title: "Austin 7 (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Austin_7
-    used_for: Gordon England's nineteen class records by 1925
-  - title: The Pace that Thrills (1936), A7CA film collection
+    used_for: "Gordon England's nineteen class records by 1925"
+  - title: "The Pace that Thrills (1936), A7CA film collection"
     url: https://archive.a7ca.org/collections/films/
-    used_for: Existence of period film of the twin-cam at Brooklands, Shelsley Walsh and Donington
+    used_for: "Existence of period film of the twin-cam at Brooklands, Shelsley Walsh and Donington"
 ---
 
 ## Why racing mattered

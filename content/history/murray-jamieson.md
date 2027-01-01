@@ -1,33 +1,33 @@
 ---
-title: Murray Jamieson
-description: Thomas Murray Jamieson, the supercharger specialist who designed Austin's record cars and the twin-cam racers, and who was killed at Brooklands in 1938.
-order: 160
+title: "Murray Jamieson"
+description: "Thomas Murray Jamieson, the supercharger specialist who designed Austin's record cars and the twin-cam racers, and who was killed at Brooklands in 1938."
+order: 220
 kind: history
 sources:
-  - title: Thomas Murray Jamison (Grace's Guide)
+  - title: "Thomas Murray Jamison (Grace's Guide)"
     url: https://www.gracesguide.co.uk/Thomas_Murray_Jamison
-    used_for: Born 1905, Regent Street Polytechnic and London University degree, Green Engine Co., Amherst-Villiers from 1928 and the Birkin Bentley superchargers, Austin from 1932, death on 10 May 1938, Institution of Automobile Engineers obituary
-  - title: 7 May 1938 Brooklands race meeting (Grace's Guide)
+    used_for: "Born 1905, Regent Street Polytechnic and London University degree, Green Engine Co., Amherst-Villiers from 1928 and the Birkin Bentley superchargers, Austin from 1932, death on 10 May 1938, Institution of Automobile Engineers obituary"
+  - title: "7 May 1938 Brooklands race meeting (Grace's Guide)"
     url: https://www.gracesguide.co.uk/1938/05/07_Brooklands_Race_Meeting
-    used_for: Jamieson and Peggy Williams hit by Joseph Paul's burning car; The Times, 14 May 1938
-  - title: Eric G. Richter, letter on Murray Jamieson, Motor Sport, August 1944
+    used_for: "Jamieson and Peggy Williams hit by Joseph Paul's burning car; The Times, 14 May 1938"
+  - title: "Eric G. Richter, letter on Murray Jamieson, Motor Sport, August 1944"
     url: https://www.motorsportmagazine.com/archive/article/august-1944/21/august-1944
-    used_for: Green Engine Co. from 1925, Amherst Villiers and Raymond Mays from 18 June 1928, Villiers Supercharge, plans for the twin-cam
-  - title: The Development of the Racing Austin Seven, part 2, Motor Sport, April 1947
+    used_for: "Green Engine Co. from 1925, Amherst Villiers and Raymond Mays from 18 June 1928, Villiers Supercharge, plans for the twin-cam"
+  - title: "The Development of the Racing Austin Seven, part 2, Motor Sport, April 1947"
     url: https://www.motorsportmagazine.com/archive/article/april-1947/9/the-development-of-the-racing-austin-seven-2/
-    used_for: Jamieson taking over racing design, the 1933 record car and its specification, his own Montlhéry runs, twin-cam specification
-  - title: Lord Austin's Racing Cars, Motor Sport, February 2000
+    used_for: "Jamieson taking over racing design, the 1933 record car and its specification, his own Montlhéry runs, twin-cam specification"
+  - title: "Lord Austin's Racing Cars, Motor Sport, February 2000"
     url: https://www.motorsportmagazine.com/archive/article/february-2000/46/lord-austins-racing-cars/
-    used_for: Hired in 1932; board rules for the racing cars; left for ERA in 1937
-  - title: The double-camshaft Austin Seven arrives, Motor Sport, April 1936
+    used_for: "Hired in 1932; board rules for the racing cars; left for ERA in 1937"
+  - title: "The double-camshaft Austin Seven arrives, Motor Sport, April 1936"
     url: https://www.motorsportmagazine.com/archive/article/april-1936/23/the-double-camshaft-austin-seven-arrives/
-    used_for: Jamieson's reasoning on rear springing
-  - title: The J.C.C. International Trophy race, Motor Sport, May 1938
+    used_for: "Jamieson's reasoning on rear springing"
+  - title: "The J.C.C. International Trophy race, Motor Sport, May 1938"
     url: https://www.motorsportmagazine.com/archive/article/may-1938/5/the-jcc-international-trophy-race/
-    used_for: Report of the Delage fire and crash into the crowd
-  - title: Murray Jamieson twin cam motor (Austin Seven Friends, quoting Freddie Henry, Austin from the Inside)
+    used_for: "Report of the Delage fire and crash into the crowd"
+  - title: "Murray Jamieson twin cam motor (Austin Seven Friends, quoting Freddie Henry, Austin from the Inside)"
     url: https://austinsevenfriends.co.uk/Bruce/Murray_Jamieson_twin_cam_motor.htm
-    used_for: Twin-cam bench figures
+    used_for: "Twin-cam bench figures"
 ---
 
 ## Summary

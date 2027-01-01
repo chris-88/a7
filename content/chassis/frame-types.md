@@ -19,6 +19,9 @@ sources:
   - title: "Handbook of the Austin Seven, Book No. 715F, June 1932 (A7CA scan)"
     url: https://a.storyblok.com/f/332646/x/067a9597f6/hb_1932_715f.pdf
     used_for: Wheelbase 6 ft 3 in (1,905 mm), de luxe model 6 ft 9 in
+  - title: "Handbook of the Austin Seven, Book No. 1182, 1934 (A7CA scan)"
+    url: https://a.storyblok.com/f/332646/x/82c070de4d/hb_1934_1182.pdf
+    used_for: Ground clearance of high and low frames; front and rear track
   - title: "Austin 7, Wikipedia"
     url: https://en.wikipedia.org/wiki/Austin_7
     used_for: Standard wheelbase and track, lengthening in late 1931
@@ -91,7 +94,7 @@ These agree if the long chassis went into production in late 1931 for the 1932 m
 
 ## The low frame
 
-From the summer of 1934 the Ruby and Pearl used a new frame, BR132, known as the low frame. The Workshop change list gives the first low-frame saloon as chassis 198,596 in July 1934. Austin's rear-spring card for the sloping-cowl saloon and cabriolet gives "from chassis 198,596 (August 1934)". Motor Sport describes the Ruby frame as having a cranked-up extension over the rear axle, with the rear lowered on nearly flat springs. The name refers to where the car sits, not to a shallower rail.
+From the summer of 1934 the Ruby and Pearl used a new frame, BR132, known as the low frame. The Workshop change list gives the first low-frame saloon as chassis 198,596 in July 1934. Austin's rear-spring card for the sloping-cowl saloon and cabriolet gives "from chassis 198,596 (August 1934)". Motor Sport describes the Ruby frame as having a cranked-up extension over the rear axle, with the rear lowered on nearly flat springs. The name refers to where the car sits, not to a shallower rail. The 1934 handbook, which covers both, gives the ground clearance as 8 3/4 in (222 mm) for the high frame and 6 3/4 in (171 mm) for the low frame, with a front track of 3 ft 4 in (1,016 mm) and a rear track of 3 ft 7 in (1,092 mm).
 
 The low frame itself then changed:
 

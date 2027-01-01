@@ -1,48 +1,48 @@
 ---
-title: Production figures
-description: How many Austin Sevens were built, year by year where the figures exist, and why the published totals range from 250,000 to 375,000.
+title: "Production figures"
+description: "How many Austin Sevens were built, year by year where the figures exist, and why the published totals range from 250,000 to 375,000."
 order: 70
 kind: data
 sources:
-  - title: R. J. Wyatt, The Austin 1905 to 1952 (David & Charles, 1981), annual figures as transcribed by Mike Costigan on the Austin Seven Friends forum
+  - title: "R. J. Wyatt, The Austin 1905 to 1952 (David & Charles, 1981), annual figures as transcribed by Mike Costigan on the Austin Seven Friends forum"
     url: https://austinsevenfriends.co.uk/forum/showthread.php?tid=2218
-    used_for: Annual Seven production 1923 to 1930 and other Austin models for the same years; book not consulted directly
-  - title: Austin Seven Tourer, 1928 (National Motor Museum, Beaulieu)
+    used_for: "Annual Seven production 1923 to 1930 and other Austin models for the same years; book not consulted directly"
+  - title: "Austin Seven Tourer, 1928 (National Motor Museum, Beaulieu)"
     url: https://nationalmotormuseum.org.uk/collections/vehicles/austin-seven-tourer-1
-    used_for: Total of 290,944 Sevens built from 1923 to 1939; 1928 tourer price of £125
-  - title: Austin 7 (Wikipedia)
+    used_for: "Total of 290,944 Sevens built from 1923 to 1939; 1928 tourer price of £125"
+  - title: "Austin 7 (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Austin_7
-    used_for: Total of about 290,000 cars and vans; nearly 2,500 in 1923
-  - title: Austin Seven (Grace's Guide)
+    used_for: "Total of about 290,000 cars and vans; nearly 2,500 in 1923"
+  - title: "Austin Seven (Grace's Guide)"
     url: https://www.gracesguide.co.uk/Austin:_Seven
-    used_for: About 2,000 in the first year; 290,000 total with some accounts giving 375,000
-  - title: Austin Seven motor car, 1922 (Science Museum Group collection)
+    used_for: "About 2,000 in the first year; 290,000 total with some accounts giving 375,000"
+  - title: "Austin Seven motor car, 1922 (Science Museum Group collection)"
     url: https://collection.sciencemuseumgroup.org.uk/objects/co25386/austin-seven-motor-car-1922
-    used_for: Museum's figure of roughly 350,000 Sevens
-  - title: Ken Cooke, "More Austin Seven history" (letter), Motor Sport, February 1977
+    used_for: "Museum's figure of roughly 350,000 Sevens"
+  - title: "Ken Cooke, \"More Austin Seven history\" (letter), Motor Sport, February 1977"
     url: https://www.motorsportmagazine.com/archive/article/february-1977/65/more-austin-seven-history
-    used_for: Highest chassis number 290958; Staton Abbey's incorrect last chassis 290135
-  - title: BMW 3/15 (Wikipedia)
+    used_for: "Highest chassis number 290958; Staton Abbey's incorrect last chassis 290135"
+  - title: "BMW 3/15 (Wikipedia)"
     url: https://en.wikipedia.org/wiki/BMW_3/15
-    used_for: German licence production totals
-  - title: American Austin Car Company (Wikipedia)
+    used_for: "German licence production totals"
+  - title: "American Austin Car Company (Wikipedia)"
     url: https://en.wikipedia.org/wiki/American_Austin_Car_Company
-    used_for: American Austin production total of about 20,000
-  - title: Austin 7s made in Germany from 1927 to 1931 (Austin Motor Vehicle Club of Queensland)
+    used_for: "American Austin production total of about 20,000"
+  - title: "Austin 7s made in Germany from 1927 to 1931 (Austin Motor Vehicle Club of Queensland)"
     url: https://austinmotorvehicleclubqld.org/blog/2019/4/6/austin-7s-made-in-germany-from-1927-to-1931
-    used_for: Rosengart estimate of over 10,000
-  - title: Cars that time forgot, American Austin (Hagerty UK)
+    used_for: "Rosengart estimate of over 10,000"
+  - title: "Cars that time forgot, American Austin (Hagerty UK)"
     url: https://www.hagerty.co.uk/articles/automotive-history/cars-that-time-forgot-american-austin/
-    used_for: American Austin total of about 20,000
-  - title: American Bantam (Wikipedia)
+    used_for: "American Austin total of about 20,000"
+  - title: "American Bantam (Wikipedia)"
     url: https://en.wikipedia.org/wiki/American_Bantam
-    used_for: About 6,000 Bantams of all types
-  - title: History and development of the Austin 7 (The Seven Workshop)
+    used_for: "About 6,000 Bantams of all types"
+  - title: "History and development of the Austin 7 (The Seven Workshop)"
     url: https://theaustinsevenworkshop.com
-    used_for: Chassis numbers at dated changes, used to estimate 1930s output
-  - title: 100 years of the influential Austin Seven (Goodwood Road Racing Club)
+    used_for: "Chassis numbers at dated changes, used to estimate 1930s output"
+  - title: "100 years of the influential Austin Seven (Goodwood Road Racing Club)"
     url: https://www.goodwood.com/grr/event-coverage/goodwood-revival/100-years-of-the-influential-austin-seven/
-    used_for: Around 2,500 in the first year, below target
+    used_for: "Around 2,500 in the first year, below target"
 ---
 
 ## The short answer

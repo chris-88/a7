@@ -1,33 +1,33 @@
 ---
-title: Exports and overseas assembly
-description: How Sevens reached overseas markets, with the Australian locally bodied cars and the Irish assembly plant in most detail.
-order: 230
+title: "Exports and overseas assembly"
+description: "How Sevens reached overseas markets, with the Australian locally bodied cars and the Irish assembly plant in most detail."
+order: 120
 kind: history
 sources:
-  - title: Australian bodied Sevens (Austin Seven Friends)
+  - title: "Australian bodied Sevens (Austin Seven Friends)"
     url: https://austinsevenfriends.co.uk/Bruce/Aust_Bodies.htm
-    used_for: Tariff on complete cars, Holden tourer and two-seater, Latrobe, New South Wales Motors Ace, Wasp of 1927, Meteor builders and dates, Comet, Melbourne dealer
-  - title: Austin 7 (Wikipedia)
+    used_for: "Tariff on complete cars, Holden tourer and two-seater, Latrobe, New South Wales Motors Ace, Wasp of 1927, Meteor builders and dates, Comet, Melbourne dealer"
+  - title: "Austin 7 (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Austin_7
-    used_for: Assembly in Melbourne and Sydney; rolling chassis fitted with local bodies including Holden's and Meteor
-  - title: File, Austin Seven Meteor, Robinson and Co, 1929 (Wikimedia Commons, via Wikipedia)
+    used_for: "Assembly in Melbourne and Sydney; rolling chassis fitted with local bodies including Holden's and Meteor"
+  - title: "File, Austin Seven Meteor, Robinson and Co, 1929 (Wikimedia Commons, via Wikipedia)"
     url: https://en.wikipedia.org/wiki/File:Austin_Seven_Meteor_%E2%80%93_Robinson_%26_Co_1929.JPG
-    used_for: Meteor built 1928 to 1929 by A. Robinson and Co of Sydney on a standard AD chassis; listed as a secondary source
-  - title: Arthur Waite (racing driver) (Wikipedia)
+    used_for: "Meteor built 1928 to 1929 by A. Robinson and Co of Sydney on a standard AD chassis; listed as a secondary source"
+  - title: "Arthur Waite (racing driver) (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Arthur_Waite_(racing_driver)
-    used_for: Waite setting up Austin Distributors in Melbourne
-  - title: Tony Caldersmith, "Austin's Grand Prix win", Motor Sport, July 2003
+    used_for: "Waite setting up Austin Distributors in Melbourne"
+  - title: "Tony Caldersmith, \"Austin's Grand Prix win\", Motor Sport, July 2003"
     url: https://www.motorsportmagazine.com/archive/article/july-2003/14/austins-grand-prix-win
-    used_for: Waite's return to Australia in 1927
-  - title: Past Imperfect, Lincoln and Nolan (The Irish Times)
+    used_for: "Waite's return to Australia in 1927"
+  - title: "Past Imperfect, Lincoln and Nolan (The Irish Times)"
     url: https://www.irishtimes.com/life-and-style/motors/past-imperfect-1.1150118
-    used_for: Lincoln and Nolan founded Christmas 1923, Austin distributor from 1927, 1933 legislation requiring local assembly, assembly from May 1936, 217 vehicles by end of 1936, CKD method, wartime closure 1942, restart 1948
-  - title: Austin Motor Company (Wikipedia)
+    used_for: "Lincoln and Nolan founded Christmas 1923, Austin distributor from 1927, 1933 legislation requiring local assembly, assembly from May 1936, 217 vehicles by end of 1936, CKD method, wartime closure 1942, restart 1948"
+  - title: "Austin Motor Company (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Austin_Motor_Company
-    used_for: Nissan's post-war kit assembly as a comparison
-  - title: Films, including Colombo to London in an Austin Van 1937 and Central Australia 1934 (A7CA archive)
+    used_for: "Nissan's post-war kit assembly as a comparison"
+  - title: "Films, including Colombo to London in an Austin Van 1937 and Central Australia 1934 (A7CA archive)"
     url: https://archive.a7ca.org/collections/films/
-    used_for: Period films of Austins on long overseas journeys
+    used_for: "Period films of Austins on long overseas journeys"
 ---
 
 ## The pattern

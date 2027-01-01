@@ -1,42 +1,42 @@
 ---
-title: Origins and design
-description: Why Austin built a baby car in 1921, the conditions it was designed for, and the engineering choices that made the Seven a real car in miniature.
-order: 20
+title: "Origins and design"
+description: "Why Austin built a baby car in 1921, the conditions it was designed for, and the engineering choices that made the Seven a real car in miniature."
+order: 10
 kind: history
 sources:
-  - title: Austin 7 (Wikipedia)
+  - title: "Austin 7 (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Austin_7
-    used_for: Start of work in 1920, horsepower tax, board opposition, self-funding, patents, royalty, chassis layout, dimensions, weight, engine
-  - title: Austin Motor Company (Wikipedia)
+    used_for: "Start of work in 1920, horsepower tax, board opposition, self-funding, patents, royalty, chassis layout, dimensions, weight, engine"
+  - title: "Austin Motor Company (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Austin_Motor_Company
-    used_for: One-model policy around the Twenty, 1921 receivership, new management
-  - title: Bill Boddy, "Bringing up baby", Motor Sport, January 2000
+    used_for: "One-model policy around the Twenty, 1921 receivership, new management"
+  - title: "Bill Boddy, \"Bringing up baby\", Motor Sport, January 2000"
     url: https://www.motorsportmagazine.com/archive/article/january-2000/56/bringing-up-baby/
-    used_for: Design at Lickey Grange in secret, styling cues from the Austin Twenty, launch specification, 1922 rivals
-  - title: Austin Seven power to the people, 100 years on (Hagerty UK)
+    used_for: "Design at Lickey Grange in secret, styling cues from the Austin Twenty, launch specification, 1922 rivals"
+  - title: "Austin Seven power to the people, 100 years on (Hagerty UK)"
     url: https://hagerty.co.uk/articles/austin-seven-power-to-the-people-100-years-on
-    used_for: Post-war recession, excise duty of £1 per RAC horsepower, 383,000 cars on UK roads when the Seven appeared
-  - title: Austin Seven motor car, 1922 (Science Museum Group collection)
+    used_for: "Post-war recession, excise duty of £1 per RAC horsepower, 383,000 cars on UK roads when the Seven appeared"
+  - title: "Austin Seven motor car, 1922 (Science Museum Group collection)"
     url: https://collection.sciencemuseumgroup.org.uk/objects/co25386/austin-seven-motor-car-1922
-    used_for: "True car in miniature" compared with cyclecars; effect on motorcycle and sidecar sales
-  - title: Stanley Edge (A7CA archive)
+    used_for: "\"True car in miniature\" compared with cyclecars; effect on motorcycle and sidecar sales"
+  - title: "Stanley Edge (A7CA archive)"
     url: https://archive.a7ca.org/?p=585
-    used_for: Edge's dates at Lickey Grange and the handover of drawings to Longbridge
-  - title: Bill Boddy, "Stanley Edge" (obituary), Motor Sport, November 1990
+    used_for: "Edge's dates at Lickey Grange and the handover of drawings to Longbridge"
+  - title: "Bill Boddy, \"Stanley Edge\" (obituary), Motor Sport, November 1990"
     url: https://motorsportmagazine.com/archive/article/november-1990/38/stanley-edge
-    used_for: Flat-twin air-cooled engine proposal and Edge's case for a water-cooled four
-  - title: A7CA history page (Austin Seven Clubs' Association)
+    used_for: "Flat-twin air-cooled engine proposal and Edge's case for a water-cooled four"
+  - title: "A7CA history page (Austin Seven Clubs' Association)"
     url: https://a7ca.org/?p=40
-    used_for: Billiard-room folklore; board reluctance; patents in Austin's name
-  - title: Austin Seven (Grace's Guide)
+    used_for: "Billiard-room folklore; board reluctance; patents in Austin's name"
+  - title: "Austin Seven (Grace's Guide)"
     url: https://www.gracesguide.co.uk/Austin:_Seven
-    used_for: Austin overriding the board by threatening to take the design to Wolseley
-  - title: The First Austin Seven, 1922 (Austin Seven Friends)
+    used_for: "Austin overriding the board by threatening to take the design to Wolseley"
+  - title: "The First Austin Seven, 1922 (Austin Seven Friends)"
     url: https://austinsevenfriends.co.uk/Bruce/First_Austin.htm
-    used_for: Prototype designations XL1 to XL3
-  - title: Austin 7 National Motor Museum tourer entry
+    used_for: "Prototype designations XL1 to XL3"
+  - title: "Austin 7 National Motor Museum tourer entry"
     url: https://nationalmotormuseum.org.uk/collections/vehicles/austin-seven-tourer-1
-    used_for: The Twenty-only policy from 1919 nearly ruining the company; the Seven as an alternative to the motorcycle combination
+    used_for: "The Twenty-only policy from 1919 nearly ruining the company; the Seven as an alternative to the motorcycle combination"
 ---
 
 ## The problem Austin was trying to solve

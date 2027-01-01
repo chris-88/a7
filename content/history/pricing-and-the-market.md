@@ -1,48 +1,48 @@
 ---
-title: Pricing and the market
-description: What a Seven cost new from 1922 to 1939, how Austin kept cutting the price, and how it compared with wages, tax and running costs.
+title: "Pricing and the market"
+description: "What a Seven cost new from 1922 to 1939, how Austin kept cutting the price, and how it compared with wages, tax and running costs."
 order: 80
 kind: data
 sources:
-  - title: Bill Boddy, "Austin 7 comparisons", Motor Sport, March 1983
+  - title: "Bill Boddy, \"Austin 7 comparisons\", Motor Sport, March 1983"
     url: https://www.motorsportmagazine.com/archive/article/march-1983/43/austin-7-comparisons
-    used_for: Tourer and Chummy prices 1923 to 1934, sports model prices, Ulster price, Opal and two-seater prices, Morris Minor and Ford Eight at £100
-  - title: Bill Boddy, "Bringing up baby", Motor Sport, January 2000
+    used_for: "Tourer and Chummy prices 1923 to 1934, sports model prices, Ulster price, Opal and two-seater prices, Morris Minor and Ford Eight at £100"
+  - title: "Bill Boddy, \"Bringing up baby\", Motor Sport, January 2000"
     url: https://www.motorsportmagazine.com/archive/article/january-2000/56/bringing-up-baby/
-    used_for: £225 launch and Olympia price, £165 by end of 1922, annual tax of £7 rising to £8, rivals' prices at Olympia 1922
-  - title: Ken Cooke, "More Austin Seven history" (letter), Motor Sport, February 1977
+    used_for: "£225 launch and Olympia price, £165 by end of 1922, annual tax of £7 rising to £8, rivals' prices at Olympia 1922"
+  - title: "Ken Cooke, \"More Austin Seven history\" (letter), Motor Sport, February 1977"
     url: https://www.motorsportmagazine.com/archive/article/february-1977/65/more-austin-seven-history
-    used_for: January 1939 prices from The Motor's 1939 review (Open Road Tourer £115, two-seater £108, Pearl cabriolet £129)
-  - title: Austin 7 (Wikipedia)
+    used_for: "January 1939 prices from The Motor's 1939 review (Open Road Tourer £115, two-seater £108, Pearl cabriolet £129)"
+  - title: "Austin 7 (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Austin_7
-    used_for: Steel saloon of September 1926 at £165; Gordon England saloon £210 and chassis £112; Swallow £175
-  - title: Austin Seven Tourer, 1928 (National Motor Museum)
+    used_for: "Steel saloon of September 1926 at £165; Gordon England saloon £210 and chassis £112; Swallow £175"
+  - title: "Austin Seven Tourer, 1928 (National Motor Museum)"
     url: https://nationalmotormuseum.org.uk/collections/vehicles/austin-seven-tourer-1
-    used_for: 1928 tourer at £125
-  - title: Austin Seven Swallow, 1932 (National Motor Museum)
+    used_for: "1928 tourer at £125"
+  - title: "Austin Seven Swallow, 1932 (National Motor Museum)"
     url: https://nationalmotormuseum.org.uk/vehicle-collection/austin-seven-swallow/
-    used_for: 1932 Swallow saloon at £187
-  - title: Austin Seven power to the people, 100 years on (Hagerty UK)
+    used_for: "1932 Swallow saloon at £187"
+  - title: "Austin Seven power to the people, 100 years on (Hagerty UK)"
     url: https://hagerty.co.uk/articles/austin-seven-power-to-the-people-100-years-on
-    used_for: Excise duty of £1 per RAC horsepower, average wage of £5 a week
-  - title: The Development of the Racing Austin Seven, part 1, Motor Sport, March 1947
+    used_for: "Excise duty of £1 per RAC horsepower, average wage of £5 a week"
+  - title: "The Development of the Racing Austin Seven, part 1, Motor Sport, March 1947"
     url: https://www.motorsportmagazine.com/archive/article/march-1947/5/the-development-of-the-racing-austin-seven/
-    used_for: Ulster at £185, or £225 supercharged
-  - title: Buying guide, Austin Seven 1923 to 1939 (Hagerty UK)
+    used_for: "Ulster at £185, or £225 supercharged"
+  - title: "Buying guide, Austin Seven 1923 to 1939 (Hagerty UK)"
     url: https://www.hagerty.co.uk/articles/buying-guides/buying-guide-austin-seven-1923-1939/
-    used_for: RAC rating rising from 7.2 to 7.8 hp with the 747 cc engine
-  - title: Austin Seven motor car, 1922 (Science Museum Group collection)
+    used_for: "RAC rating rising from 7.2 to 7.8 hp with the 747 cc engine"
+  - title: "Austin Seven motor car, 1922 (Science Museum Group collection)"
     url: https://collection.sciencemuseumgroup.org.uk/objects/co25386/austin-seven-motor-car-1922
-    used_for: About 45 mpg
-  - title: Morris Minor (1928) (Wikipedia)
+    used_for: "About 45 mpg"
+  - title: "Morris Minor (1928) (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Morris_Minor_(1928)
-    used_for: Minor prices 1928 and 1931
-  - title: Ford Model Y (Wikipedia)
+    used_for: "Minor prices 1928 and 1931"
+  - title: "Ford Model Y (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Ford_Model_Y
-    used_for: £100 Popular from June 1935
-  - title: The Gordon England "Brooklands" Super Sports Austin Seven, Motor Sport, October 1968
+    used_for: "£100 Popular from June 1935"
+  - title: "The Gordon England \"Brooklands\" Super Sports Austin Seven, Motor Sport, October 1968"
     url: https://www.motorsportmagazine.com/archive/article/october-1968/43/the-gordon-england-brooklands-super-sports-austin/
-    used_for: Brooklands Super Sports at £265 and Austin sports at £175
+    used_for: "Brooklands Super Sports at £265 and Austin sports at £175"
 ---
 
 ## The headline

@@ -1,25 +1,25 @@
 ---
-title: Dixi and BMW
-description: How the Seven became the Dixi 3/15 and then the first BMW car, built at Eisenach under licence from 1927 to 1932.
-order: 180
+title: "Dixi and BMW"
+description: "How the Seven became the Dixi 3/15 and then the first BMW car, built at Eisenach under licence from 1927 to 1932."
+order: 230
 kind: history
 applies_to: "German licence-built cars, 1927 to 1932"
 sources:
-  - title: BMW 3/15 (Wikipedia)
+  - title: "BMW 3/15 (Wikipedia)"
     url: https://en.wikipedia.org/wiki/BMW_3/15
-    used_for: 1927 licence, first fifty right-hand-drive cars in September 1927, DA-1 from December 1927, BMW purchase in October 1928, DA-2 from April 1929, DA-3 Wartburg, DA-4 from February 1931, production totals, licence expiry March 1932
-  - title: BMW Dixi (Wikipedia)
+    used_for: "1927 licence, first fifty right-hand-drive cars in September 1927, DA-1 from December 1927, BMW purchase in October 1928, DA-2 from April 1929, DA-3 Wartburg, DA-4 from February 1931, production totals, licence expiry March 1932"
+  - title: "BMW Dixi (Wikipedia)"
     url: https://en.wikipedia.org/wiki/BMW_Dixi
-    used_for: First 100 cars supplied as kits, left-hand drive and metric fasteners, body styles, renaming in July 1929
-  - title: Austin 7s made in Germany from 1927 to 1931 (Austin Motor Vehicle Club of Queensland)
+    used_for: "First 100 cars supplied as kits, left-hand drive and metric fasteners, body styles, renaming in July 1929"
+  - title: "Austin 7s made in Germany from 1927 to 1931 (Austin Motor Vehicle Club of Queensland)"
     url: https://austinmotorvehicleclubqld.org/blog/2019/4/6/austin-7s-made-in-germany-from-1927-to-1931
-    used_for: Jacob Schapiro's negotiation, the 9,000-car licence figure, BMW's withdrawal in March 1932 on a month's notice, 1929 Alpine Trial
-  - title: Austin 7 (Wikipedia)
+    used_for: "Jacob Schapiro's negotiation, the 9,000-car licence figure, BMW's withdrawal in March 1932 on a month's notice, 1929 Alpine Trial"
+  - title: "Austin 7 (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Austin_7
-    used_for: Dixi as BMW's first car
-  - title: A7CA history page (Austin Seven Clubs' Association)
+    used_for: "Dixi as BMW's first car"
+  - title: "A7CA history page (Austin Seven Clubs' Association)"
     url: https://a7ca.org/?p=40
-    used_for: Club summary that the licence-built Dixi "eventually became BMW"
+    used_for: "Club summary that the licence-built Dixi \"eventually became BMW\""
 ---
 
 ## Summary

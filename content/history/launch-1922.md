@@ -1,40 +1,40 @@
 ---
-title: The 1922 launch
-description: From the first prototypes at Longbridge in spring 1922 to the Claridge's press lunch, Olympia, the price cut to £165 and the first deliveries in 1923.
-order: 50
+title: "The 1922 launch"
+description: "From the first prototypes at Longbridge in spring 1922 to the Claridge's press lunch, Olympia, the price cut to £165 and the first deliveries in 1923."
+order: 40
 kind: history
 applies_to: "Prototypes and the first production cars, 1922 to 1923"
 sources:
-  - title: Stanley Edge (A7CA archive)
+  - title: "Stanley Edge (A7CA archive)"
     url: https://archive.a7ca.org/?p=585
-    used_for: Drawings taken to Longbridge on the Tuesday after Easter 1922, three cars built, two finished by Whitsun, demonstration on Whit Monday at the Flying Ground
-  - title: Bill Boddy, "Bringing up baby", Motor Sport, January 2000
+    used_for: "Drawings taken to Longbridge on the Tuesday after Easter 1922, three cars built, two finished by Whitsun, demonstration on Whit Monday at the Flying Ground"
+  - title: "Bill Boddy, \"Bringing up baby\", Motor Sport, January 2000"
     url: https://www.motorsportmagazine.com/archive/article/january-2000/56/bringing-up-baby/
-    used_for: Prototype built early 1922 in the Experimental Department, Claridge's lunch in July 1922, £225 at launch and at Olympia, £165 by the end of 1922, spring 1923 delivery, launch specification, Edgar Duffield's criticism, early mockery
-  - title: The First Austin Seven, 1922 (Austin Seven Friends)
+    used_for: "Prototype built early 1922 in the Experimental Department, Claridge's lunch in July 1922, £225 at launch and at Olympia, £165 by the end of 1922, spring 1923 delivery, launch specification, Edgar Duffield's criticism, early mockery"
+  - title: "The First Austin Seven, 1922 (Austin Seven Friends)"
     url: https://austinsevenfriends.co.uk/Bruce/First_Austin.htm
-    used_for: XL1 to XL3 designations, AB in production from January 1923, chassis 1 to 100 with the 696 cc engine
-  - title: Austin Seven (Grace's Guide)
+    used_for: "XL1 to XL3 designations, AB in production from January 1923, chassis 1 to 100 with the 696 cc engine"
+  - title: "Austin Seven (Grace's Guide)"
     url: https://www.gracesguide.co.uk/Austin:_Seven
-    used_for: Registrations OK 2950 and OK 3537 for the prototypes
-  - title: A7CA history page (Austin Seven Clubs' Association)
+    used_for: "Registrations OK 2950 and OK 3537 for the prototypes"
+  - title: "A7CA history page (Austin Seven Clubs' Association)"
     url: https://a7ca.org/?p=40
-    used_for: Three prototypes in 1922, OK 3537 surviving and displayed at Gaydon, the Science Museum and in Japan
-  - title: Austin Seven motor car, 1922 (Science Museum Group collection)
+    used_for: "Three prototypes in 1922, OK 3537 surviving and displayed at Gaydon, the Science Museum and in Japan"
+  - title: "Austin Seven motor car, 1922 (Science Museum Group collection)"
     url: https://collection.sciencemuseumgroup.org.uk/objects/co25386/austin-seven-motor-car-1922
-    used_for: Museum's car identified as the second prototype, "one of the first six prototypes", used for press road tests and "The Motor for the Millions" advertising
-  - title: Austin 7 (Wikipedia)
+    used_for: "Museum's car identified as the second prototype, \"one of the first six prototypes\", used for press road tests and \"The Motor for the Millions\" advertising"
+  - title: "Austin 7 (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Austin_7
-    used_for: Announcement in July 1922, 747 cc from March 1923, nearly 2,500 built in 1923
-  - title: Austin Seven Tourer, 1928 (National Motor Museum)
+    used_for: "Announcement in July 1922, 747 cc from March 1923, nearly 2,500 built in 1923"
+  - title: "Austin Seven Tourer, 1928 (National Motor Museum)"
     url: https://nationalmotormuseum.org.uk/collections/vehicles/austin-seven-tourer-1
-    used_for: 10.5 bhp at 2,400 rpm for the 747 cc engine
-  - title: The Development of the Racing Austin Seven, part 1, Motor Sport, March 1947
+    used_for: "10.5 bhp at 2,400 rpm for the 747 cc engine"
+  - title: "The Development of the Racing Austin Seven, part 1, Motor Sport, March 1947"
     url: https://www.motorsportmagazine.com/archive/article/march-1947/5/the-development-of-the-racing-austin-seven/
-    used_for: 10 1/2 hp at 2,400 rpm for the standard engine; Waite's 1923 wins
-  - title: Austin Seven power to the people, 100 years on (Hagerty UK)
+    used_for: "10 1/2 hp at 2,400 rpm for the standard engine; Waite's 1923 wins"
+  - title: "Austin Seven power to the people, 100 years on (Hagerty UK)"
     url: https://hagerty.co.uk/articles/austin-seven-power-to-the-people-100-years-on
-    used_for: £165 as the commonly quoted launch price; average wage of about £5 a week
+    used_for: "£165 as the commonly quoted launch price; average wage of about £5 a week"
 ---
 
 ## Spring 1922: the prototypes

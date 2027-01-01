@@ -1,36 +1,36 @@
 ---
-title: Social impact
-description: How the Seven moved British families from the motorcycle and sidecar to a real car, saved the Austin company, and shaped the later British motor industry.
+title: "Social impact"
+description: "How the Seven moved British families from the motorcycle and sidecar to a real car, saved the Austin company, and shaped the later British motor industry."
 order: 100
 kind: history
 sources:
-  - title: Austin Seven motor car, 1922 (Science Museum Group collection)
+  - title: "Austin Seven motor car, 1922 (Science Museum Group collection)"
     url: https://collection.sciencemuseumgroup.org.uk/objects/co25386/austin-seven-motor-car-1922
-    used_for: The Seven aimed at people who had never afforded a car, its effect on cyclecars and on motorcycle and sidecar sales, comparison with the Model T
-  - title: Austin Seven power to the people, 100 years on (Hagerty UK)
+    used_for: "The Seven aimed at people who had never afforded a car, its effect on cyclecars and on motorcycle and sidecar sales, comparison with the Model T"
+  - title: "Austin Seven power to the people, 100 years on (Hagerty UK)"
     url: https://hagerty.co.uk/articles/austin-seven-power-to-the-people-100-years-on
-    used_for: 383,000 cars on UK roads when the Seven was launched and one million by 1930; use by tradespeople and families; other makers downsizing
-  - title: Austin Seven Tourer, 1928 (National Motor Museum)
+    used_for: "383,000 cars on UK roads when the Seven was launched and one million by 1930; use by tradespeople and families; other makers downsizing"
+  - title: "Austin Seven Tourer, 1928 (National Motor Museum)"
     url: https://nationalmotormuseum.org.uk/collections/vehicles/austin-seven-tourer-1
-    used_for: The Seven and the Twelve rescuing Austin after the Twenty-only policy; an alternative to the motorcycle combination
-  - title: Austin 7 (Wikipedia)
+    used_for: "The Seven and the Twelve rescuing Austin after the Twenty-only policy; an alternative to the motorcycle combination"
+  - title: "Austin 7 (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Austin_7
-    used_for: Comparison with the Model T; replacement of most British cyclecars; later use of the Seven name
-  - title: A7CA history page (Austin Seven Clubs' Association)
+    used_for: "Comparison with the Model T; replacement of most British cyclecars; later use of the Seven name"
+  - title: "A7CA history page (Austin Seven Clubs' Association)"
     url: https://a7ca.org/?p=40
-    used_for: The club argument that without the Seven there might have been no Austin car business, no BMC and no British Leyland
-  - title: R. J. Wyatt production figures, via Austin Seven Friends forum
+    used_for: "The club argument that without the Seven there might have been no Austin car business, no BMC and no British Leyland"
+  - title: "R. J. Wyatt production figures, via Austin Seven Friends forum"
     url: https://austinsevenfriends.co.uk/forum/showthread.php?tid=2218
-    used_for: The Seven's share of Austin output in the 1920s
-  - title: Bill Boddy, "Bringing up baby", Motor Sport, January 2000
+    used_for: "The Seven's share of Austin output in the 1920s"
+  - title: "Bill Boddy, \"Bringing up baby\", Motor Sport, January 2000"
     url: https://www.motorsportmagazine.com/archive/article/january-2000/56/bringing-up-baby/
-    used_for: The Seven saving Austin from bankruptcy; early mockery; racing as the source of public acceptance
-  - title: Films collection (A7CA archive)
+    used_for: "The Seven saving Austin from bankruptcy; early mockery; racing as the source of public acceptance"
+  - title: "Films collection (A7CA archive)"
     url: https://archive.a7ca.org/collections/films/
-    used_for: Austin promotional films on the social history of the car and on Longbridge workers
-  - title: 100 years of the influential Austin Seven (Goodwood Road Racing Club)
+    used_for: "Austin promotional films on the social history of the car and on Longbridge workers"
+  - title: "100 years of the influential Austin Seven (Goodwood Road Racing Club)"
     url: https://www.goodwood.com/grr/event-coverage/goodwood-revival/100-years-of-the-influential-austin-seven/
-    used_for: The Seven as the first affordable British car for the masses; links to Jaguar, Lotus and McLaren
+    used_for: "The Seven as the first affordable British car for the masses; links to Jaguar, Lotus and McLaren"
 ---
 
 ## From sidecar to saloon

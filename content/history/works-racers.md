@@ -1,39 +1,39 @@
 ---
-title: Works racers
-description: The racing Sevens built or backed by Longbridge, from the 1923 Brooklands cars and the Ulster to the supercharged side-valve single-seaters and Murray Jamieson's twin-cams.
-order: 120
+title: "Works racers"
+description: "The racing Sevens built or backed by Longbridge, from the 1923 Brooklands cars and the Ulster to the supercharged side-valve single-seaters and Murray Jamieson's twin-cams."
+order: 170
 kind: history
 sources:
-  - title: The Development of the Racing Austin Seven, part 1, Motor Sport, March 1947
+  - title: "The Development of the Racing Austin Seven, part 1, Motor Sport, March 1947"
     url: https://www.motorsportmagazine.com/archive/article/march-1947/5/the-development-of-the-racing-austin-seven/
-    used_for: 1923 Boulogne team, early single-seaters, Ulster sports model specification and price, TT cars
-  - title: The Development of the Racing Austin Seven, part 2, Motor Sport, April 1947
+    used_for: "1923 Boulogne team, early single-seaters, Ulster sports model specification and price, TT cars"
+  - title: "The Development of the Racing Austin Seven, part 2, Motor Sport, April 1947"
     url: https://www.motorsportmagazine.com/archive/article/april-1947/9/the-development-of-the-racing-austin-seven-2/
-    used_for: 1931 single-seater specification, Jamieson's 1933 record car, 1934 racing single-seater, 1935 split front axle, twin-cam specification and results
-  - title: Lord Austin's Racing Cars, Motor Sport, February 2000
+    used_for: "1931 single-seater specification, Jamieson's 1933 record car, 1934 racing single-seater, 1935 split front axle, twin-cam specification and results"
+  - title: "Lord Austin's Racing Cars, Motor Sport, February 2000"
     url: https://www.motorsportmagazine.com/archive/article/february-2000/46/lord-austins-racing-cars/
-    used_for: The "Rubber Duck" team, Jamieson hired 1932, twin-cam output, Moss quotation, survivor in the Donington Collection, 1937 cut-back
-  - title: The Seven wonders, Motor Sport, April 2003
+    used_for: "The \"Rubber Duck\" team, Jamieson hired 1932, twin-cam output, Moss quotation, survivor in the Donington Collection, 1937 cut-back"
+  - title: "The Seven wonders, Motor Sport, April 2003"
     url: https://www.motorsportmagazine.com/archive/article/april-2003/53/the-seven-wonders/
-    used_for: "Dutch Clogs" and "Rubber Ducks" nicknames, piston failures and the SU float-chamber fix, Driscoll's crash
-  - title: The double-camshaft Austin Seven arrives, Motor Sport, April 1936
+    used_for: "\"Dutch Clogs\" and \"Rubber Ducks\" nicknames, piston failures and the SU float-chamber fix, Driscoll's crash"
+  - title: "The double-camshaft Austin Seven arrives, Motor Sport, April 1936"
     url: https://www.motorsportmagazine.com/archive/article/april-1936/23/the-double-camshaft-austin-seven-arrives/
-    used_for: Three twin-cams built for Driscoll, Dodson and Goodacre; 121 mph at Donington in early March 1936; Jamieson's reasoning on rear springing
-  - title: Murray Jamieson twin cam motor (Austin Seven Friends, quoting Freddie Henry, Austin from the Inside)
+    used_for: "Three twin-cams built for Driscoll, Dodson and Goodacre; 121 mph at Donington in early March 1936; Jamieson's reasoning on rear springing"
+  - title: "Murray Jamieson twin cam motor (Austin Seven Friends, quoting Freddie Henry, Austin from the Inside)"
     url: https://austinsevenfriends.co.uk/Bruce/Murray_Jamieson_twin_cam_motor.htm
-    used_for: Twin-cam engine details and bench figures
-  - title: New Austin Seven exhibition (British Motor Museum)
+    used_for: "Twin-cam engine details and bench figures"
+  - title: "New Austin Seven exhibition (British Motor Museum)"
     url: https://www.britishmotormuseum.co.uk/explore/austin-seven
-    used_for: One of two surviving twin-cams displayed in the 2022 to 2023 centenary exhibition
-  - title: The First Austin Seven Sports Model (Austin Seven Friends)
+    used_for: "One of two surviving twin-cams displayed in the 2022 to 2023 centenary exhibition"
+  - title: "The First Austin Seven Sports Model (Austin Seven Friends)"
     url: https://austinsevenfriends.co.uk/Bruce/First_sports.htm
-    used_for: Production numbers of the sports models from the 50 mph Sports to the Speedy
-  - title: Films (A7CA archive)
+    used_for: "Production numbers of the sports models from the 50 mph Sports to the Speedy"
+  - title: "Films (A7CA archive)"
     url: https://archive.a7ca.org/collections/films/
-    used_for: The Pace that Thrills (1936)
-  - title: Tourist Trophy 1929, Ards (Racing Sports Cars)
+    used_for: "The Pace that Thrills (1936)"
+  - title: "Tourist Trophy 1929, Ards (Racing Sports Cars)"
     url: https://www.racingsportscars.com/photo/Ards-1929-08-17.html
-    used_for: Date of the 1929 TT, 17 August 1929, and the Austin 750 cc class win
+    used_for: "Date of the 1929 TT, 17 August 1929, and the Austin 750 cc class win"
 ---
 
 ## Overview

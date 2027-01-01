@@ -1,30 +1,30 @@
 ---
-title: Gordon England
-description: E. C. Gordon England, aviation pioneer, record-breaker and coachbuilder, whose Brooklands results and lightweight bodies made the Seven a sports car.
-order: 150
+title: "Gordon England"
+description: "E. C. Gordon England, aviation pioneer, record-breaker and coachbuilder, whose Brooklands results and lightweight bodies made the Seven a sports car."
+order: 210
 kind: history
 sources:
-  - title: Eric Gordon England (Wikipedia)
+  - title: "Eric Gordon England (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Eric_Gordon_England
-    used_for: Birth 5 April 1891 in Argentina, education, gliding and aviation career, start of Seven bodies in 1922, plywood body construction, Le Mans 1925, Gordon England (1929) Ltd, closure 1930, later career, death February 1976
-  - title: Gordon England (coachbuilder) (Wikipedia)
+    used_for: "Birth 5 April 1891 in Argentina, education, gliding and aviation career, start of Seven bodies in 1922, plywood body construction, Le Mans 1925, Gordon England (1929) Ltd, closure 1930, later career, death February 1976"
+  - title: "Gordon England (coachbuilder) (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Gordon_England_(coachbuilder)
-    used_for: Putney and Wembley premises, models (Cup, Sunshine saloon, Stadium, Wembley), construction method, claimed output
-  - title: The Gordon England "Brooklands" Super Sports Austin Seven, Motor Sport, October 1968
+    used_for: "Putney and Wembley premises, models (Cup, Sunshine saloon, Stadium, Wembley), construction method, claimed output"
+  - title: "The Gordon England \"Brooklands\" Super Sports Austin Seven, Motor Sport, October 1968"
     url: https://www.motorsportmagazine.com/archive/article/october-1968/43/the-gordon-england-brooklands-super-sports-austin/
-    used_for: JCC 200-Mile Race results 1923 to 1926, Brooklands Super Sports specification, £265 price, 75 mph certificate, numbers built
-  - title: E. C. Gordon England (obituary), Motor Sport, March 1976
+    used_for: "JCC 200-Mile Race results 1923 to 1926, Brooklands Super Sports specification, £265 price, 75 mph certificate, numbers built"
+  - title: "E. C. Gordon England (obituary), Motor Sport, March 1976"
     url: https://www.motorsportmagazine.com/archive/article/march-1976/33/e-c-gordon-england
-    used_for: Persuading Austin while recovering from a gliding accident, the Cup model named after Le Mans, fabric bodies
-  - title: The Development of the Racing Austin Seven, part 1, Motor Sport, March 1947
+    used_for: "Persuading Austin while recovering from a gliding accident, the Cup model named after Le Mans, fabric bodies"
+  - title: "The Development of the Racing Austin Seven, part 1, Motor Sport, March 1947"
     url: https://www.motorsportmagazine.com/archive/article/march-1947/5/the-development-of-the-racing-austin-seven/
-    used_for: 1923 records and 200-Mile Race details, 1924 Montlhéry records, 1925 Le Mans Cup entry
-  - title: Austin 7 (Wikipedia)
+    used_for: "1923 records and 200-Mile Race details, 1924 Montlhéry records, 1925 Le Mans Cup entry"
+  - title: "Austin 7 (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Austin_7
-    used_for: Nineteen class records by 1925, the 20 lb body, fabric saloon price of £210 against a chassis at £112
-  - title: The Seven wonders, Motor Sport, April 2003
+    used_for: "Nineteen class records by 1925, the 20 lb body, fabric saloon price of £210 against a chassis at £112"
+  - title: "The Seven wonders, Motor Sport, April 2003"
     url: https://www.motorsportmagazine.com/archive/article/april-2003/53/the-seven-wonders/
-    used_for: 1924 Montlhéry run and three successive 200-Mile class wins
+    used_for: "1924 Montlhéry run and three successive 200-Mile class wins"
 ---
 
 ## Summary

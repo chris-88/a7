@@ -1,33 +1,33 @@
 ---
-title: The Datsun question
-description: Whether the first Datsuns were licensed Austin Sevens, unlicensed copies or an independent design, with the evidence for each view.
-order: 210
+title: "The Datsun question"
+description: "Whether the first Datsuns were licensed Austin Sevens, unlicensed copies or an independent design, with the evidence for each view."
+order: 260
 kind: history
 sources:
-  - title: Datsun Type 11 (Wikipedia)
+  - title: "Datsun Type 11 (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Datsun_Type_11
-    used_for: 495 cc engine, 150 cars sold in 1932, designer Noriyoshi Gotoh, the 1930 ordinance on cars under 500 cc, the "Datson" name, Adrian Room's and Rinsey Mills's differing views, the 1935 import
-  - title: Ken Cooke, "The Datsun Seven" (letter), Motor Sport, December 1977
+    used_for: "495 cc engine, 150 cars sold in 1932, designer Noriyoshi Gotoh, the 1930 ordinance on cars under 500 cc, the \"Datson\" name, Adrian Room's and Rinsey Mills's differing views, the 1935 import"
+  - title: "Ken Cooke, \"The Datsun Seven\" (letter), Motor Sport, December 1977"
     url: https://www.motorsportmagazine.com/archive/article/december-1977/64/the-datsun-seven/
-    used_for: 750 Bulletin inquiry, Freddie Henry's recollection of the car at Longbridge and of a licence negotiation, Datsun catalogue caption claiming a licence
-  - title: Shotaro Kobayashi, "Datsun origins" (letter), Motor Sport, April 1978
+    used_for: "750 Bulletin inquiry, Freddie Henry's recollection of the car at Longbridge and of a licence negotiation, Datsun catalogue caption claiming a licence"
+  - title: "Shotaro Kobayashi, \"Datsun origins\" (letter), Motor Sport, April 1978"
     url: https://www.motorsportmagazine.com/archive/article/april-1978/103/datsun-origins/
-    used_for: The case that pre-war Datsuns differed from the Seven in engine, lubrication and chassis; 722 cc engine of 1934; rejection of the licence caption
-  - title: Datsun Type 14 Saloon (National Motor Museum, Beaulieu)
+    used_for: "The case that pre-war Datsuns differed from the Seven in engine, lubrication and chassis; 722 cc engine of 1934; rejection of the licence caption"
+  - title: "Datsun Type 14 Saloon (National Motor Museum, Beaulieu)"
     url: https://nationalmotormuseum.org.uk/collections/vehicles/datsun-type-14-saloon
-    used_for: The 1935 car imported by Herbert Austin, the museum's view that it was bought out of curiosity, 722 cc specification, 3,800 built in 1935
-  - title: Datsun 14 Roadster (Nissan Heritage Collection)
+    used_for: "The 1935 car imported by Herbert Austin, the museum's view that it was bought out of curiosity, 722 cc specification, 3,800 built in 1935"
+  - title: "Datsun 14 Roadster (Nissan Heritage Collection)"
     url: https://www.nissan-global.com/EN/HERITAGE_COLLECTION/datsun_14_roadster_yellow.html
-    used_for: Jidosha-Seizo formed December 1933, renamed Nissan in 1934, first Type 14 off the Yokohama line in April 1935, dimensions
-  - title: The Datsun (Austin Seven Friends)
+    used_for: "Jidosha-Seizo formed December 1933, renamed Nissan in 1934, first Type 14 off the Yokohama line in April 1935, dimensions"
+  - title: "The Datsun (Austin Seven Friends)"
     url: https://austinsevenfriends.co.uk/Bruce/Datsun.htm
-    used_for: Club view that the Datsun was never built under licence; bodies by Shibaura and Wakita
-  - title: Austin Motor Company (Wikipedia)
+    used_for: "Club view that the Datsun was never built under licence; bodies by Shibaura and Wakita"
+  - title: "Austin Motor Company (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Austin_Motor_Company
-    used_for: Claim that Datsun infringed Austin patents in 1932 and built Sevens under licence from 1934; the 1952 Nissan agreement for Austin assembly
-  - title: Austin 7 (Wikipedia)
+    used_for: "Claim that Datsun infringed Austin patents in 1932 and built Sevens under licence from 1934; the 1952 Nissan agreement for Austin assembly"
+  - title: "Austin 7 (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Austin_7
-    used_for: Statement that sources disagree on licensed or unlicensed status
+    used_for: "Statement that sources disagree on licensed or unlicensed status"
 ---
 
 ## The question

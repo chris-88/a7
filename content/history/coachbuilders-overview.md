@@ -1,39 +1,39 @@
 ---
-title: Coachbuilders and the Seven
-description: Why Austin sold Seven chassis to outside coachbuilders, who the main firms were, and how the trade gave rise to Swallow and ultimately Jaguar.
-order: 240
+title: "Coachbuilders and the Seven"
+description: "Why Austin sold Seven chassis to outside coachbuilders, who the main firms were, and how the trade gave rise to Swallow and ultimately Jaguar."
+order: 110
 kind: history
 sources:
-  - title: Austin Seven Swallow, 1932 (National Motor Museum, Beaulieu)
+  - title: "Austin Seven Swallow, 1932 (National Motor Museum, Beaulieu)"
     url: https://nationalmotormuseum.org.uk/vehicle-collection/austin-seven-swallow/
-    used_for: Chassis sales to coachbuilders being a significant share of output by the end of the 1920s, Swallow's founding, models, move to Coventry, SS from 1931, Jaguar in 1945, 1932 price of £187
-  - title: Austin 7 (Wikipedia)
+    used_for: "Chassis sales to coachbuilders being a significant share of output by the end of the 1920s, Swallow's founding, models, move to Coventry, SS from 1931, Jaguar in 1945, 1932 price of £187"
+  - title: "Austin 7 (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Austin_7
-    used_for: Swallow commissioned in 1927, Cyril Holland, £175 tourer, saloon 1928, about 3,500 bodies to 1932; Gordon England fabric saloon at £210 against £112 chassis; Austin steel saloon September 1926 at £165
-  - title: The Swallow bodied Austin Seven (Austin Seven Friends)
+    used_for: "Swallow commissioned in 1927, Cyril Holland, £175 tourer, saloon 1928, about 3,500 bodies to 1932; Gordon England fabric saloon at £210 against £112 chassis; Austin steel saloon September 1926 at £165"
+  - title: "The Swallow bodied Austin Seven (Austin Seven Friends)"
     url: https://austinsevenfriends.co.uk/Bruce/Swallow.htm
-    used_for: First Swallow-bodied Austin in 1926, chassis bought in lots of 50
-  - title: The first Jaguar, Austin Seven Swallow DS 6866 (Jaguar Heritage)
+    used_for: "First Swallow-bodied Austin in 1926, chassis bought in lots of 50"
+  - title: "The first Jaguar, Austin Seven Swallow DS 6866 (Jaguar Heritage)"
     url: https://www.jaguarheritage.com/classic-sports-car-april-1994-ds-6866/
-    used_for: Three Blackpool-built Swallows known to survive; DS 6866 owned by the Jaguar Daimler Heritage Trust
-  - title: The Austin 7, an introduction (Silodrome)
+    used_for: "Three Blackpool-built Swallows known to survive; DS 6866 owned by the Jaguar Daimler Heritage Trust"
+  - title: "The Austin 7, an introduction (Silodrome)"
     url: https://silodrome.com/history-austin-7/
-    used_for: Henlys order for 500 Swallows
-  - title: Gordon England (coachbuilder) (Wikipedia)
+    used_for: "Henlys order for 500 Swallows"
+  - title: "Gordon England (coachbuilder) (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Gordon_England_(coachbuilder)
-    used_for: Gordon England models and construction
-  - title: The "B.C." Austin Seven, Motor Sport, September 1930
+    used_for: "Gordon England models and construction"
+  - title: "The \"B.C.\" Austin Seven, Motor Sport, September 1930"
     url: https://www.motorsportmagazine.com/archive/page/september-1930/11
-    used_for: Boyd-Carpenter of Kilburn, the B.C. at £197 10s, overhead-valve conversion £25 extra, two classes of modified Seven
-  - title: 1931 Austin Seven Roadster by H. Taylor (RM Sotheby's)
+    used_for: "Boyd-Carpenter of Kilburn, the B.C. at £197 10s, overhead-valve conversion £25 extra, two classes of modified Seven"
+  - title: "1931 Austin Seven Roadster by H. Taylor (RM Sotheby's)"
     url: https://rmsothebys.com/auctions/am20/lots/r0147-1931-austin-seven-roadster-by-h-taylor
-    used_for: H. Taylor roadster, one of three believed built
-  - title: Australian bodied Sevens (Austin Seven Friends)
+    used_for: "H. Taylor roadster, one of three believed built"
+  - title: "Australian bodied Sevens (Austin Seven Friends)"
     url: https://austinsevenfriends.co.uk/Bruce/Aust_Bodies.htm
-    used_for: Australian coachbuilders
-  - title: Military Austin Seven thread (Austin Seven Friends forum)
+    used_for: "Australian coachbuilders"
+  - title: "Military Austin Seven thread (Austin Seven Friends forum)"
     url: https://austinsevenfriends.co.uk/forum/showthread.php?tid=9732
-    used_for: Mulliner military scout car bodies
+    used_for: "Mulliner military scout car bodies"
 ---
 
 ## Why outside bodies

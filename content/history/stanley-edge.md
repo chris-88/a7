@@ -1,33 +1,33 @@
 ---
-title: Stanley Edge
-description: The young draughtsman who drew the Seven at Lickey Grange, what he claimed to have designed, and how far the evidence supports him.
-order: 40
+title: "Stanley Edge"
+description: "The young draughtsman who drew the Seven at Lickey Grange, what he claimed to have designed, and how far the evidence supports him."
+order: 30
 kind: history
 sources:
-  - title: Stanley Edge (Austin Seven Clubs' Association online archive)
+  - title: "Stanley Edge (Austin Seven Clubs' Association online archive)"
     url: https://archive.a7ca.org/?p=585
-    used_for: Edge's own account of August 1921 to Easter 1922 at Lickey Grange, the roll of drawings taken to Longbridge, the Whit Monday demonstration, his notebooks and their location, his role in the A7CA
-  - title: A7CA history by John Ward (Austin Seven Clubs' Association)
+    used_for: "Edge's own account of August 1921 to Easter 1922 at Lickey Grange, the roll of drawings taken to Longbridge, the Whit Monday demonstration, his notebooks and their location, his role in the A7CA"
+  - title: "A7CA history by John Ward (Austin Seven Clubs' Association)"
     url: https://a7ca.org/?p=1502
-    used_for: Edge's drawings given to the Association; his appearance at the 1972 Golden Jubilee
-  - title: Stanley Howard Edge (1903 to 1989), Austin Seven Friends
+    used_for: "Edge's drawings given to the Association; his appearance at the 1972 Golden Jubilee"
+  - title: "Stanley Howard Edge (1903 to 1989), Austin Seven Friends"
     url: https://austinsevenfriends.co.uk/Bruce/Stanley.htm
-    used_for: Birth date 5 August 1903, leaving school at 14, leaving Austin in December 1925, the claim that he designed engine and transmission, death "two weeks before his 87th birthday"
-  - title: Bill Boddy, "Stanley Edge" (obituary), Motor Sport, November 1990
+    used_for: "Birth date 5 August 1903, leaving school at 14, leaving Austin in December 1925, the claim that he designed engine and transmission, death \"two weeks before his 87th birthday\""
+  - title: "Bill Boddy, \"Stanley Edge\" (obituary), Motor Sport, November 1990"
     url: https://motorsportmagazine.com/archive/article/november-1990/38/stanley-edge
-    used_for: Joining Austin in 1917, steering Austin away from a flat-twin air-cooled engine, move to Triumph in 1927 and the Super Seven, later career with Dewandre servos, age 86 at death
-  - title: Austin 7 (Wikipedia)
+    used_for: "Joining Austin in 1917, steering Austin away from a flat-twin air-cooled engine, move to Triumph in 1927 and the Super Seven, later career with Dewandre servos, age 86 at death"
+  - title: "Austin 7 (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Austin_7
-    used_for: Hiring in 1921 at 18; the claim that he persuaded Austin to use a four-cylinder engine and designed the gearbox and clutch
-  - title: Austin Seven motor car, 1922 (Science Museum Group collection)
+    used_for: "Hiring in 1921 at 18; the claim that he persuaded Austin to use a four-cylinder engine and designed the gearbox and clutch"
+  - title: "Austin Seven motor car, 1922 (Science Museum Group collection)"
     url: https://collection.sciencemuseumgroup.org.uk/objects/co25386/austin-seven-motor-car-1922
-    used_for: Museum attribution "Sir Herbert Austin, assisted by Stanley Edge"
-  - title: Austin 7 film collection, "Stanley Edge After Dinner Talk" (A7CA archive)
+    used_for: "Museum attribution \"Sir Herbert Austin, assisted by Stanley Edge\""
+  - title: "Austin 7 film collection, \"Stanley Edge After Dinner Talk\" (A7CA archive)"
     url: https://archive.a7ca.org/collections/films/
-    used_for: Existence of a recording of Edge speaking in 1979
-  - title: Bill Boddy, "Bringing up baby", Motor Sport, January 2000
+    used_for: "Existence of a recording of Edge speaking in 1979"
+  - title: "Bill Boddy, \"Bringing up baby\", Motor Sport, January 2000"
     url: https://www.motorsportmagazine.com/archive/page/january-2000/56
-    used_for: An example of Stanley Edge being confused with S. F. Edge
+    used_for: "An example of Stanley Edge being confused with S. F. Edge"
 ---
 
 ## Why he matters

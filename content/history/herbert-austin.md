@@ -1,32 +1,32 @@
 ---
-title: Herbert Austin
-description: The life of Herbert Austin, first Baron Austin, and why the man who built big cars staked his own money on the Seven.
-order: 30
+title: "Herbert Austin"
+description: "The life of Herbert Austin, first Baron Austin, and why the man who built big cars staked his own money on the Seven."
+order: 20
 kind: history
 sources:
-  - title: Herbert Austin, 1st Baron Austin (Wikipedia)
+  - title: "Herbert Austin, 1st Baron Austin (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Herbert_Austin,_1st_Baron_Austin
-    used_for: Birth, emigration, marriage, Wolseley years, knighthood, parliamentary service, peerage, death, family
-  - title: Herbert Austin (Grace's Guide to British Industrial History)
+    used_for: "Birth, emigration, marriage, Wolseley years, knighthood, parliamentary service, peerage, death, family"
+  - title: "Herbert Austin (Grace's Guide to British Industrial History)"
     url: https://www.gracesguide.co.uk/Herbert_Austin
-    used_for: Family, Wolseley patents sale of 10 March 1893, founding capital of 1905, presidencies of institutions, obituaries, date discrepancies
-  - title: Austin Motor Company (Wikipedia)
+    used_for: "Family, Wolseley patents sale of 10 March 1893, founding capital of 1905, presidencies of institutions, obituaries, date discrepancies"
+  - title: "Austin Motor Company (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Austin_Motor_Company
-    used_for: Longbridge purchase, one-model policy, 1921 receivership, Payton and Engelbach, wartime output
-  - title: Austin 7 (Wikipedia)
+    used_for: "Longbridge purchase, one-model policy, 1921 receivership, Payton and Engelbach, wartime output"
+  - title: "Austin 7 (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Austin_7
-    used_for: Austin funding the Seven himself, patents in his own name, two-guinea royalty
-  - title: Austin Seven (Grace's Guide)
+    used_for: "Austin funding the Seven himself, patents in his own name, two-guinea royalty"
+  - title: "Austin Seven (Grace's Guide)"
     url: https://www.gracesguide.co.uk/Austin:_Seven
-    used_for: Account of Austin overriding the board by threatening to take the design to Wolseley
-  - title: Bill Boddy, "Bringing up baby", Motor Sport, January 2000
+    used_for: "Account of Austin overriding the board by threatening to take the design to Wolseley"
+  - title: "Bill Boddy, \"Bringing up baby\", Motor Sport, January 2000"
     url: https://www.motorsportmagazine.com/archive/page/january-2000/56
-    used_for: Design in secret at Lickey Grange, the Claridge's launch lunch, Austin's remark about sidecars
-  - title: Austin Seven motor car, 1922 (Science Museum Group collection)
+    used_for: "Design in secret at Lickey Grange, the Claridge's launch lunch, Austin's remark about sidecars"
+  - title: "Austin Seven motor car, 1922 (Science Museum Group collection)"
     url: https://collection.sciencemuseumgroup.org.uk/objects/co25386/austin-seven-motor-car-1922
-    used_for: Museum's attribution of the design to Austin assisted by Stanley Edge
-  - title: Z. E. Lambert and R. J. Wyatt, Lord Austin: The Man (Sidgwick & Jackson, 1968)
-    used_for: Cited by Wikipedia as the main biographical source; not read directly, listed for further reading
+    used_for: "Museum's attribution of the design to Austin assisted by Stanley Edge"
+  - title: "Z. E. Lambert and R. J. Wyatt, Lord Austin: The Man (Sidgwick & Jackson, 1968)"
+    used_for: "Cited by Wikipedia as the main biographical source; not read directly, listed for further reading"
 ---
 
 ## Who he was

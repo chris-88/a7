@@ -1,33 +1,33 @@
 ---
-title: Trials and hill climbs
-description: The Seven in mud trials and speed hill climbs before and after the war, including the works Grasshopper team and the Shelsley Walsh results.
-order: 130
+title: "Trials and hill climbs"
+description: "The Seven in mud trials and speed hill climbs before and after the war, including the works Grasshopper team and the Shelsley Walsh results."
+order: 190
 kind: history
 sources:
-  - title: H. L. Biggs, letter on the Austin Grasshoppers, Motor Sport, August 1947
+  - title: "H. L. Biggs, letter on the Austin Grasshoppers, Motor Sport, August 1947"
     url: https://www.motorsportmagazine.com/archive/article/august-1947/24/letters-readers-august-1947/
-    used_for: Number built, registrations, drivers, supercharging from the 1936 Colmore trial, crankshaft troubles, the Tartan Grasshopper team, the 1937 Le Mans cars
-  - title: The Development of the Racing Austin Seven, parts 1 and 2, Motor Sport, March and April 1947
+    used_for: "Number built, registrations, drivers, supercharging from the 1936 Colmore trial, crankshaft troubles, the Tartan Grasshopper team, the 1937 Le Mans cars"
+  - title: "The Development of the Racing Austin Seven, parts 1 and 2, Motor Sport, March and April 1947"
     url: https://www.motorsportmagazine.com/archive/article/april-1947/9/the-development-of-the-racing-austin-seven-2/
-    used_for: Shelsley Walsh and Craigantlet results 1923 to 1938
-  - title: The 750 Club is formed, Motor Sport, April 1939
+    used_for: "Shelsley Walsh and Craigantlet results 1923 to 1938"
+  - title: "The 750 Club is formed, Motor Sport, April 1939"
     url: https://www.motorsportmagazine.com/archive/article/april-1939/28/the-750-club-is-formed/
-    used_for: Trials for 750 cc cars as the 750 Club's first aim
-  - title: Lotus Mark I (Wikipedia)
+    used_for: "Trials for 750 cc cars as the 750 Club's first aim"
+  - title: "Lotus Mark I (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Lotus_Mark_I
-    used_for: Chapman's 1948 Austin-based trials car OX 9292
-  - title: The First Austin Seven Sports Model (Austin Seven Friends)
+    used_for: "Chapman's 1948 Austin-based trials car OX 9292"
+  - title: "The First Austin Seven Sports Model (Austin Seven Friends)"
     url: https://austinsevenfriends.co.uk/Bruce/First_sports.htm
-    used_for: Le Mans and Grasshopper derived from the Speedy for trials work
-  - title: Austin Seven Grasshopper thread (Austin Seven Friends forum)
+    used_for: "Le Mans and Grasshopper derived from the Speedy for trials work"
+  - title: "Austin Seven Grasshopper thread (Austin Seven Friends forum)"
     url: https://www.austinsevenfriends.co.uk/forum/showthread.php?pid=4582
-    used_for: Twelve built (eight high-chassis trials cars, four low-chassis racers), team debut at the 1935 Land's End Trial with Orford, Milton and Richardson; listed as a forum source
-  - title: Skurray's Scramble Trial, Motor Sport, April 1938
+    used_for: "Twelve built (eight high-chassis trials cars, four low-chassis racers), team debut at the 1935 Land's End Trial with Orford, Milton and Richardson; listed as a forum source"
+  - title: "Skurray's Scramble Trial, Motor Sport, April 1938"
     url: https://www.motorsportmagazine.com/archive/article/april-1938/32/skurrays-scramble-trial
-    used_for: Grasshoppers and MG Musketeers as the leading teams in 1938
-  - title: BMW 3/15 and Austin 7s made in Germany (Austin Motor Vehicle Club of Queensland)
+    used_for: "Grasshoppers and MG Musketeers as the leading teams in 1938"
+  - title: "BMW 3/15 and Austin 7s made in Germany (Austin Motor Vehicle Club of Queensland)"
     url: https://austinmotorvehicleclubqld.org/blog/2019/4/6/austin-7s-made-in-germany-from-1927-to-1931
-    used_for: BMW 3/15 team success in the 1929 Alpine Trial
+    used_for: "BMW 3/15 team success in the 1929 Alpine Trial"
 ---
 
 ## Two kinds of climbing

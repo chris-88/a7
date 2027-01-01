@@ -1,28 +1,28 @@
 ---
-title: Rosengart
-description: Lucien Rosengart's licence-built Sevens in France, from the first LR cars of 1928 to the end of royalties in 1936.
-order: 190
+title: "Rosengart"
+description: "Lucien Rosengart's licence-built Sevens in France, from the first LR cars of 1928 to the end of royalties in 1936."
+order: 240
 kind: history
 applies_to: "French licence-built cars, 1928 to about 1936, and later derivatives"
 sources:
-  - title: Automobiles L. Rosengart (Wikipedia)
+  - title: "Automobiles L. Rosengart (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Automobiles_L._Rosengart
-    used_for: Jules Salomon, the former Bellanger factory, LR2 on sale 1928, LR4 from 1931 with 747 cc engine, Supercinq of August 1935 and its output, LR4N2 and LR4R1, SIOP takeover in 1936, post-war Ariette with a 747 cc engine
-  - title: Lucien Rosengart (Wikipedia)
+    used_for: "Jules Salomon, the former Bellanger factory, LR2 on sale 1928, LR4 from 1931 with 747 cc engine, Supercinq of August 1935 and its output, LR4N2 and LR4R1, SIOP takeover in 1936, post-war Ariette with a 747 cc engine"
+  - title: "Lucien Rosengart (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Lucien_Rosengart
-    used_for: Birth 11 January 1881, career in munitions and finance, purchase of the Bellanger factory at Neuilly in 1927, death 27 July 1976
-  - title: The French Rosengart (Austin Seven Friends)
+    used_for: "Birth 11 January 1881, career in munitions and finance, purchase of the Bellanger factory at Neuilly in 1927, death 27 July 1976"
+  - title: "The French Rosengart (Austin Seven Friends)"
     url: https://austinsevenfriends.co.uk/Bruce/Rosengart.htm
-    used_for: 1928 licence and Neuilly factory, LR1 features (metric threads, Ducellier magneto, Solex carburettor), model sequence LR2 to LR49, end of royalties with the LR4N2 in 1936
-  - title: Austin 7s made in Germany from 1927 to 1931 (Austin Motor Vehicle Club of Queensland)
+    used_for: "1928 licence and Neuilly factory, LR1 features (metric threads, Ducellier magneto, Solex carburettor), model sequence LR2 to LR49, end of royalties with the LR4N2 in 1936"
+  - title: "Austin 7s made in Germany from 1927 to 1931 (Austin Motor Vehicle Club of Queensland)"
     url: https://austinmotorvehicleclubqld.org/blog/2019/4/6/austin-7s-made-in-germany-from-1927-to-1931
-    used_for: Estimate of over 10,000 Rosengarts and the 1923 licence date claim
-  - title: Austin 7 (Wikipedia)
+    used_for: "Estimate of over 10,000 Rosengarts and the 1923 licence date claim"
+  - title: "Austin 7 (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Austin_7
-    used_for: Rosengart production from 1928; Austin chassis lengthened by 6 in late in 1931
-  - title: Bill Boddy, "Bringing up baby", Motor Sport, January 2000
+    used_for: "Rosengart production from 1928; Austin chassis lengthened by 6 in late in 1931"
+  - title: "Bill Boddy, \"Bringing up baby\", Motor Sport, January 2000"
     url: https://www.motorsportmagazine.com/archive/page/january-2000/56
-    used_for: Austin wheelbase of 6 ft 3 in, later 6 ft 9 in
+    used_for: "Austin wheelbase of 6 ft 3 in, later 6 ft 9 in"
 ---
 
 ## Summary

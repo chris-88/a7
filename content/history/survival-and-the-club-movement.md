@@ -1,45 +1,42 @@
 ---
-title: Survival and the club movement
-description: How the Seven went from cheap old car to cherished classic, and the clubs, registers and archive that look after it.
-order: 250
+title: "Survival and the club movement"
+description: "How the Seven went from cheap old car to cherished classic, and the clubs, registers and archive that look after it."
+order: 270
 kind: history
 sources:
-  - title: The 750 Club is formed, Motor Sport, April 1939
+  - title: "The 750 Club is formed, Motor Sport, April 1939"
     url: https://www.motorsportmagazine.com/archive/article/april-1939/28/the-750-club-is-formed/
-    used_for: Formation of the 750 Club on 29 March 1939 and its aims
-  - title: A7CA history by John Ward (Austin Seven Clubs' Association)
+    used_for: "Formation of the 750 Club on 29 March 1939 and its aims"
+  - title: "A7CA history by John Ward (Austin Seven Clubs' Association)"
     url: https://a7ca.org/?p=1502
-    used_for: The 750 MC Austin Seven Register, Beaulieu rallies, the 1965 Stanford Hall rally, the Meriden meeting of 17 November 1968, founding clubs, first meeting 19 January 1969, the grey magazine, rallies from 1972 to 2012, archive and Stanley Edge drawings
-  - title: About the A7CA (Austin Seven Clubs' Association)
+    used_for: "The 750 MC Austin Seven Register, Beaulieu rallies, the 1965 Stanford Hall rally, the Meriden meeting of 17 November 1968, founding clubs, first meeting 19 January 1969, the grey magazine, rallies from 1972 to 2012, archive and Stanley Edge drawings"
+  - title: "About the A7CA (Austin Seven Clubs' Association)"
     url: https://a7ca.org/?p=13
-    used_for: Past presidents, magazine since 1970, Chassis Register, governance
-  - title: The Austin Seven Clubs' Association home page
+    used_for: "Past presidents, magazine since 1970, Chassis Register, governance, the award-winning 2022 centenary week"
+  - title: "The Austin Seven Clubs' Association home page"
     url: https://a7ca.org/
-    used_for: Umbrella role, one vote per club, the archive and its online collection
-  - title: The Austin 7 Clubs' Association, Motor Sport, June 1970
+    used_for: "Umbrella role, one vote per club, the archive and its online collection"
+  - title: "The Austin 7 Clubs' Association, Motor Sport, June 1970"
     url: https://www.motorsportmagazine.com/archive/article/june-1970/38/austin-7-clubs-association/
-    used_for: Member clubs in 1970, first magazine, rally calendar
-  - title: Pre-War Austin Seven Club
+    used_for: "Member clubs in 1970, first magazine, rally calendar"
+  - title: "Pre-War Austin Seven Club"
     url: https://pwa7c.co.uk
-    used_for: Founded in Derby in 1962; over 1,100 members in 17 countries
-  - title: A short history of the club (Austin 7 Club Inc, Victoria)
+    used_for: "Founded in Derby in 1962; over 1,100 members in 17 countries"
+  - title: "A short history of the club (Austin 7 Club Inc, Victoria)"
     url: https://www.austin7club.org/austin_7_club_history.htm
-    used_for: Formation on 19 January 1950, activities, Six Hour Relay, club history book
-  - title: Stanley Edge (A7CA archive)
+    used_for: "Formation on 19 January 1950, activities, Six Hour Relay, club history book"
+  - title: "Stanley Edge (A7CA archive)"
     url: https://archive.a7ca.org/?p=585
-    used_for: Edge's 1972 letter and gift of his papers
-  - title: Films collection (A7CA archive)
+    used_for: "Edge's 1972 letter and gift of his papers"
+  - title: "Films collection (A7CA archive)"
     url: https://archive.a7ca.org/collections/films/
-    used_for: Film of the 1972 Golden Jubilee rally and the 1982 Diamond Jubilee
-  - title: New Austin Seven exhibition (British Motor Museum)
+    used_for: "Film of the 1972 Golden Jubilee rally and the 1982 Diamond Jubilee"
+  - title: "New Austin Seven exhibition (British Motor Museum)"
     url: https://www.britishmotormuseum.co.uk/explore/austin-seven
-    used_for: Centenary exhibition dates, 22 July 2022 to 8 May 2023
-  - title: Search summary of the 2022 centenary (Practical Classics and A7CA club newsletters, as indexed)
-    url: https://gb.readly.com/magazines/practical-classics/2022-08-03/6329803b42d50288b8d527f6
-    used_for: Centenary week at the Fire Service College, Moreton-in-Marsh, 19 to 24 July 2022, around 1,000 cars; not read in full
-  - title: Ken Cooke, "More Austin Seven history", Motor Sport, February 1977
+    used_for: "Centenary exhibition dates, 22 July 2022 to 8 May 2023"
+  - title: "Ken Cooke, \"More Austin Seven history\", Motor Sport, February 1977"
     url: https://www.motorsportmagazine.com/archive/article/february-1977/65/more-austin-seven-history
-    used_for: The 750 Club's Austin Seven Register in the 1970s
+    used_for: "The 750 Club's Austin Seven Register in the 1970s"
 ---
 
 ## From old banger to classic
@@ -88,14 +85,14 @@ The Association is owned by its member clubs, with one vote per club, and today 
 | 1997 and 2000 | Events at Gaydon |
 | 2005 | Austin rally at Cofton Park, Longbridge |
 | 2012 | 90th anniversary event at Warwick School |
-| 2022 | Centenary week centred on the Fire Service College, Moreton-in-Marsh, 19 to 24 July, with around 1,000 Sevens reported. The British Motor Museum at Gaydon ran the exhibition *Small car. Big history: 100 years of the Austin Seven* from 22 July 2022 to 8 May 2023 |
+| 2022 | Centenary celebration week organised by the A7CA, which it describes as award-winning. Secondary reports place it at the Fire Service College, Moreton-in-Marsh, from 19 to 24 July, with about 1,000 Sevens; those details have not been confirmed from a primary report here. The British Motor Museum at Gaydon ran the exhibition *Small car. Big history: 100 years of the Austin Seven* from 22 July 2022 to 8 May 2023 |
 
 ## Why so many survive
 
 No reliable count of surviving Sevens has been found; the A7CA Chassis Register is the nearest thing to one and should be asked directly. The reasons for good survival are clear enough:
 
 - The car is simple and small, and can be restored in a domestic garage.
-- The clubs have kept parts, knowledge and drawings in circulation, and suppliers have remanufactured most parts; see [finding parts](/restoration/finding-parts/) and [suppliers](/resources/suppliers/).
+- The clubs have kept parts, knowledge and drawings in circulation, and specialist suppliers remanufacture many parts; see [finding parts](/restoration/finding-parts/) and [suppliers](/resources/suppliers/).
 - The clubs have also kept the cars in use rather than on plinths, through trials, rallies, historic racing and touring. See [events and rallies](/ownership/events-and-rallies/).
 
-Against that, many cars were lost to scrap, to wartime salvage and to special building, and survival is uneven: robust later saloons and vans have survived in different proportions from lightly built early sports cars and coachbuilt bodies.
+Against that, many cars were scrapped or broken up for specials, and there is no evidence that survival is even across models; early and coachbuilt cars, built in smaller numbers, are correspondingly rarer.

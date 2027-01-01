@@ -1,30 +1,30 @@
 ---
-title: Timeline, 1920 to 1939
-description: A year-by-year record of the Austin Seven's design changes, new models and main events, with chassis numbers where sources give them.
-order: 60
+title: "Timeline, 1920 to 1939"
+description: "A year-by-year record of the Austin Seven's design changes, new models and main events, with chassis numbers where sources give them."
+order: 50
 kind: data
 sources:
-  - title: History and development of the Austin 7, 1922 to 1939 (The Seven Workshop)
+  - title: "History and development of the Austin 7, 1922 to 1939 (The Seven Workshop)"
     url: https://theaustinsevenworkshop.com
-    used_for: Dated specification changes with chassis numbers from 1922 to 1939
-  - title: Austin 7 (Wikipedia)
+    used_for: "Dated specification changes with chassis numbers from 1922 to 1939"
+  - title: "Austin 7 (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Austin_7
-    used_for: 1920 start of work, 747 cc from March 1923, starter November 1923, coil 1928, coupled brakes 1930, long chassis late 1931, four speeds 1932, synchromesh 1933 and 1934, three-bearing crank 1936
-  - title: Model list (Austin Seven Clubs' Association)
+    used_for: "1920 start of work, 747 cc from March 1923, starter November 1923, coil 1928, coupled brakes 1930, long chassis late 1931, four speeds 1932, synchromesh 1933 and 1934, three-bearing crank 1936"
+  - title: "Model list (Austin Seven Clubs' Association)"
     url: https://a7ca.org/?p=477
-    used_for: Model code sequence and dates (XL prototypes, tourers, saloons, sports, vans, coupés, Big Seven)
-  - title: The First Austin Seven, 1922 (Austin Seven Friends)
+    used_for: "Model code sequence and dates (XL prototypes, tourers, saloons, sports, vans, coupés, Big Seven)"
+  - title: "The First Austin Seven, 1922 (Austin Seven Friends)"
     url: https://austinsevenfriends.co.uk/Bruce/First_Austin.htm
-    used_for: XL1 to XL3 prototypes, AB from January 1923, AC from June 1924, AD from February 1926, first 100 chassis with 696 cc engine
-  - title: D. C. M. Burns, "Austin 7 information" (letter), Motor Sport, February 1977
+    used_for: "XL1 to XL3 prototypes, AB from January 1923, AC from June 1924, AD from February 1926, first 100 chassis with 696 cc engine"
+  - title: "D. C. M. Burns, \"Austin 7 information\" (letter), Motor Sport, February 1977"
     url: https://www.motorsportmagazine.com/archive/article/february-1977/45/austin-7-information
-    used_for: Full Girling rear brakes from July 1938; AAL, AC, APE and ARR ceased February 1939; Big Seven overlap
-  - title: Ken Cooke, "More Austin Seven history" (letter), Motor Sport, February 1977
+    used_for: "Full Girling rear brakes from July 1938; AAL, AC, APE and ARR ceased February 1939; Big Seven overlap"
+  - title: "Ken Cooke, \"More Austin Seven history\" (letter), Motor Sport, February 1977"
     url: https://www.motorsportmagazine.com/archive/article/february-1977/65/more-austin-seven-history
-    used_for: Highest chassis number 290958, a van first registered 13 April 1939
-  - title: Bill Boddy, "Bringing up baby", Motor Sport, January 2000
+    used_for: "Highest chassis number 290958, a van first registered 13 April 1939"
+  - title: "Bill Boddy, \"Bringing up baby\", Motor Sport, January 2000"
     url: https://www.motorsportmagazine.com/archive/page/january-2000/56
-    used_for: Claridge's press launch in July 1922; Olympia price of £225 falling to £165
+    used_for: "Claridge's press launch in July 1922; Olympia price of £225 falling to £165"
 ---
 
 ## How to use this page

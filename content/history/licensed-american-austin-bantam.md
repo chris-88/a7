@@ -1,28 +1,28 @@
 ---
-title: American Austin and Bantam
-description: The licence-built Seven in Butler, Pennsylvania, from the American Austin boom and collapse of 1929 to 1934 to the Bantam cars and the first jeep.
-order: 200
+title: "American Austin and Bantam"
+description: "The licence-built Seven in Butler, Pennsylvania, from the American Austin boom and collapse of 1929 to 1934 to the Bantam cars and the first jeep."
+order: 250
 kind: history
 applies_to: "American licence-built cars, 1930 to 1941"
 sources:
-  - title: American Austin Car Company (Wikipedia)
+  - title: "American Austin Car Company (Wikipedia)"
     url: https://en.wikipedia.org/wiki/American_Austin_Car_Company
-    used_for: Incorporation 23 February 1929, Butler factory, Sakhnoffsky and Hayes, $445 price, annual sales 1930 to 1933, suspension in 1932, bankruptcy and last car 1 December 1934, asset sale of 21 August 1935 and its price
-  - title: Cars that time forgot, American Austin (Hagerty UK)
+    used_for: "Incorporation 23 February 1929, Butler factory, Sakhnoffsky and Hayes, $445 price, annual sales 1930 to 1933, suspension in 1932, bankruptcy and last car 1 December 1934, asset sale of 21 August 1935 and its price"
+  - title: "Cars that time forgot, American Austin (Hagerty UK)"
     url: https://www.hagerty.co.uk/articles/automotive-history/cars-that-time-forgot-american-austin/
-    used_for: Four Sevens shown in New York in January 1929, Elias Ritt as licensee, Arthur Brandt, production start in June 1930, 184,117 claimed sales against 8,558 real, Roy Evans selling finished cars at $295, about 20,000 built
-  - title: American Bantam (Wikipedia)
+    used_for: "Four Sevens shown in New York in January 1929, Elias Ritt as licensee, Arthur Brandt, production start in June 1930, 184,117 claimed sales against 8,558 real, Roy Evans selling finished cars at $295, about 20,000 built"
+  - title: "American Bantam (Wikipedia)"
     url: https://en.wikipedia.org/wiki/American_Bantam
-    used_for: Incorporation 2 June 1936, Sakhnoffsky restyle of 1937, redesigned 20 hp engine, about 6,000 Bantams, the Bantam Reconnaissance Car of 1940, 2,675 jeeps, end of car production in 1943
-  - title: 1930 American Austin Roadster (The Henry Ford)
+    used_for: "Incorporation 2 June 1936, Sakhnoffsky restyle of 1937, redesigned 20 hp engine, about 6,000 Bantams, the Bantam Reconnaissance Car of 1940, 2,675 jeeps, end of car production in 1943"
+  - title: "1930 American Austin Roadster (The Henry Ford)"
     url: https://www.thehenryford.org/collections-and-research/digital-collections/artifact/221323
-    used_for: Mechanically identical to the British Austin, $445 price compared with the Ford roadster
-  - title: Austin Motor Company (Wikipedia)
+    used_for: "Mechanically identical to the British Austin, $445 price compared with the Ford roadster"
+  - title: "Austin Motor Company (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Austin_Motor_Company
-    used_for: American Austin as a largely independent subsidiary; BRC design passed to Willys and Ford
-  - title: A7CA history page (Austin Seven Clubs' Association)
+    used_for: "American Austin as a largely independent subsidiary; BRC design passed to Willys and Ford"
+  - title: "A7CA history page (Austin Seven Clubs' Association)"
     url: https://a7ca.org/?p=40
-    used_for: Club view of the line from the Seven to the Bantam jeep
+    used_for: "Club view of the line from the Seven to the Bantam jeep"
 ---
 
 ## Summary

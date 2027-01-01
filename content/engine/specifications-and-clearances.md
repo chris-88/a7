@@ -80,6 +80,9 @@ sources:
   - title: The Austin Seven from the Special-Builder's Angle, Motor Sport, May 1950 (Holland Birkett)
     url: https://www.motorsportmagazine.com/archive/article/may-1950/9/the-austin-seven-from-the-special-builders-angle/
     used_for: Crank journal sizes by year, compression ratios, cam lift, block stud sizes
+  - title: More on dynamo housings and the little tin cover, Bristol Austin 7 Club
+    url: https://ba7c.org/technical/more-on-dynamo-housings-and-the-little-tin-cover/
+    used_for: Dynamo gear backlash measurements
   - title: Compression Ratios, Bristol Austin 7 Club
     url: https://ba7c.org/technical/compression-ratios/
     used_for: Chamber volume, gasket thicknesses, head thickness, measured ratios
@@ -146,7 +149,8 @@ Metric conversions are rounded.
 | Top ring gap | 6 to 7 thou (0.15 to 0.18 mm) | Forum citing Woodrow | Thread 4163 |
 | Rear main inner race on crank | About 0.0005 in interference | Club | Bowring, How To 3 |
 | Flywheel to rear bearing gap before final tightening | 0.025 to 0.030 in (0.64 to 0.76 mm) | Club | Bowring, How To 3 |
-| Timing gear backlash | About 2 thou minimum (Bristol club); 3 to 4 thou (forum) | Club / forum | See [timing gears](/engine/timing-gears/) |
+| Dynamo gear backlash | About 2 thou minimum suggested; 2 to 8 thou measured on five dynamos | Club | Bristol A7 Club; see [timing gears](/engine/timing-gears/) |
+| Crank to cam gear backlash | Not verified | | |
 | Piston height at TDC | About 0.020 in (0.5 mm) below the block top | Forum | Thread 7818 |
 | Front main preload, angular contact pair | 0.002 to 0.008 in (Jack French, quoted on the forum); many owners use little or none | Forum citing French | Thread 2875; see [main bearings](/engine/main-bearings/) |
 | Rear main roller bearing clearance | 0.0013 in "quite acceptable" (Jack French, quoted) | Forum citing French | Thread 2875 |

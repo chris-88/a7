@@ -1,30 +1,30 @@
 ---
-title: Arthur Waite
-description: Herbert Austin's Australian son-in-law, who gave the Seven its first racing wins in 1923, ran the works racing programme and won the first Australian Grand Prix.
-order: 140
+title: "Arthur Waite"
+description: "Herbert Austin's Australian son-in-law, who gave the Seven its first racing wins in 1923, ran the works racing programme and won the first Australian Grand Prix."
+order: 200
 kind: history
 sources:
-  - title: Arthur Waite (racing driver) (Wikipedia)
+  - title: "Arthur Waite (racing driver) (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Arthur_Waite_(racing_driver)
-    used_for: Full name, birth 9 April 1894 in Adelaide, parents, Gallipoli, meeting Irene Austin in hospital, Military Cross, Austin Distributors in Melbourne, death 26 January 1991
-  - title: 1928 Australian Grand Prix (Wikipedia)
+    used_for: "Full name, birth 9 April 1894 in Adelaide, parents, Gallipoli, meeting Irene Austin in hospital, Military Cross, Austin Distributors in Melbourne, death 26 January 1991"
+  - title: "1928 Australian Grand Prix (Wikipedia)"
     url: https://en.wikipedia.org/wiki/1928_Australian_Grand_Prix
-    used_for: Date, venue, distance, organiser, time, average speed, second and third places, the race's original name
-  - title: Tony Caldersmith, "Austin's Grand Prix win" (letter), Motor Sport, July 2003
+    used_for: "Date, venue, distance, organiser, time, average speed, second and third places, the race's original name"
+  - title: "Tony Caldersmith, \"Austin's Grand Prix win\" (letter), Motor Sport, July 2003"
     url: https://www.motorsportmagazine.com/archive/article/july-2003/14/austins-grand-prix-win
-    used_for: Waite's return to Australia in 1927, the supercharged Sports model sent in place of his own car, the surviving engine and gearbox, the trophy
-  - title: The Development of the Racing Austin Seven, part 1, Motor Sport, March 1947
+    used_for: "Waite's return to Australia in 1927, the supercharged Sports model sent in place of his own car, the surviving engine and gearbox, the trophy"
+  - title: "The Development of the Racing Austin Seven, part 1, Motor Sport, March 1947"
     url: https://www.motorsportmagazine.com/archive/article/march-1947/5/the-development-of-the-racing-austin-seven/
-    used_for: 1923 Brooklands and Monza results and speeds, Boulogne team, later record cars, 1930 Double Twelve
-  - title: The Development of the Racing Austin Seven, part 2, Motor Sport, April 1947
+    used_for: "1923 Brooklands and Monza results and speeds, Boulogne team, later record cars, 1930 Double Twelve"
+  - title: "The Development of the Racing Austin Seven, part 2, Motor Sport, April 1947"
     url: https://www.motorsportmagazine.com/archive/article/april-1947/9/the-development-of-the-racing-austin-seven-2/
-    used_for: Waite in charge of the 1931 record single-seater
-  - title: Herbert Austin, 1st Baron Austin (Wikipedia)
+    used_for: "Waite in charge of the 1931 record single-seater"
+  - title: "Herbert Austin, 1st Baron Austin (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Herbert_Austin,_1st_Baron_Austin
-    used_for: Irene Austin as Mrs Waite
-  - title: Bill Boddy, "Bringing up baby", Motor Sport, January 2000
+    used_for: "Irene Austin as Mrs Waite"
+  - title: "Bill Boddy, \"Bringing up baby\", Motor Sport, January 2000"
     url: https://www.motorsportmagazine.com/archive/article/january-2000/56/bringing-up-baby/
-    used_for: Waite's 1923 Easter win as the start of the Seven's sporting reputation
+    used_for: "Waite's 1923 Easter win as the start of the Seven's sporting reputation"
 ---
 
 ## Summary
