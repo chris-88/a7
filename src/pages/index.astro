@@ -1,6 +1,12 @@
 ---
 import Base from '../layouts/Base.astro';
+import LeadFigure from '../components/LeadFigure.astro';
+import sectionData from '../data/sections.json';
 import { SITE_NAME, articles, wiki } from '../lib/wiki';
+
+const home = (
+  sectionData as { home?: { image?: string; imageAlt?: string; imageCaption?: string } }
+).home;
 
 const { groups, pages } = await wiki();
 const total = pages.length;
@@ -45,6 +51,11 @@ const count = (n: number) => (n === 1 ? 'One page' : `${n} pages`);
   </section>
 
   <div class="house-shell">
+    {home?.image && (
+      <div class="home-figure">
+        <LeadFigure id={home.image} alt={home.imageAlt ?? ''} caption={home.imageCaption} eager />
+      </div>
+    )}
     <div class="groups">
       {groups.map((g) => (
         <section class="group" aria-labelledby={`group-${g.id}`}>

@@ -4,6 +4,8 @@ import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Sources from '../components/Sources.astro';
 import PageFoot from '../components/PageFoot.astro';
+import LeadFigure from '../components/LeadFigure.astro';
+import sectionData from '../data/sections.json';
 import { articles, metaLine, wiki, type Section, type WikiPage } from '../lib/wiki';
 
 export const getStaticPaths = (async () => {
@@ -32,6 +34,14 @@ const toc = (rendered?.headings ?? []).filter((h) => h.depth === 2);
 const showToc = toc.length >= 3;
 
 const list = articles(section);
+const lead = isSectionIndex
+  ? (
+      sectionData.sections as Record<
+        string,
+        { image?: string; imageAlt?: string; imageCaption?: string } | undefined
+      >
+    )[section.id]
+  : undefined;
 const title = page?.title ?? section.title;
 const description = page?.description ?? section.summary;
 const meta = page && !page.isIndex ? metaLine(page) : undefined;
@@ -81,6 +91,10 @@ const next = at >= 0 ? sequence[at + 1] : list[0];
             ))}
           </ol>
         </details>
+      )}
+
+      {lead?.image && (
+        <LeadFigure id={lead.image} alt={lead.imageAlt ?? ''} caption={lead.imageCaption} eager />
       )}
 
       {Content && (

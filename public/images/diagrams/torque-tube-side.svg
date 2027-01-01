@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 56 540 364" width="540" height="364">
+  <defs>
+    <marker id="tt-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" class="dg-solid-hue"/>
+    </marker>
+  </defs>
+
+  <!-- Frame side member and cross-member bracket -->
+  <line x1="120" y1="100" x2="500" y2="100" class="dg-rail" stroke-width="7" opacity="0.5"/>
+  <line x1="250" y1="104" x2="250" y2="156" class="dg-line" stroke-width="4"/>
+
+  <!-- Gearbox -->
+  <rect x="24" y="130" width="96" height="70" rx="6" class="dg-fill-2 dg-edge"/>
+  <!-- Front universal joint and propshaft -->
+  <line x1="120" y1="165" x2="136" y2="166" class="dg-line" stroke-width="4"/>
+  <circle cx="142" cy="166" r="7" class="dg-paper dg-edge"/>
+  <line x1="149" y1="167" x2="236" y2="174" class="dg-line" stroke-width="4"/>
+
+  <!-- Torque tube ball (pivot) with the rear joint inside -->
+  <circle cx="250" cy="175" r="18" class="dg-fill-2 dg-edge"/>
+  <circle cx="250" cy="175" r="6" class="dg-paper dg-edge"/>
+  <!-- Torque tube to the axle -->
+  <path d="M266 170 L456 196 L452 216 L264 184 Z" class="dg-fill dg-edge"/>
+  <line x1="262" y1="177" x2="454" y2="205" class="dg-thin" stroke-dasharray="4 3"/>
+  <!-- Rear axle casing -->
+  <circle cx="474" cy="206" r="30" class="dg-fill-2 dg-edge"/>
+  <circle cx="474" cy="206" r="5" class="dg-solid"/>
+
+  <!-- Quarter-elliptic spring from the frame to the axle -->
+  <path d="M340 104 Q410 112 466 176" class="dg-line" stroke-width="3"/>
+  <path d="M340 110 Q400 118 440 150" class="dg-line" stroke-width="2"/>
+  <path d="M340 116 Q390 124 416 136" class="dg-line" stroke-width="2"/>
+  <circle cx="468" cy="180" r="5" class="dg-paper dg-edge"/>
+
+  <!-- The arc the axle follows about the ball -->
+  <path d="M468 117 A226 226 0 0 1 455 270" class="dg-hue" stroke-dasharray="6 5" marker-start="url(#tt-arrow)" marker-end="url(#tt-arrow)"/>
+
+  <!-- Labels -->
+  <text x="72" y="222" text-anchor="middle" class="dg-small">Gearbox</text>
+  <text x="150" y="124" text-anchor="middle" class="dg-note">Front joint</text>
+  <text x="190" y="202" text-anchor="middle" class="dg-small">Propshaft</text>
+  <text x="250" y="228" text-anchor="middle" class="dg-small">Ball and socket</text>
+  <text x="250" y="246" text-anchor="middle" class="dg-note">with the rear joint inside:</text>
+  <text x="250" y="263" text-anchor="middle" class="dg-note">the pivot</text>
+  <text x="258" y="132" class="dg-note">Cross-member</text>
+  <text x="300" y="286" class="dg-small">Torque tube</text>
+  <text x="300" y="304" class="dg-note">carrying the pinion shaft</text>
+  <line x1="330" y1="272" x2="350" y2="196" class="dg-thin"/>
+  <text x="500" y="300" text-anchor="middle" class="dg-small">Rear axle</text>
+  <text x="300" y="84" class="dg-small">Frame</text>
+  <text x="360" y="84" class="dg-small">Quarter-elliptic spring</text>
+
+  <text x="20" y="348" class="dg-note">Side view. Under power and braking the axle tries to rotate; the torque</text>
+  <text x="20" y="367" class="dg-note">tube takes that reaction to the cross-member. As the springs flex, the</text>
+  <text x="20" y="386" class="dg-note">axle swings in an arc (green) about the ball, so the rear joint sits at</text>
+  <text x="20" y="405" class="dg-note">the pivot. Schematic, not to scale.</text>
+</svg>

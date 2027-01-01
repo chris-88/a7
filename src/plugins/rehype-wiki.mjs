@@ -1,7 +1,9 @@
 // Rehype plugin for wiki pages:
 // - wraps every table in a focusable region that scrolls sideways on a phone;
 // - marks numeric table cells so they set in the mono with tabular figures;
-// - marks internal links to pages that do not exist yet (they still render, quietly styled).
+// - marks internal links to pages that do not exist yet (they still render, quietly styled);
+// - turns a lone /images/ Markdown image into a figure with caption and credit (see figures.mjs).
+import { figureFor, loneImage } from './figures.mjs';
 import { existingRoutes, normaliseHref } from './routes.mjs';
 
 /** @typedef {{ type: string, tagName?: string, value?: string, properties?: Record<string, unknown>, children?: Node[] }} Node */
@@ -34,6 +36,13 @@ function walk(node) {
   for (let i = 0; i < children.length; i++) {
     const child = /** @type {Node} */ (children[i]);
     if (child.type !== 'element') continue;
+    const img = loneImage(child);
+    const figure = img ? figureFor(img) : null;
+    if (figure) {
+      children[i] = figure;
+      walk(figure);
+      continue;
+    }
     if (child.tagName === 'table') {
       walk(child);
       children[i] = {

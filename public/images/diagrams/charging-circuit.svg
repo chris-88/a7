@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 520" width="540" height="520">
+  <defs>
+    <g id="cc-earth">
+      <line x1="-12" y1="0" x2="12" y2="0" class="dg-line"/>
+      <line x1="-8" y1="5" x2="8" y2="5" class="dg-line"/>
+      <line x1="-4" y1="10" x2="4" y2="10" class="dg-line"/>
+    </g>
+  </defs>
+
+  <!-- Dynamo: armature and commutator with three brushes -->
+  <circle cx="110" cy="250" r="44" class="dg-fill dg-edge"/>
+  <circle cx="110" cy="250" r="20" class="dg-fill-2 dg-edge"/>
+  <rect x="131" y="243" width="14" height="14" class="dg-solid"/>
+  <rect x="103" y="271" width="14" height="14" class="dg-solid"/>
+  <rect x="118" y="221" width="12" height="12" class="dg-solid-hue" transform="rotate(45 124 227)"/>
+
+  <!-- Earth brush -->
+  <line x1="110" y1="285" x2="110" y2="330" class="dg-wire"/>
+  <use href="#cc-earth" x="110" y="330"/>
+
+  <!-- Main brush D to the cut-out -->
+  <polyline points="145,250 236,250" class="dg-wire"/>
+  <rect x="236" y="226" width="70" height="48" rx="4" class="dg-paper dg-edge"/>
+  <line x1="252" y1="250" x2="266" y2="250" class="dg-wire"/>
+  <line x1="266" y1="250" x2="282" y2="240" class="dg-wire"/>
+  <line x1="284" y1="250" x2="292" y2="250" class="dg-wire"/>
+
+  <!-- Junction feeding the loads, ammeter, battery -->
+  <polyline points="306,250 400,250" class="dg-wire"/>
+  <circle cx="350" cy="250" r="4" class="dg-solid"/>
+  <circle cx="418" cy="250" r="18" class="dg-paper dg-edge"/>
+  <text x="418" y="256" text-anchor="middle" class="dg-label">A</text>
+  <polyline points="436,250 490,250 490,270" class="dg-wire"/>
+  <line x1="470" y1="270" x2="510" y2="270" class="dg-line" stroke-width="3"/>
+  <line x1="478" y1="280" x2="502" y2="280" class="dg-line" stroke-width="5"/>
+  <line x1="470" y1="290" x2="510" y2="290" class="dg-line" stroke-width="3"/>
+  <line x1="478" y1="300" x2="502" y2="300" class="dg-line" stroke-width="5"/>
+  <line x1="470" y1="310" x2="510" y2="310" class="dg-line" stroke-width="3"/>
+  <line x1="478" y1="320" x2="502" y2="320" class="dg-line" stroke-width="5"/>
+  <line x1="490" y1="320" x2="490" y2="360" class="dg-wire"/>
+  <use href="#cc-earth" x="490" y="360"/>
+
+  <!-- Loads -->
+  <line x1="350" y1="250" x2="350" y2="330" class="dg-wire"/>
+  <rect x="300" y="330" width="100" height="44" rx="4" class="dg-fill dg-edge"/>
+  <line x1="350" y1="374" x2="350" y2="400" class="dg-wire"/>
+  <use href="#cc-earth" x="350" y="400"/>
+
+  <!-- Field circuit: third brush, field fuse, field winding, half-charge resistance with its switch -->
+  <polyline points="124,217 124,70 200,70" class="dg-hue"/>
+  <rect x="200" y="58" width="52" height="24" rx="4" class="dg-paper dg-edge"/>
+  <line x1="208" y1="70" x2="244" y2="70" class="dg-thin"/>
+  <polyline points="252,70 280,70" class="dg-hue"/>
+  <path d="M280 70 q8 -16 16 0 q8 -16 16 0 q8 -16 16 0 q8 -16 16 0" class="dg-hue"/>
+  <polyline points="344,70 372,70" class="dg-hue"/>
+  <path d="M372 70 l6 -10 l12 20 l12 -20 l12 20 l12 -20 l6 10" class="dg-hue"/>
+  <polyline points="432,70 470,70 470,120" class="dg-hue"/>
+  <use href="#cc-earth" x="470" y="120"/>
+  <!-- Switch across the resistance -->
+  <polyline points="364,70 364,120 384,120" class="dg-hue"/>
+  <line x1="384" y1="120" x2="418" y2="106" class="dg-hue"/>
+  <circle cx="384" cy="120" r="3" class="dg-solid-hue"/>
+  <circle cx="420" cy="120" r="3" class="dg-solid-hue"/>
+  <polyline points="420,120 440,120 440,70" class="dg-hue"/>
+
+  <!-- Labels -->
+  <text x="40" y="190" class="dg-small">Third brush (F)</text>
+  <text x="98" y="318" text-anchor="end" class="dg-note">Earth brush</text>
+  <text x="110" y="370" text-anchor="middle" class="dg-small">Dynamo</text>
+  <text x="152" y="274" class="dg-note">Main brush (D)</text>
+  <text x="271" y="218" text-anchor="middle" class="dg-small">Cut-out</text>
+  <text x="418" y="228" text-anchor="middle" class="dg-small">Ammeter</text>
+  <text x="450" y="400" class="dg-small">6 volt</text>
+  <text x="450" y="418" class="dg-small">battery</text>
+  <text x="350" y="350" text-anchor="middle" class="dg-small">Lamps, coil</text>
+  <text x="350" y="366" text-anchor="middle" class="dg-note">and other loads</text>
+  <text x="226" y="46" text-anchor="middle" class="dg-small">Field fuse</text>
+  <text x="312" y="46" text-anchor="middle" class="dg-small">Field winding</text>
+  <text x="402" y="28" text-anchor="middle" class="dg-small">Half-charge</text>
+  <text x="402" y="46" text-anchor="middle" class="dg-small">resistance</text>
+  <text x="300" y="142" class="dg-note">Charge switch: full</text>
+  <text x="300" y="158" class="dg-note">charge shorts the resistance</text>
+
+  <text x="20" y="460" class="dg-note">Field circuit in green. Single wire, earth return through the frame. Loads are</text>
+  <text x="20" y="479" class="dg-note">fed on the dynamo side of the ammeter, so it shows the net charge. Layout</text>
+  <text x="20" y="498" class="dg-note">of the fuse and resistance varied by year. Schematic, not to scale.</text>
+</svg>

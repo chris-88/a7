@@ -856,6 +856,194 @@ main {
   border-radius: 2px;
 }
 
+/* Figures: photographs and drawn diagrams, a quiet caption and credit, no frame. */
+.house .prose > .figure,
+.figure {
+  margin: var(--house-space-8) 0;
+}
+.house .prose > .figure + * {
+  margin-top: var(--house-space-8);
+}
+.figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--house-surface-2);
+}
+.figure figcaption {
+  margin-top: var(--house-space-2);
+  font-size: var(--house-text-sm);
+  line-height: 1.5;
+  color: var(--house-ink-2);
+  max-width: var(--house-measure);
+}
+.figure__credit {
+  color: var(--house-ink-3);
+}
+.house .figure__credit a {
+  color: var(--house-ink-3);
+}
+.house .figure__credit a:hover {
+  color: var(--house-hue);
+}
+.figure__diagram svg {
+  display: block;
+  width: 100%;
+  max-width: 540px;
+  height: auto;
+}
+
+/* Diagram drawing classes. The SVGs in public/images/diagrams use these, never colours of their own. */
+.dg-paper {
+  fill: var(--house-paper);
+}
+.dg-fill {
+  fill: var(--house-surface-2);
+}
+.dg-fill-2 {
+  fill: var(--house-surface-3);
+}
+.dg-tint {
+  fill: var(--house-hue-tint);
+}
+.dg-line,
+.dg-thin,
+.dg-hue,
+.dg-dash,
+.dg-flow {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.dg-line {
+  stroke: var(--house-ink);
+  stroke-width: 2;
+}
+.dg-thin {
+  stroke: var(--house-ink-3);
+  stroke-width: 1;
+}
+.dg-dash {
+  stroke: var(--house-ink-3);
+  stroke-width: 1.25;
+  stroke-dasharray: 5 4;
+}
+.dg-hue {
+  stroke: var(--house-hue);
+  stroke-width: 2.5;
+}
+.dg-flow {
+  stroke: var(--house-hue);
+  stroke-width: 3;
+}
+.dg-rail {
+  fill: none;
+  stroke: var(--house-ink);
+  stroke-width: 8;
+  stroke-linecap: square;
+  stroke-linejoin: round;
+}
+.dg-wire {
+  fill: none;
+  stroke: var(--house-ink);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+.dg-solid {
+  fill: var(--house-ink);
+}
+.dg-solid-hue {
+  fill: var(--house-hue);
+}
+.dg-edge {
+  stroke: var(--house-ink);
+  stroke-width: 2;
+}
+.dg-label,
+.dg-small,
+.dg-title,
+.dg-note {
+  font-family: var(--house-font-text);
+  fill: var(--house-ink);
+}
+.dg-label {
+  font-size: 17px;
+}
+.dg-small {
+  font-size: 15px;
+  fill: var(--house-ink-2);
+}
+.dg-note {
+  font-size: 14px;
+  fill: var(--house-ink-3);
+}
+.dg-title {
+  font-family: var(--house-font-display);
+  font-size: 18px;
+  font-weight: var(--house-weight-heading);
+}
+.dg-hue-text {
+  fill: var(--house-hue-deep);
+}
+
+/* A section's lead photograph, on its index page and the home page. */
+.lead-figure {
+  margin-top: var(--house-space-8);
+  max-width: var(--house-measure);
+}
+.lead-figure img {
+  border-radius: var(--house-radius-media);
+}
+
+.home-figure .lead-figure {
+  margin-top: var(--house-space-12);
+}
+
+/* Credits ------------------------------------------------------------------------------------- */
+.credits {
+  margin-top: var(--house-space-12);
+  max-width: var(--house-measure);
+}
+.credits h2 {
+  font-size: var(--house-text-xl);
+  letter-spacing: var(--house-tracking-heading);
+}
+.credit-list {
+  list-style: none;
+  margin: var(--house-space-4) 0 0;
+  padding: 0;
+}
+.credit-list li {
+  display: grid;
+  grid-template-columns: 6rem minmax(0, 1fr);
+  gap: var(--house-space-4);
+  padding-block: var(--house-space-4);
+  border-top: var(--house-border);
+  font-size: var(--house-text-sm);
+  color: var(--house-ink-2);
+}
+.credit-list--text li {
+  grid-template-columns: minmax(0, 1fr);
+}
+.credit-list img {
+  width: 6rem;
+  height: auto;
+  border-radius: var(--house-radius-media);
+}
+.credit-list p + p {
+  margin-top: var(--house-space-1);
+}
+.credit-list__title {
+  color: var(--house-ink);
+  font-size: var(--house-text-base);
+}
+.credit-list .meta {
+  color: var(--house-ink-3);
+}
+.house .credit-list a {
+  overflow-wrap: anywhere;
+}
+
 /* Print: take a procedure to the garage. ------------------------------------------------------- */
 @media print {
   @page {
@@ -923,6 +1111,17 @@ main {
   }
   .sources {
     margin-top: 18pt;
+  }
+  .figure {
+    break-inside: avoid;
+  }
+  .figure img {
+    max-height: 90mm;
+    width: auto;
+    max-width: 100%;
+  }
+  .lead-figure {
+    display: none;
   }
   .print-source {
     font-size: 9pt;

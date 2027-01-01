@@ -9,7 +9,7 @@ export function contentDir() {
 }
 
 /** Site pages that do not come from content/. */
-export const STATIC_ROUTES = ['/', '/about/', '/contents/', '/search/'];
+export const STATIC_ROUTES = ['/', '/about/', '/contents/', '/search/', '/credits/'];
 
 /** @returns {string[]} every .md file under dir, as absolute paths */
 export function markdownFiles(dir = contentDir()) {

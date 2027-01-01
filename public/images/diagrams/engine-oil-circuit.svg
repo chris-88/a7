@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 560" width="540" height="560">
+  <defs>
+    <marker id="oc-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" class="dg-solid-hue"/>
+    </marker>
+  </defs>
+
+  <!-- Crankcase and sump -->
+  <rect x="60" y="150" width="460" height="230" class="dg-thin"/>
+  <path d="M60 380 L80 470 L500 470 L520 380" class="dg-line"/>
+  <path d="M72 420 L508 420 L500 470 L80 470 Z" class="dg-tint"/>
+  <line x1="150" y1="436" x2="470" y2="436" class="dg-dash"/>
+
+  <!-- Crankshaft: two main bearings, shaft, webs, four big ends -->
+  <rect x="66" y="302" width="26" height="40" class="dg-fill-2 dg-edge"/>
+  <rect x="488" y="302" width="26" height="40" class="dg-fill-2 dg-edge"/>
+  <line x1="92" y1="322" x2="488" y2="322" class="dg-line" stroke-width="5"/>
+  <g class="dg-line" stroke-width="3">
+    <line x1="160" y1="322" x2="160" y2="272"/>
+    <line x1="272" y1="322" x2="272" y2="272"/>
+    <line x1="328" y1="322" x2="328" y2="272"/>
+    <line x1="440" y1="322" x2="440" y2="272"/>
+    <line x1="220" y1="322" x2="220" y2="236"/>
+    <line x1="380" y1="322" x2="380" y2="236"/>
+  </g>
+  <rect x="142" y="254" width="36" height="22" rx="5" class="dg-fill dg-edge"/>
+  <rect x="254" y="254" width="36" height="22" rx="5" class="dg-fill dg-edge"/>
+  <rect x="310" y="254" width="36" height="22" rx="5" class="dg-fill dg-edge"/>
+  <rect x="422" y="254" width="36" height="22" rx="5" class="dg-fill dg-edge"/>
+  <!-- Pockets (catchers) -->
+  <path d="M204 222 Q220 246 236 222" class="dg-line"/>
+  <path d="M364 222 Q380 246 396 222" class="dg-line"/>
+  <!-- Drillings from each pocket to two big ends -->
+  <path d="M214 236 L170 254" class="dg-hue" stroke-dasharray="3 3"/>
+  <path d="M226 236 L266 254" class="dg-hue" stroke-dasharray="3 3"/>
+  <path d="M374 236 L334 254" class="dg-hue" stroke-dasharray="3 3"/>
+  <path d="M386 236 L430 254" class="dg-hue" stroke-dasharray="3 3"/>
+
+  <!-- Pump, pick-up, delivery, gallery, jets -->
+  <rect x="100" y="386" width="52" height="30" rx="5" class="dg-fill-2 dg-edge"/>
+  <line x1="126" y1="436" x2="126" y2="420" class="dg-flow" marker-end="url(#oc-arrow)"/>
+  <polyline points="112,386 112,120 470,120" class="dg-flow" marker-end="url(#oc-arrow)"/>
+  <line x1="220" y1="120" x2="220" y2="176" class="dg-flow"/>
+  <line x1="380" y1="120" x2="380" y2="176" class="dg-flow"/>
+  <path d="M212 176 L228 176 L220 190 Z" class="dg-solid-hue"/>
+  <path d="M372 176 L388 176 L380 190 Z" class="dg-solid-hue"/>
+  <line x1="220" y1="194" x2="220" y2="214" class="dg-flow" stroke-dasharray="3 4" marker-end="url(#oc-arrow)"/>
+  <line x1="380" y1="194" x2="380" y2="214" class="dg-flow" stroke-dasharray="3 4" marker-end="url(#oc-arrow)"/>
+
+  <!-- Relief valve on a branch, spilling back to the sump -->
+  <polyline points="112,200 86,200" class="dg-flow"/>
+  <rect x="26" y="186" width="60" height="28" rx="5" class="dg-paper dg-edge"/>
+  <text x="56" y="205" text-anchor="middle" class="dg-note">Relief</text>
+  <polyline points="56,214 56,410 76,410" class="dg-hue" stroke-dasharray="3 4" marker-end="url(#oc-arrow)"/>
+
+  <!-- Gauge pipe -->
+  <polyline points="112,120 112,78 30,78" class="dg-flow" marker-end="url(#oc-arrow)"/>
+
+  <!-- Labels -->
+  <text x="26" y="64" class="dg-small">To the oil button or gauge</text>
+  <text x="300" y="110" class="dg-label">Gallery</text>
+  <text x="232" y="172" class="dg-small">Jet</text>
+  <text x="392" y="172" class="dg-small">Jet</text>
+  <text x="404" y="214" class="dg-note">Pocket on</text>
+  <text x="404" y="230" class="dg-note">the crank web</text>
+  <text x="466" y="270" class="dg-small">Big end</text>
+  <text x="300" y="358" text-anchor="middle" class="dg-small">Crankshaft</text>
+  <text x="502" y="362" text-anchor="end" class="dg-note">Main bearing</text>
+  <text x="162" y="406" class="dg-small">Oil pump</text>
+  <text x="300" y="412" class="dg-note">Sump</text>
+  <text x="300" y="456" class="dg-note">Gauze tray</text>
+
+  <text x="20" y="504" class="dg-note">Pressure oil in green. Mains, pistons, cams and followers are</text>
+  <text x="20" y="523" class="dg-note">lubricated by splash and oil mist. Two-bearing engine shown.</text>
+  <text x="20" y="542" class="dg-note">Schematic, not to scale.</text>
+</svg>

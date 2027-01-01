@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 540" width="540" height="540">
+  <defs>
+    <marker id="ts-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" class="dg-solid-hue"/>
+    </marker>
+    <marker id="ts-air" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" class="dg-solid"/>
+    </marker>
+  </defs>
+
+  <!-- Engine: head on block, water jackets -->
+  <rect x="40" y="150" width="200" height="50" rx="6" class="dg-fill-2 dg-edge"/>
+  <rect x="40" y="200" width="200" height="170" rx="4" class="dg-fill dg-edge"/>
+  <rect x="62" y="222" width="156" height="120" rx="4" class="dg-tint"/>
+  <g class="dg-thin">
+    <rect x="76" y="232" width="24" height="100" rx="3" class="dg-paper dg-edge"/>
+    <rect x="112" y="232" width="24" height="100" rx="3" class="dg-paper dg-edge"/>
+    <rect x="148" y="232" width="24" height="100" rx="3" class="dg-paper dg-edge"/>
+    <rect x="184" y="232" width="24" height="100" rx="3" class="dg-paper dg-edge"/>
+  </g>
+  <!-- Head outlet -->
+  <rect x="200" y="124" width="48" height="26" rx="4" class="dg-fill-2 dg-edge"/>
+  <!-- Side water branch on the block -->
+  <rect x="236" y="320" width="34" height="30" rx="4" class="dg-fill-2 dg-edge"/>
+
+  <!-- Radiator: header tank, core, bottom tank -->
+  <rect x="380" y="90" width="90" height="50" rx="6" class="dg-fill-2 dg-edge"/>
+  <rect x="380" y="140" width="90" height="200" class="dg-fill dg-edge"/>
+  <g class="dg-thin">
+    <line x1="398" y1="140" x2="398" y2="340"/>
+    <line x1="416" y1="140" x2="416" y2="340"/>
+    <line x1="434" y1="140" x2="434" y2="340"/>
+    <line x1="452" y1="140" x2="452" y2="340"/>
+  </g>
+  <rect x="380" y="340" width="90" height="40" rx="6" class="dg-fill-2 dg-edge"/>
+  <line x1="384" y1="132" x2="466" y2="132" class="dg-dash"/>
+
+  <!-- Hoses -->
+  <path d="M248 137 L320 137 Q340 137 340 117 L340 110 Q340 100 352 100 L380 100" class="dg-line" stroke-width="12" stroke-linecap="butt" opacity="0.18"/>
+  <path d="M470 360 L500 360 Q512 360 512 372 L512 420 Q512 432 500 432 L300 432 Q284 432 284 416 L284 335 L270 335" class="dg-line" stroke-width="12" stroke-linecap="butt" opacity="0.18"/>
+
+  <!-- Flow -->
+  <path d="M130 360 L130 250" class="dg-flow" marker-end="url(#ts-arrow)"/>
+  <path d="M224 190 L224 160" class="dg-flow" marker-end="url(#ts-arrow)"/>
+  <path d="M252 137 L320 137 Q340 137 340 117 L340 110 Q340 100 352 100 L376 100" class="dg-flow" marker-end="url(#ts-arrow)"/>
+  <path d="M425 150 L425 330" class="dg-flow" marker-end="url(#ts-arrow)"/>
+  <path d="M474 360 L500 360 Q512 360 512 372 L512 420 Q512 432 500 432 L300 432 Q284 432 284 416 L284 335 L274 335" class="dg-flow" marker-end="url(#ts-arrow)"/>
+
+  <!-- Air through the core -->
+  <line x1="530" y1="190" x2="478" y2="190" class="dg-line" marker-end="url(#ts-air)"/>
+  <line x1="530" y1="250" x2="478" y2="250" class="dg-line" marker-end="url(#ts-air)"/>
+
+  <!-- Labels -->
+  <text x="40" y="140" class="dg-small">Cylinder head</text>
+  <text x="140" y="390" text-anchor="middle" class="dg-small">Block and water jackets</text>
+  <text x="180" y="112" class="dg-small">Head outlet</text>
+  <text x="256" y="162" class="dg-small">Top hose</text>
+  <text x="380" y="78" class="dg-small">Header tank</text>
+  <text x="372" y="250" text-anchor="end" class="dg-small">Core</text>
+  <text x="372" y="400" text-anchor="end" class="dg-small">Bottom tank</text>
+  <text x="400" y="452" class="dg-small">Bottom hose</text>
+  <text x="300" y="312" class="dg-small">Side water</text>
+  <text x="300" y="329" class="dg-small">branch</text>
+  <text x="488" y="180" class="dg-note">Air</text>
+  <text x="70" y="216" class="dg-note">Hot water rises</text>
+
+  <text x="20" y="486" class="dg-note">Hot water rises from the jackets to the header tank, cools as it sinks</text>
+  <text x="20" y="505" class="dg-note">through the core and returns to the block. No pump. Dashed line: water</text>
+  <text x="20" y="524" class="dg-note">level a little above the top of the core. Schematic, not to scale.</text>
+</svg>

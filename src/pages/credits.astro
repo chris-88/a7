@@ -1,0 +1,140 @@
+---
+import Base from '../layouts/Base.astro';
+import sectionData from '../data/sections.json';
+import { IMAGES, imageIdsIn, type ImageRecord } from '../lib/images';
+import { wiki, type WikiPage } from '../lib/wiki';
+
+const { pages } = await wiki();
+
+// Where each image is used: Markdown bodies, section lead images and the home page.
+const usedOn = new Map<string, { title: string; url: string }[]>();
+const use = (id: string, title: string, url: string) => {
+  const list = usedOn.get(id) ?? [];
+  if (!list.some((u) => u.url === url)) list.push({ title, url });
+  usedOn.set(id, list);
+};
+for (const p of pages as WikiPage[]) {
+  for (const id of imageIdsIn(p.entry.body)) use(id, p.title, p.url);
+}
+const sections = sectionData.sections as Record<string, { title: string; image?: string }>;
+for (const [sid, s] of Object.entries(sections)) if (s.image) use(s.image, s.title, `/${sid}/`);
+const home = (sectionData as { home?: { image?: string } }).home;
+if (home?.image) use(home.image, 'Home', '/');
+
+const entries = Object.entries(IMAGES) as [string, ImageRecord][];
+const photos = entries
+  .filter(([, r]) => r.kind === 'photo')
+  .sort((a, b) => a[0].localeCompare(b[0]));
+const diagrams = entries
+  .filter(([, r]) => r.kind === 'diagram')
+  .sort((a, b) => a[0].localeCompare(b[0]));
+const licences = [...new Set(photos.map(([, r]) => r.licence).filter(Boolean))].sort();
+const thumb = (id: string, r: ImageRecord) => ({
+  src: `/images/${id}-240.webp`,
+  height: Math.round((r.height / r.width) * 240),
+});
+const esc = (t: string) =>
+  t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const link = (text: string, href?: string) =>
+  href ? `<a href="${esc(href)}">${esc(text)}</a>` : esc(text);
+const creditHtml = (r: ImageRecord) =>
+  `${link(r.author ?? 'Unknown author', r.authorUrl)}. ${link(r.licence ?? '', r.licenceUrl)}.` +
+  (r.source ? ` ${link(r.title ?? 'File page on Wikimedia Commons', r.source)}` : '');
+/** "Used on A, B and C." as HTML, built in one string so no stray spaces creep in. */
+const usedHtml = (used: { title: string; url: string }[]) =>
+  'Used on ' +
+  used
+    .map((u, i) => {
+      const sep = i === 0 ? '' : i === used.length - 1 ? ' and ' : ', ';
+      return `${sep}<a href="${esc(u.url)}">${esc(u.title)}</a>`;
+    })
+    .join('') +
+  '.';
+---
+
+<Base
+  title="Image credits"
+  description="Every photograph and diagram on the Austin Seven wiki, with its author, licence, source and the pages that use it."
+>
+  <div class="house-shell page">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li>
+          <a href="/">Home</a>
+        </li>
+        <li aria-current="page">Image credits</li>
+      </ol>
+    </nav>
+    <header class="page-head">
+      <h1>Image credits</h1>
+      <p class="description">
+        {photos.length} photographs and {diagrams.length} diagrams. The photographs come from
+        Wikimedia Commons under free licences and are used here on the terms their authors set.
+      </p>
+    </header>
+
+    <div class="prose">
+      <p>
+        Each photograph is credited where it appears and again below, with a link to its file page
+        on Commons, where the full description and licence are. Licences in use:{' '}
+        {licences.join(', ')}. The photographs were resized and converted to WebP for this site;
+        versions of photographs under a CC BY-SA licence are shared under the same licence. The
+        diagrams were drawn for this wiki from what its pages say; they are schematic and not to
+        scale.
+      </p>
+      <p>
+        If you are the author of a photograph here and something is wrong with its credit, please
+        <a href="https://github.com/chris-88/a7/issues">open an issue on GitHub</a>.
+      </p>
+    </div>
+
+    <section class="credits" aria-labelledby="credits-photos">
+      <h2 id="credits-photos">Photographs</h2>
+      <ul class="credit-list">
+        {photos.map(([id, r]) => {
+          const t = thumb(id, r);
+          const used = usedOn.get(id) ?? [];
+          return (
+            <li id={`img-${id.replace(/\//g, '-')}`}>
+              <img
+                src={t.src}
+                width={240}
+                height={t.height}
+                alt=""
+                loading="lazy"
+                decoding="async"
+              />
+              <div>
+                <p class="credit-list__title">{r.description ?? r.title}</p>
+                <p set:html={creditHtml(r)} />
+                {used.length > 0 ? (
+                  <p class="meta" set:html={usedHtml(used)} />
+                ) : (
+                  <p class="meta">Not used on a page at present.</p>
+                )}
+              </div>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+
+    <section class="credits" aria-labelledby="credits-diagrams">
+      <h2 id="credits-diagrams">Diagrams</h2>
+      <ul class="credit-list credit-list--text">
+        {diagrams.map(([id, r]) => {
+          const used = usedOn.get(id) ?? [];
+          return (
+            <li id={`img-${id.replace(/\//g, '-')}`}>
+              <div>
+                <p class="credit-list__title">{r.description ?? r.title}</p>
+                <p>Drawn for this wiki. Schematic, not to scale.</p>
+                {used.length > 0 && <p class="meta" set:html={usedHtml(used)} />}
+              </div>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  </div>
+</Base>

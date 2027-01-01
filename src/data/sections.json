@@ -44,15 +44,24 @@
   "sections": {
     "history": {
       "title": "History",
-      "summary": "How Herbert Austin and Stanley Edge designed a small car that saved the company, and where it went from 1922 to 1939 and after."
+      "summary": "How Herbert Austin and Stanley Edge designed a small car that saved the company, and where it went from 1922 to 1939 and after.",
+      "image": "history/chummy-1925-hatfield-heath",
+      "imageAlt": "A green Austin Seven Chummy tourer with its hood up on a village green.",
+      "imageCaption": "A 1925 Chummy at the Hatfield Heath Festival, Essex, in 2017."
     },
     "models": {
       "title": "Models",
-      "summary": "Every body style from the Chummy to the Ruby, and how to date a car from its chassis, engine and body numbers."
+      "summary": "Every body style from the Chummy to the Ruby, and how to date a car from its chassis, engine and body numbers.",
+      "image": "models/saloon-1935-green",
+      "imageAlt": "A green Austin Seven saloon with black wings and a chromed radiator cowl, seen from the front three-quarter.",
+      "imageCaption": "A 1935 saloon, first registered in April of that year."
     },
     "engine": {
       "title": "Engine",
-      "summary": "The side-valve four: how it works, how it changed, and how to strip, inspect and rebuild it."
+      "summary": "The side-valve four: how it works, how it changed, and how to strip, inspect and rebuild it.",
+      "image": "engine/engine-747cc-haynes",
+      "imageAlt": "An Austin Seven engine painted green on a display stand beside the front of a car, with an information board.",
+      "imageCaption": "A 747 cc engine on display at the Haynes Motor Museum."
     },
     "fuel-system": {
       "title": "Fuel system",
@@ -64,11 +73,17 @@
     },
     "cooling": {
       "title": "Cooling",
-      "summary": "Thermosiphon cooling, radiators, fans and what to do about overheating."
+      "summary": "Thermosiphon cooling, radiators, fans and what to do about overheating.",
+      "image": "cooling/radiator-cowl-motifs",
+      "imageAlt": "Close-up of a green radiator cowl with vertical slats, the Austin Seven script and a winged mascot on top.",
+      "imageCaption": "The radiator cowl of a 1930s Seven, behind which the thermosyphon system does all its work."
     },
     "electrical": {
       "title": "Electrical",
-      "summary": "Dynamo, starter, battery, wiring, lamps and instruments, and twelve-volt conversions."
+      "summary": "Dynamo, starter, battery, wiring, lamps and instruments, and twelve-volt conversions.",
+      "image": "electrical/dashboard-1930s",
+      "imageAlt": "The dashboard of an Austin Seven with a steering wheel, central instrument panel and blue trim.",
+      "imageCaption": "The dashboard of a later Seven two-seater, filed on Commons under the Opal."
     },
     "clutch": {
       "title": "Clutch",
@@ -88,7 +103,10 @@
     },
     "front-axle-steering": {
       "title": "Front axle and steering",
-      "summary": "The beam axle, king pins, hubs, radius arms and the steering box."
+      "summary": "The beam axle, king pins, hubs, radius arms and the steering box.",
+      "image": "front-axle-steering/chummy-front-1929",
+      "imageAlt": "An Austin Seven seen head-on, showing the radiator, headlamps, front wings and the front axle below.",
+      "imageCaption": "A 1929 Seven seen head-on."
     },
     "suspension": {
       "title": "Suspension",
@@ -104,31 +122,52 @@
     },
     "chassis": {
       "title": "Chassis",
-      "summary": "Frame types, inspection and repair, mountings and lubrication points."
+      "summary": "Frame types, inspection and repair, mountings and lubrication points.",
+      "image": "chassis/rolling-chassis-1929",
+      "imageAlt": "An Austin Seven rolling chassis with engine, radiator, wheels and two seats but no body, on grass at a show.",
+      "imageCaption": "A 1929 Seven as a bare rolling chassis, described on Commons as the first car of the racing driver Peter Brock."
     },
     "body": {
       "title": "Body",
-      "summary": "Ash frames, aluminium, steel and fabric panels, rust, doors, wings, glass and paint."
+      "summary": "Ash frames, aluminium, steel and fabric panels, rust, doors, wings, glass and paint.",
+      "image": "body/rn-saloon-1932",
+      "imageAlt": "A maroon and black Austin Seven saloon with a flat, upright body and a black roof, at a show.",
+      "imageCaption": "A 1932 saloon, described on Commons as a model RN de luxe box saloon."
     },
     "trim": {
       "title": "Trim",
-      "summary": "Seats, upholstery, door cards, carpets, hoods, sunroofs and dashboards."
+      "summary": "Seats, upholstery, door cards, carpets, hoods, sunroofs and dashboards.",
+      "image": "trim/chummy-interior-1925",
+      "imageAlt": "The interior of an open Austin Seven tourer with brown pleated leather seats, a large steering wheel and a simple dashboard.",
+      "imageCaption": "The interior of a 1925 Chummy tourer."
     },
     "maintenance": {
       "title": "Maintenance",
-      "summary": "Service schedule, lubrication, checks, tune-up, storage and troubleshooting."
+      "summary": "Service schedule, lubrication, checks, tune-up, storage and troubleshooting.",
+      "image": "maintenance/engine-bay",
+      "imageAlt": "The right-hand side of an Austin Seven engine under the open bonnet of a yellow car.",
+      "imageCaption": "The right-hand side of the engine in a Seven."
     },
     "ownership": {
       "title": "Ownership",
-      "summary": "Buying, values, driving a Seven on modern roads, registration, insurance and touring."
+      "summary": "Buying, values, driving a Seven on modern roads, registration, insurance and touring.",
+      "image": "ownership/bangor-1927",
+      "imageAlt": "Black-and-white photograph of an Austin Seven saloon parked on a street in Bangor.",
+      "imageCaption": "A 1927 Seven outside the new Students' Union at Bangor, photographed by Geoff Charles."
     },
     "restoration": {
       "title": "Restoration",
-      "summary": "Assessing a car, planning the work, strip-down, rebuild sequence and finding parts."
+      "summary": "Assessing a car, planning the work, strip-down, rebuild sequence and finding parts.",
+      "image": "restoration/engine-on-bench",
+      "imageAlt": "Several people gathered round an Austin Seven engine on a folding workbench outdoors.",
+      "imageCaption": "An Austin Seven engine on the bench at an outdoor event."
     },
     "specials-tuning": {
       "title": "Specials and tuning",
-      "summary": "Building a special, Ulster replicas, engine tuning and the 750 Formula."
+      "summary": "Building a special, Ulster replicas, engine tuning and the 750 Formula.",
+      "image": "specials/cambridge-special-1934",
+      "imageAlt": "A red and black Austin Seven two-seater special with twin headlamps, at a show.",
+      "imageCaption": "A 1934 two-seater described on Commons as a Cambridge special."
     },
     "data": {
       "title": "Data",
@@ -136,7 +175,15 @@
     },
     "resources": {
       "title": "Resources",
-      "summary": "Clubs, archives, suppliers, books, handbooks, museums and a glossary."
+      "summary": "Clubs, archives, suppliers, books, handbooks, museums and a glossary.",
+      "image": "resources/ruby-gaydon-1938",
+      "imageAlt": "A black Austin Seven Ruby saloon on display inside a museum.",
+      "imageCaption": "A 1938 Ruby on display at the Heritage Motor Centre, Gaydon."
     }
+  },
+  "home": {
+    "image": "home/chummy-tourer-1929",
+    "imageAlt": "A turquoise Austin Seven open tourer on a country road, with one man at the wheel and another standing in the back.",
+    "imageCaption": "A Seven tourer out on the road, described on Commons as a 1929 Chummy."
   }
 }

@@ -1,0 +1,45 @@
+---
+import { imageRecord, photoSources } from '../lib/images';
+
+interface Props {
+  id: string;
+  alt: string;
+  caption?: string | undefined;
+  eager?: boolean;
+}
+
+const { id, alt, caption, eager = false } = Astro.props;
+const rec = imageRecord(id);
+const src = rec && rec.kind === 'photo' ? photoSources(rec) : undefined;
+const credit: { text: string; href?: string | undefined }[] = rec
+  ? [
+      { text: 'Photo: ' },
+      { text: rec.author ?? 'unknown', href: rec.authorUrl },
+      { text: ', ' },
+      { text: rec.licence ?? '', href: rec.licenceUrl },
+      ...(rec.source ? [{ text: ', ' }, { text: 'via Wikimedia Commons', href: rec.source }] : []),
+      { text: '.' },
+    ]
+  : [];
+---
+
+{rec && src && (
+  <figure class="figure figure--photo lead-figure">
+    <img
+      src={src.src}
+      srcset={src.srcset}
+      sizes="(min-width: 1024px) 40rem, calc(100vw - 32px)"
+      width={src.width}
+      height={src.height}
+      alt={alt}
+      loading={eager ? 'eager' : 'lazy'}
+      decoding="async"
+    />
+    <figcaption>
+      {caption && <span class="figure__caption">{caption}</span>}{' '}
+      <span class="figure__credit">
+        {credit.map((c) => (c.href ? <a href={c.href}>{c.text}</a> : c.text))}
+      </span>
+    </figcaption>
+  </figure>
+)}
