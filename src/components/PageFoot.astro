@@ -1,0 +1,29 @@
+---
+import { REPO, editUrl, issueUrl, type WikiPage } from '../lib/wiki';
+
+interface Props {
+  title: string;
+  url: string;
+  page?: WikiPage | undefined;
+}
+
+const { title, url, page } = Astro.props;
+const edit = page ? editUrl(page) : undefined;
+const newFile = `${REPO}/tree/main/content`;
+---
+
+<div class="page-foot" data-pagefind-ignore>
+  <p class="no-print">
+    {edit ? (
+      <a href={edit}>Edit or correct this page</a>
+    ) : (
+      <a href={newFile}>Edit or correct this page</a>
+    )}{' '}
+    on GitHub, or <a href={issueUrl(title, url)}>report a correction</a> with the source that backs
+    it.
+  </p>
+  <p class="print-only">
+    Printed from https://a7.chrisquinn.ie{url}. Check every figure against the factory handbook
+    before you rely on it.
+  </p>
+</div>

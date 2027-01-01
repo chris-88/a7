@@ -1,0 +1,29 @@
+---
+import type { Source } from '../lib/wiki';
+
+interface Props {
+  sources: Source[];
+}
+
+const { sources } = Astro.props;
+---
+
+<section class="sources" aria-labelledby="sources-heading" data-pagefind-ignore>
+  <h2 id="sources-heading">Sources</h2>
+  {sources.length > 0 ? (
+    <ol>
+      {sources.map((s) => (
+        <li>
+          {s.url ? <a href={s.url}>{s.title}</a> : <cite>{s.title}</cite>}
+          {s.usedFor && <span class="used-for">{s.usedFor}</span>}
+          {s.url && <span class="print-only print-source">{s.url}</span>}
+        </li>
+      ))}
+    </ol>
+  ) : (
+    <p class="none">
+      No sources are listed for this page yet, so treat its figures with care and check them against
+      the factory handbook.
+    </p>
+  )}
+</section>

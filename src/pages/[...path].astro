@@ -1,0 +1,167 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Sources from '../components/Sources.astro';
+import PageFoot from '../components/PageFoot.astro';
+import { articles, metaLine, wiki, type Section, type WikiPage } from '../lib/wiki';
+
+export const getStaticPaths = (async () => {
+  const { sections } = await wiki();
+  const paths = [];
+  for (const section of sections) {
+    // Every section has a page, whether or not its index.md is written yet.
+    paths.push({ params: { path: section.id }, props: { section, page: section.index } });
+    for (const page of articles(section)) {
+      paths.push({ params: { path: `${section.id}/${page.slug}` }, props: { section, page } });
+    }
+  }
+  return paths;
+}) satisfies GetStaticPaths;
+
+interface Props {
+  section: Section;
+  page?: WikiPage;
+}
+
+const { section, page } = Astro.props;
+const isSectionIndex = !page || page.isIndex;
+const rendered = page ? await render(page.entry) : undefined;
+const Content = rendered?.Content;
+const toc = (rendered?.headings ?? []).filter((h) => h.depth === 2);
+const showToc = toc.length >= 3;
+
+const list = articles(section);
+const title = page?.title ?? section.title;
+const description = page?.description ?? section.summary;
+const meta = page && !page.isIndex ? metaLine(page) : undefined;
+
+// Previous and next within the section, the index counting as the first page.
+const sequence = section.pages;
+const at = page ? sequence.findIndex((p) => p.url === page.url) : -1;
+const prev = at > 0 ? sequence[at - 1] : undefined;
+const next = at >= 0 ? sequence[at + 1] : list[0];
+---
+
+<Base title={title} description={description} type={isSectionIndex ? 'website' : 'article'}>
+  <div class:list={['house-shell', 'page', { 'page--with-sidebar': !isSectionIndex }]}>
+    <article data-pagefind-body data-pagefind-meta={`section:${section.title}`}>
+      <nav class="breadcrumbs" aria-label="Breadcrumb" data-pagefind-ignore>
+        <ol>
+          <li>
+            <a href="/">Home</a>
+          </li>
+          {isSectionIndex ? (
+            <li aria-current="page">{section.title}</li>
+          ) : (
+            <>
+              <li>
+                <a href={section.url}>{section.title}</a>
+              </li>
+              <li aria-current="page">{title}</li>
+            </>
+          )}
+        </ol>
+      </nav>
+
+      <header class="page-head">
+        <h1 data-pagefind-meta="title">{title}</h1>
+        {description && <p class="description">{description}</p>}
+        {meta && <p class="meta">{meta}</p>}
+      </header>
+
+      {showToc && (
+        <details class="toc-mobile" data-pagefind-ignore>
+          <summary>On this page</summary>
+          <ol>
+            {toc.map((h) => (
+              <li>
+                <a href={`#${h.slug}`}>{h.text}</a>
+              </li>
+            ))}
+          </ol>
+        </details>
+      )}
+
+      {Content && (
+        <div class="prose">
+          <Content />
+        </div>
+      )}
+
+      {isSectionIndex && (
+        <>
+          <h2 class="visually-hidden">Pages in this section</h2>
+          {list.length > 0 ? (
+            <ul class="page-list" data-pagefind-ignore>
+              {list.map((p) => {
+                const m = metaLine(p);
+                return (
+                  <li>
+                    <a href={p.url}>{p.title}</a>
+                    {p.description && <p>{p.description}</p>}
+                    {m && <p class="meta">{m}</p>}
+                  </li>
+                );
+              })}
+            </ul>
+          ) : (
+            <p class="page-list">
+              No pages are written for this section yet. They are on the way; the{' '}
+              <a href="/contents/">list of all pages</a> shows what is here so far.
+            </p>
+          )}
+        </>
+      )}
+
+      {page && <Sources sources={page.sources} />}
+      <PageFoot title={title} url={page?.url ?? section.url} page={page} />
+
+      {(prev || next) && (
+        <nav class="pager" aria-label="Previous and next in this section" data-pagefind-ignore>
+          {prev && (
+            <a href={prev.url} rel="prev">
+              <span class="pager__label">Previous</span>
+              <span class="pager__title">{prev.title}</span>
+            </a>
+          )}
+          {next && (
+            <a class="pager__next" href={next.url} rel="next">
+              <span class="pager__label">Next</span>
+              <span class="pager__title">{next.title}</span>
+            </a>
+          )}
+        </nav>
+      )}
+    </article>
+
+    {!isSectionIndex && (
+      <nav class="sidebar" aria-label={`Pages in ${section.title}`}>
+        <p class="sidebar__title">
+          <a href={section.url}>{section.title}</a>
+        </p>
+        <ul>
+          {list.map((p) => {
+            const current = page && p.url === page.url;
+            return (
+              <li>
+                <a href={p.url} aria-current={current ? 'page' : undefined}>
+                  {p.title}
+                </a>
+                {current && showToc && (
+                  <ul class="toc-inline" aria-label="On this page">
+                    {toc.map((h) => (
+                      <li>
+                        <a href={`#${h.slug}`}>{h.text}</a>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </li>
+            );
+          })}
+        </ul>
+      </nav>
+    )}
+  </div>
+</Base>

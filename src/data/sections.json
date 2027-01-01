@@ -1,0 +1,142 @@
+{
+  "groups": [
+    {
+      "id": "car",
+      "title": "The car and its history",
+      "sections": ["history"]
+    },
+    {
+      "id": "models",
+      "title": "Models",
+      "sections": ["models"]
+    },
+    {
+      "id": "engine",
+      "title": "Engine and ancillaries",
+      "sections": ["engine", "fuel-system", "ignition", "cooling", "electrical"]
+    },
+    {
+      "id": "transmission",
+      "title": "Transmission",
+      "sections": ["clutch", "gearbox", "propshaft", "rear-axle"]
+    },
+    {
+      "id": "running-gear",
+      "title": "Running gear",
+      "sections": ["front-axle-steering", "suspension", "brakes", "wheels-tyres"]
+    },
+    {
+      "id": "chassis-body",
+      "title": "Chassis and body",
+      "sections": ["chassis", "body", "trim"]
+    },
+    {
+      "id": "road",
+      "title": "Keeping one on the road",
+      "sections": ["maintenance", "ownership", "restoration", "specials-tuning"]
+    },
+    {
+      "id": "reference",
+      "title": "Reference",
+      "sections": ["data", "resources"]
+    }
+  ],
+  "sections": {
+    "history": {
+      "title": "History",
+      "summary": "How Herbert Austin and Stanley Edge designed a small car that saved the company, and where it went from 1922 to 1939 and after."
+    },
+    "models": {
+      "title": "Models",
+      "summary": "Every body style from the Chummy to the Ruby, and how to date a car from its chassis, engine and body numbers."
+    },
+    "engine": {
+      "title": "Engine",
+      "summary": "The side-valve four: how it works, how it changed, and how to strip, inspect and rebuild it."
+    },
+    "fuel-system": {
+      "title": "Fuel system",
+      "summary": "Tanks, pumps, Zenith and SU carburettors, manifolds and exhausts, and living with modern fuel."
+    },
+    "ignition": {
+      "title": "Ignition",
+      "summary": "Magneto and coil ignition, distributors, timing and plugs."
+    },
+    "cooling": {
+      "title": "Cooling",
+      "summary": "Thermosiphon cooling, radiators, fans and what to do about overheating."
+    },
+    "electrical": {
+      "title": "Electrical",
+      "summary": "Dynamo, starter, battery, wiring, lamps and instruments, and twelve-volt conversions."
+    },
+    "clutch": {
+      "title": "Clutch",
+      "summary": "The single-plate clutch: variants, relining, rebuild and adjustment."
+    },
+    "gearbox": {
+      "title": "Gearbox",
+      "summary": "Three-speed, four-speed crash and synchromesh boxes: identification, ratios, strip and rebuild."
+    },
+    "propshaft": {
+      "title": "Propshaft",
+      "summary": "Fabric couplings, Hardy Spicer joints and the torque tube."
+    },
+    "rear-axle": {
+      "title": "Rear axle",
+      "summary": "Axle types and ratios, crown wheel and pinion, half-shafts, hubs and bearings."
+    },
+    "front-axle-steering": {
+      "title": "Front axle and steering",
+      "summary": "The beam axle, king pins, hubs, radius arms and the steering box."
+    },
+    "suspension": {
+      "title": "Suspension",
+      "summary": "The transverse front spring, rear quarter-elliptics and shock absorbers."
+    },
+    "brakes": {
+      "title": "Brakes",
+      "summary": "Uncoupled, coupled and semi-Girling brakes: how they work, how to set them up and how to overhaul them."
+    },
+    "wheels-tyres": {
+      "title": "Wheels and tyres",
+      "summary": "Wheels and hubs, wire wheel rebuilding, tyre sizes, pressures and jacking safely."
+    },
+    "chassis": {
+      "title": "Chassis",
+      "summary": "Frame types, inspection and repair, mountings and lubrication points."
+    },
+    "body": {
+      "title": "Body",
+      "summary": "Ash frames, aluminium, steel and fabric panels, rust, doors, wings, glass and paint."
+    },
+    "trim": {
+      "title": "Trim",
+      "summary": "Seats, upholstery, door cards, carpets, hoods, sunroofs and dashboards."
+    },
+    "maintenance": {
+      "title": "Maintenance",
+      "summary": "Service schedule, lubrication, checks, tune-up, storage and troubleshooting."
+    },
+    "ownership": {
+      "title": "Ownership",
+      "summary": "Buying, values, driving a Seven on modern roads, registration, insurance and touring."
+    },
+    "restoration": {
+      "title": "Restoration",
+      "summary": "Assessing a car, planning the work, strip-down, rebuild sequence and finding parts."
+    },
+    "specials-tuning": {
+      "title": "Specials and tuning",
+      "summary": "Building a special, Ulster replicas, engine tuning and the 750 Formula."
+    },
+    "data": {
+      "title": "Data",
+      "summary": "Specifications, capacities, torque figures, clearances, ratios, sizes and dimensions."
+    },
+    "resources": {
+      "title": "Resources",
+      "summary": "Clubs, archives, suppliers, books, handbooks, museums and a glossary."
+    }
+  }
+}
