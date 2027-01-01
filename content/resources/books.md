@@ -9,7 +9,7 @@ sources:
     used_for: Titles, authors, editions and years of the books held by the A7CA archive
   - title: Motor Sport, "About Austin Sevens" (May 1968), review of R. J. Wyatt, The Austin Seven
     url: https://www.motorsportmagazine.com/archive/article/may-1968/30/about-austin-sevens
-    used_for: Wyatt's book published by Macdonald and Co. in 1968 (as reported in bookseller and review listings)
+    used_for: Wyatt's book published by Macdonald and Co., London, 1968, 192 pages, 50s
   - title: Biblio, R. J. Wyatt, The Motor for the Million (David and Charles edition)
     url: https://biblio.co.uk/r-j-wyatt/the-motor-for-the-million~36207426~title
     used_for: David and Charles edition, Newton Abbot, ISBN 9780715357668
@@ -45,7 +45,7 @@ Each entry gives author, title, publisher and year as found in at least one cata
 
 ## The standard histories
 
-**R. J. Wyatt, *The Austin Seven: The Motor for the Million 1922–1939*.** First published 1968; Motor Sport's review that year and booksellers' records give Macdonald and Co. as the first publisher. A David and Charles edition followed (Newton Abbot, ISBN 0 7153 5766 X); booksellers date it 1972, while the A7CA archive lists a second edition of 1976 and a third edition reprinted in 1994. The first full history of the car, by an Austin enthusiast with access to the people involved. The foundation of everything since.
+**R. J. Wyatt, *The Austin Seven: The Motor for the Million 1922–1939*.** First published 1968 by Macdonald and Co., London (192 pages, 50s, per Motor Sport's review of May 1968). A David and Charles edition followed (Newton Abbot, ISBN 0 7153 5766 X); booksellers date it 1972, while the A7CA archive lists a second edition of 1976 and a third edition reprinted in 1994. The first full history of the car, by an Austin enthusiast with access to the people involved. The foundation of everything since.
 
 **R. J. Wyatt, *The Austin 1905–1952*** (1981). History of the company, with the Seven in context.
 
@@ -59,7 +59,7 @@ Each entry gives author, title, publisher and year as found in at least one cata
 
 **D. B. Tubbs, *The Austin Seven*** (Profile Publications No. 39, about 1966). A short period profile.
 
-**Bill Boddy (ed.), *The Austin Seven*** (1972). Compilation by the long-serving Motor Sport editor.
+**Bill Boddy (ed.), *The Austin Seven*** (1972).
 
 **Barney Sharratt, *Men and Motors of "The Austin"*** (2000). Oral history of the works.
 
@@ -67,7 +67,7 @@ Each entry gives author, title, publisher and year as found in at least one cata
 
 **Rinsey Mills, *Original Austin Seven: The Restorer's Guide to All Passenger Car and Sports Models 1922–39*.** Bay View Books, 1996 (ISBN 1 870979 68 0); reissued in the Original series (ISBN 978 1 906133 05 4, Herridge and Sons). Photographic guide to what is correct for each model and year. The book to have when judging originality.
 
-**Bryan Purves, *The Austin Seven Source Book*.** G. T. Foulis (Haynes), 1989; reviewed in Motor Sport in May 1990 and later reissued. Model-by-model reference with factory photographs and literature.
+**Bryan Purves, *The Austin Seven Source Book*.** G. T. Foulis and Co., Sparkford, 1989 (544 pages; Motor Sport's review of May 1990 gave the price as £75); later reissued. Model-by-model reference with factory photographs and literature.
 
 **Dave Martin, *The Austin Seven: List of Production Changes 1922–1939*** (2016). Change-by-change list; held in the A7CA collection.
 
@@ -89,13 +89,13 @@ Each entry gives author, title, publisher and year as found in at least one cata
 
 ## Specials and competition
 
-**L. M. (Bill) Williams, *Austin Seven Specials: Building, Maintenance and Tuning*.** G. T. Foulis, 1958; reviewed in Motor Sport in March 1959; reprinted 1959 and later; revised edition 1994 (A7CA archive). The classic special builder's book.
+**L. M. (Bill) Williams, *Austin Seven Specials: Building, Maintenance and Tuning*.** G. T. Foulis, London, 1958; Motor Sport's review of March 1959 gave the price as 21s and called it "an excellent book", noting that Williams had run a business selling special parts for Sevens before retiring, and that his own "Cambridge Specials" appear in the illustrations. Reprinted 1959 and later; revised edition 1994 (A7CA archive). The classic special builder's book.
 
 **P. J. Stephens, *Building and Racing my "750"*** (G. T. Foulis, 1953; later impressions). A builder's account from the early 750 Formula.
 
 **750 Motor Club, *The Special Builder's Guide*** (1954) and ***Design for Competition*** (third edition 1960).
 
-**J. H. Haynes, *How to Build Austin Specials*** (1958; second edition 1959). The first book by the founder of Haynes manuals.
+**J. H. Haynes, *How to Build Austin Specials*** (1958; second edition 1959).
 
 **Martin Eyre, *Austin Seven Competition Cars 1922–1982*** (1982).
 

@@ -1,6 +1,6 @@
 ---
 title: Fabric coupling
-description: The Austin Seven fabric disc front universal joint, used from the mid-1920s to 1934: inspection, replacement and common problems.
+description: The Austin Seven fabric disc front universal joint, used from the mid-1920s to 1934, with inspection, replacement and common problems.
 order: 20
 kind: procedure
 difficulty: basic

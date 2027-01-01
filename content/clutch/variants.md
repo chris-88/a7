@@ -18,7 +18,7 @@ sources:
     used_for: Late clutch plate with linings, pressure plate, withdrawal pins with half collars, declutching levers
   - title: Handbook of the Austin "Seven", Book No. 1400D (Austin Motor Co., April 1937)
     url: https://archive.a7ca.org/wp-content/uploads/HB_A7_1400D.pdf
-    used_for: "Flexible single-plate, spring loaded, the plate carrying the friction rings"
+    used_for: Late clutch described as a flexible single plate, spring loaded, with the plate carrying the friction rings
   - title: Handbook of the Austin "Seven", Book No. 1725 (Austin Motor Co., September 1938)
     url: https://archive.a7ca.org/wp-content/uploads/HB_A7_1725.pdf
     used_for: Same clutch description in 1938

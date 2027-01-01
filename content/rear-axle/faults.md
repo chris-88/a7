@@ -1,6 +1,6 @@
 ---
 title: Rear axle faults
-description: Diagnosing Austin Seven rear axle faults: broken half shafts, loose hubs, oil on the brakes, whine, knocks and clonks, with causes and cures.
+description: Diagnosing Austin Seven rear axle faults (broken half shafts, loose hubs, oil on the brakes, whine, knocks and clonks) with causes and cures.
 order: 100
 kind: guide
 sources:

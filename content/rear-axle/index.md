@@ -27,7 +27,7 @@ sources:
     used_for: Sequence of axle changes from 1928 to 1935
   - title: Austin Seven "cans" and "can'ts" (Motor Sport, September 1943)
     url: https://www.motorsportmagazine.com/archive/article/september-1943/10/austin-seven-cans-and-cants
-    used_for: "Nearly a dozen different types and variations" of back axle
+    used_for: Count of nearly a dozen different types and variations of back axle
   - title: Hubs, Ian Moorcraft (Bristol Austin Seven Club)
     url: https://ba7c.org/technical/hubs/
     used_for: Loose hubs and the click on reversing; taper keeps the hub tight

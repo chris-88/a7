@@ -19,7 +19,7 @@ sources:
     used_for: Synchromesh box ratios 22.94, 13.85, 8.73 and 5.25, showing the change of internal ratios
   - title: Austin Seven List of Spare Parts, Publication 1029 (Austin Motor Co., August 1933, chassis 176,700 onwards)
     url: https://archive.a7ca.org/wp-content/uploads/PL_1029.pdf
-    used_for: Crash box parts: six-setscrew top cover, three forks and rods, selector fork locking arm, gears, bushes, speedometer gear
+    used_for: Crash box parts (six-setscrew top cover, three forks and rods, selector fork locking arm, gears, bushes, speedometer gear)
   - title: The Austin 7 Gearboxes, Tony Press (Austin 7 Club Inc., Victoria)
     url: https://austin7club.org/How%20To%2014.htm
     used_for: Crash box used for about ten months, robust, double helical gears; bearings SKF 6207, RHP MJ 1, bronze layshaft bushes

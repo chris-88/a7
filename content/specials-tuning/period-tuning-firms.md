@@ -31,6 +31,9 @@ sources:
   - title: David Armstrong, Austin Seven Spark Plug Guide (austinsevenfriends.co.uk)
     url: https://austinsevenfriends.co.uk/Bruce/Spark%20Plug%20Guide.htm
     used_for: Cambridge finned, Supaloy, Speedex and Dante heads
+  - title: Motor Sport, Book reviews (March 1959), review of L. M. Williams, Austin Seven Specials
+    url: https://www.motorsportmagazine.com/archive/article/march-1959/34/book-reviews-march-1959-march-1959/
+    used_for: Williams ran a business selling special parts before retiring; his own Cambridge Specials illustrated
 ---
 
 ## The speed shops
@@ -39,7 +42,7 @@ By the 1950s a special builder could buy almost everything needed to turn a worn
 
 ## Cambridge Engineering, Kew
 
-Cambridge Engineering worked from Cambridge Road, Kew Green, Surrey, behind the Coach and Horses. Its 1958 information sheet claimed 25 years' connection with Austin Seven work, which would take it back to the early 1930s. Bill Williams, author of *Austin Seven Specials* (1958), is often associated with the firm, but this page has not confirmed the connection from a source read for it. Motor Sport's 1938 tuning article was based on an interview with "Mr Williams of Messrs. Auto-Conversions"; whether that is the same man is not verified.
+Cambridge Engineering worked from Cambridge Road, Kew Green, Surrey, behind the Coach and Horses. Its 1958 information sheet claimed 25 years' connection with Austin Seven work, which would take it back to the early 1930s. Bill Williams, author of *Austin Seven Specials* (1958), is associated with the firm. Motor Sport's review of his book in March 1959 says he had run a business selling special parts for Sevens before he retired, and that his own "Cambridge Specials" appear in the illustrations, though it does not name the company; the link is therefore well supported but not stated outright in the sources read. Motor Sport's 1938 tuning article was based on an interview with "Mr Williams of Messrs. Auto-Conversions"; whether that is the same man is not verified.
 
 Products listed in its 1958 literature:
 
