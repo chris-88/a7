@@ -1,16 +1,12 @@
 import { defineCollection } from 'astro:content';
-import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
-import { idFromPath } from './plugins/routes.mjs';
+import { wikiLoader } from './lib/loader';
 
-// The writers' front matter contract is docs/content-brief.md. The schema here accepts anything so a
-// bad optional key never fails the build; src/lib/wiki.ts normalises each entry and warns instead.
+// The writers' front matter contract is docs/content-brief.md. The loader repairs or skips broken
+// YAML and the schema accepts anything, so one bad file never fails the build; src/lib/wiki.ts
+// normalises each entry and prints `[a7 content]` warnings instead.
 const pages = defineCollection({
-  loader: glob({
-    pattern: '**/*.md',
-    base: process.env.A7_CONTENT_DIR ?? './content',
-    generateId: ({ entry }) => idFromPath(entry),
-  }),
+  loader: wikiLoader(),
   schema: z.looseObject({}),
 });
 

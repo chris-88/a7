@@ -20,7 +20,8 @@
     "@fontsource-variable/jetbrains-mono": "^6.0.3",
     "@fontsource-variable/red-hat-display": "^6.0.1",
     "@fontsource-variable/red-hat-text": "^6.0.1",
-    "astro": "^7.5.8"
+    "astro": "^7.5.8",
+    "yaml": "^2.9.1"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
