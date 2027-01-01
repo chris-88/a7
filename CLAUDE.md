@@ -9,7 +9,7 @@ The Austin Seven wiki at `https://a7.chrisquinn.ie`: a public, static reference 
 | Concern    | Choice                                                                                                    |
 | ---------- | --------------------------------------------------------------------------------------------------------- |
 | Build      | Astro 7 (static output), TypeScript strict with `noUncheckedIndexedAccess`, no `any`                      |
-| Content    | Markdown in `content/<section>/<slug>.md`, one content collection (`pages`) with the glob loader          |
+| Content    | Markdown in `content/<section>/<slug>.md`, one collection (`pages`) read by `src/lib/loader.ts`           |
 | Markdown   | `@astrojs/markdown-remark` (unified) with `src/plugins/rehype-wiki.mjs`                                   |
 | Search     | Pagefind, indexed after `astro build` (`npm run build` runs both); custom UI in `src/pages/search.astro`  |
 | Styling    | Plain CSS on the house grammar: `src/styles/palette.css` and `house.css` (copies), `global.css` (ours)    |
@@ -24,7 +24,7 @@ No backend, no Supabase, no client framework. Every page is a real HTML file at 
 
 - The contract for writers is `docs/content-brief.md`: front matter keys, accuracy rules, voice, the section list and the page plan. Read it before touching content.
 - `content/` is written by writer agents. Do not reformat it (Prettier ignores it), move it or rewrite it without being asked.
-- The build tolerates imperfect front matter. `src/content.config.ts` accepts anything; `src/lib/wiki.ts` normalises each entry and prints `[a7 content]` warnings (no title, bad `order`, unknown `kind` or `difficulty`, malformed `sources`) instead of failing. Read the warnings after a build.
+- The build tolerates imperfect front matter. `src/lib/loader.ts` repairs invalid YAML (usually an unquoted colon) or drops it with a warning, the schema in `src/content.config.ts` accepts anything, and `src/lib/wiki.ts` normalises each entry and prints `[a7 content]` warnings (no title, bad `order`, unknown `kind` or `difficulty`, malformed `sources`) instead of failing. Read the warnings after a build.
 - Sections, their order, group names and the one-line summaries on the home page live in `src/data/sections.json`. A new section folder still builds (it lands under "Other sections"); add it to the JSON to place it.
 - Every known section gets a page even before its `index.md` exists. Section pages are ordered by `order`, then title.
 - Internal links to pages not written yet render with a dotted underline and never fail the build. `npm run check:links` lists them (`--strict` exits 1).
